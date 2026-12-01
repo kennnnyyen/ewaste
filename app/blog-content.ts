@@ -29,6 +29,37 @@ type BlogArticle = {
 
 export const articles: BlogArticle[] = [
   {
+    "slug": "multi-site-e-waste-pickup-melbourne",
+    "category": "E-waste recycling",
+    "title": "How to organise a multi-site e-waste pickup in Melbourne",
+    "description": "Planning a multi-site e-waste pickup in Melbourne? Build one list by location, agree on secure handover and check what was collected at each site.",
+    "intro": "Start with one list, organised by site. A combined total is helpful for a quote, but it won’t tell the collection team which office owns the monitors or which loading bay to use.",
+    "image": {
+      "src": "/images/blogs/multi-site-e-waste-pickup-melbourne.webp",
+      "alt": "Office IT equipment staged beside a Recore-branded collection checklist.",
+      "width": 1122,
+      "height": 1402
+    },
+    "sections": [
+      {
+        "heading": "Before the pickup",
+        "text": "For each location, record the equipment types and rough quantities, the person who will be on site and the loading instructions. Note any stairs, loading-bay booking or access restrictions early. Keep uncertain items on a separate line rather than assuming they can go. For general context, see [EPA Victoria’s electronic waste guidance](https://www.epa.vic.gov.au/electronic-waste)."
+      },
+      {
+        "heading": "At handover and afterwards",
+        "text": "For equipment that stores data, agree who is authorised to release it, how the data will be handled and what records your business needs. Confirm which paperwork the collector can provide for your particular job rather than assuming every load has the same documentation.\n\nOnce equipment leaves, compare the agreed records to what each site handed over. Put stock still in a locked room, ownership exceptions and any count differences on a short follow-up list. That makes it easier to close each site without losing track of unfinished work."
+      }
+    ],
+    "checklist": [],
+    "closing": "Planning a Melbourne office refresh? [Contact Recore](https://www.recore-cycle.com/) or call or SMS Harry on 0406 406 016 with your suburb list, rough counts and access notes to discuss collection and available records.",
+    "topics": [
+      "Melbourne e-waste recycling",
+      "Multi-site collection",
+      "IT asset disposal"
+    ],
+    "related": []
+  },
+  {
     "slug": "retired-laptop-company-management",
     "category": "IT asset recovery",
     "title": "Before you recycle company laptops, check who still manages them",
