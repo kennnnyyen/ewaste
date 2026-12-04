@@ -29,6 +29,55 @@ type BlogArticle = {
 
 export const articles: BlogArticle[] = [
   {
+    "slug": "retire-office-nas-cloud-migration",
+    "category": "Data destruction",
+    "title": "Moved to the cloud? What to do with the drives from your old NAS",
+    "description": "Retiring office network storage in Melbourne? Test your restore, account for every HDD and SSD, and agree on secure handling before handover.",
+    "intro": "The migration is finished and staff can open their files. The old network-attached storage box, or NAS, is unplugged. Before it goes to recycling, ask one more question: where are all the drives that held your business data?",
+    "image": {
+      "src": "/images/blogs/retire-office-nas-cloud-migration.webp",
+      "alt": "An office network storage unit with two removable drive carriers beside a Recore intake tag.",
+      "width": 1122,
+      "height": 1402
+    },
+    "sections": [
+      {
+        "heading": "1. Prove you can restore what you need",
+        "text": "With your IT team, [restore a sample of important files](https://www.cyber.gov.au/publication/small-business-cyber-security-handbook/protecting-devices-systems-and-networks) from the new backup and check that they open. Include an older version or archived folder if the business needs it. Confirm that records you must retain are accessible before approving destruction."
+      },
+      {
+        "heading": "2. Count drives, not just boxes",
+        "text": "List the HDDs and SSDs still fitted, then check for drives removed during upgrades or replaced after warnings. Keep the unit and loose drives grouped by source where possible. If you expect four and find three, record the discrepancy and have IT resolve it before sign-off. Treat failed drives as data-bearing until their handling is agreed."
+      },
+      {
+        "heading": "3. Agree on treatment and records before handover",
+        "text": "Ask how drives intended for reuse will be [sanitised](https://csrc.nist.gov/pubs/sp/800/88/r2/final), or what destruction option is available for drives that won’t be reused. Agree which drive serial numbers or asset IDs will appear on the handover list and what completion record you’ll receive. Keep the media secure until transfer. Deleting folders or resetting the enclosure isn’t proof that the individual drives have been treated."
+      }
+    ],
+    "checklist": [],
+    "closing": "**Retiring drives in Melbourne?** [Recore assesses HDDs, SSDs and external storage](https://www.recore-cycle.com/recycling/hard-drives-and-storage). Call or text Harry on **0406 406 016** or email **info@recore-cycle.com** with drive types, quantities and your suburb. No passwords or files needed. Acceptance, handling and available records are confirmed for each job.",
+    "topics": [
+      "Hard drive recycling",
+      "Secure data destruction",
+      "IT asset disposal"
+    ],
+    "references": [
+      {
+        "label": "Recore hard drive and storage media recycling",
+        "href": "https://www.recore-cycle.com/recycling/hard-drives-and-storage"
+      },
+      {
+        "label": "ASD small business cyber security handbook",
+        "href": "https://www.cyber.gov.au/publication/small-business-cyber-security-handbook/protecting-devices-systems-and-networks"
+      },
+      {
+        "label": "NIST SP 800-88 Rev. 2: Guidelines for Media Sanitization",
+        "href": "https://csrc.nist.gov/pubs/sp/800/88/r2/final"
+      }
+    ],
+    "related": []
+  },
+  {
     "slug": "multi-site-e-waste-pickup-melbourne",
     "category": "E-waste recycling",
     "title": "How to organise a multi-site e-waste pickup in Melbourne",
