@@ -29,6 +29,48 @@ type BlogArticle = {
 
 export const articles: BlogArticle[] = [
   {
+    "slug": "smart-office-monitor-reset-recycling",
+    "category": "E-waste recycling",
+    "title": "Before recycling smart office monitors, check what’s still signed in",
+    "seoTitle": "Recycling smart office monitors in Melbourne",
+    "description": "Retiring smart office monitors? Check saved Wi-Fi and app accounts, follow the model’s reset instructions, and flag unreset screens before recycling.",
+    "image": {
+      "src": "/images/blogs/smart-office-monitor-reset-recycling.webp",
+      "alt": "Smart monitor and remote on a meeting-room credenza beside a Recore-branded asset card.",
+      "width": 1122,
+      "height": 1402
+    },
+    "intro": "Some smart monitors connect directly to Wi‑Fi and run apps without a laptop connected. Disconnecting the HDMI cable or unplugging the screen doesn’t clear its saved settings.",
+    "sections": [
+      {
+        "heading": "1. Record the make and model first.",
+        "text": "Check whether you have a standard display, a smart display or an all-in-one PC. An all-in-one goes on your computer inventory so its storage can be handled separately."
+      },
+      {
+        "heading": "2. Have IT check the screen while it still works.",
+        "text": "Sign out where applicable and follow the manufacturer’s reset instructions for that exact model. On supported Samsung devices, a Smart Hub reset clears the app settings, apps and linked account information covered by that feature. Don’t assume it is a full device reset or proof of sanitisation. [Samsung reset guidance](https://www.samsung.com/ca/support/tv-audio-video/self-diagnosis-options-on-your-samsung-tv-and-smart-monitor/)"
+      },
+      {
+        "heading": "3. Flag anything you couldn’t reset.",
+        "text": "If a model won’t turn on, record “not reset” and keep it separate until IT agrees what to do. Flag damaged screens separately before moving them. For general sorting, see [Recore’s existing office monitor guide](https://www.recore-cycle.com/blogs/office-monitor-recycling-melbourne)."
+      }
+    ],
+    "checklist": [],
+    "closing": "Refreshing office screens in Melbourne? Send Recore the models, quantities, condition and pickup postcode at **info@recore-cycle.com**, or call or text Harry on **0406 406 016**. Confirm acceptance and pickup arrangements before transport.",
+    "references": [
+      {
+        "label": "Samsung Australia’s Smart Monitor Wi‑Fi guidance",
+        "href": "https://www.samsung.com/au/support/displays/connect-samsung-smart-monitor-wifi/"
+      }
+    ],
+    "related": [],
+    "topics": [
+      "Monitor recycling",
+      "IT asset disposal",
+      "Melbourne e-waste recycling"
+    ]
+  },
+  {
     "slug": "retire-office-nas-cloud-migration",
     "category": "Data destruction",
     "title": "Moved to the cloud? What to do with the drives from your old NAS",
