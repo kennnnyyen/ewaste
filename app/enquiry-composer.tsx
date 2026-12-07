@@ -19,6 +19,7 @@ const acceptedImageTypes = new Set(["image/jpeg", "image/png", "image/webp"]);
 type FormStatus = "idle" | "sending" | "success" | "error";
 
 function formatBytes(bytes: number) {
+  if (bytes === 0) return "0 KB";
   return bytes >= 1024 * 1024
     ? `${(bytes / (1024 * 1024)).toFixed(1)} MB`
     : `${Math.max(1, Math.round(bytes / 1024))} KB`;
@@ -39,6 +40,7 @@ function formContactIsValid(form: HTMLFormElement) {
 
 export default function EnquiryComposer() {
   const submissionIdRef = useRef<string | null>(null);
+  const imageInputRef = useRef<HTMLInputElement>(null);
   const [status, setStatus] = useState<FormStatus>("idle");
   const [errorMessage, setErrorMessage] = useState("");
   const [fileError, setFileError] = useState("");
@@ -275,11 +277,12 @@ export default function EnquiryComposer() {
             className="upload-input"
             id="images"
             name="images"
+            ref={imageInputRef}
             type="file"
             accept=".jpg,.jpeg,.png,.webp,image/jpeg,image/png,image/webp"
             multiple
             onChange={chooseImages}
-            aria-describedby="image-rules image-error"
+            aria-describedby={fileError ? "image-rules image-error" : "image-rules"}
           />
           <span className="upload-icon" aria-hidden="true">＋</span>
           <strong>Choose or drop equipment photos</strong>
@@ -288,9 +291,21 @@ export default function EnquiryComposer() {
           </small>
         </label>
         {fileError && (
-          <p className="file-error" id="image-error" role="alert">
-            {fileError}
-          </p>
+          <div>
+            <p className="file-error" id="image-error" role="alert">
+              {fileError} The new selection was not attached.
+            </p>
+            <button
+              className="photo-recovery-button"
+              type="button"
+              onClick={() => {
+                setFileError("");
+                imageInputRef.current?.focus();
+              }}
+            >
+              {images.length ? "Keep already attached photos" : "Continue without photos"}
+            </button>
+          </div>
         )}
         {images.length > 0 && (
           <div className="photo-preview-grid" aria-label="Selected equipment photos">
@@ -326,7 +341,12 @@ export default function EnquiryComposer() {
         <input id="website" name="website" tabIndex={-1} autoComplete="off" />
       </div>
 
-      <button className="button enquiry-submit" type="submit" disabled={status === "sending"}>
+      <button
+        className="button enquiry-submit"
+        type="submit"
+        disabled={status === "sending" || Boolean(fileError)}
+        aria-busy={status === "sending"}
+      >
         {status === "sending" ? "Sending…" : "Send enquiry by email"}
         <span aria-hidden="true">↗</span>
       </button>

@@ -958,6 +958,26 @@ p {
   color: #8a332c;
   font-size: 14px !important;
 }
+.photo-recovery-button {
+  min-height: 44px;
+  margin-top: 6px;
+  padding: 6px 12px;
+  border: 1px solid #8da79b;
+  border-radius: 5px;
+  background: #fff;
+  color: #244c3e;
+  font-weight: 600;
+  cursor: pointer;
+}
+.photo-recovery-button:hover,
+.photo-recovery-button:focus-visible {
+  background: #edf3ef;
+}
+.photo-recovery-button:focus-visible,
+.upload-zone:focus-within {
+  outline: 2px solid #2d6b57;
+  outline-offset: 2px;
+}
 .photo-preview-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1015,9 +1035,12 @@ p {
   border-radius: 6px;
   font-size: 15px;
 }
-.enquiry-form .button:disabled {
-  cursor: wait;
+.enquiry-form .enquiry-submit:disabled {
+  cursor: not-allowed;
   opacity: 0.68;
+}
+.enquiry-form .enquiry-submit[aria-busy="true"] {
+  cursor: wait;
 }
 .enquiry-form .submission-note {
   display: block;
