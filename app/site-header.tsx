@@ -54,7 +54,8 @@ export default function SiteHeader() {
           aria-expanded={open}
           onClick={() => setOpen(!open)}
         >
-          {open ? "Close" : "Menu"} <span aria-hidden="true">{open ? "−" : "+"}</span>
+          {open ? "Close" : "Menu"}
+          <span className="menu-lines" aria-hidden="true" />
         </button>
         <nav
           id="primary-navigation"
@@ -66,7 +67,7 @@ export default function SiteHeader() {
             ["Our services", "/#services"],
             ["How it works", "/#process"],
             ["FAQs", "/#faq"],
-            ["Blogs", "/blogs"],
+            ["Field notes", "/blogs"],
             ["Contact us", "/#contact"],
           ].map(([label, href]) => (
             <Link href={href} key={href} onClick={() => closeAndFocus(href)}>

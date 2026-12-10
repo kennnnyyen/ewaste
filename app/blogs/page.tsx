@@ -20,13 +20,14 @@ export const metadata: Metadata = {
 export default function BlogPage() {
   return (
     <>
+      <a className="skip-link" href="#main-content">Skip to content</a>
       <SiteHeader />
-      <main className="section container blog-index">
+      <main id="main-content" className="section container blog-index">
         <Link href="/#blog" className="text-link blog-back-link">
           <span aria-hidden="true">←</span> Back to home
         </Link>
-        <span className="eyebrow">Recore Blogs</span>
-        <h1>Guides for retiring business IT.</h1>
+        <span className="eyebrow">Recore field notes</span>
+        <h1>Guides for retiring <em>business IT.</em></h1>
         <BlogPreview />
       </main>
       <SiteFooter />

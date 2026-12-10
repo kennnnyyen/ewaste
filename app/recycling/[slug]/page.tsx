@@ -1,3 +1,4 @@
+import ServiceIntro from "../../service-intro";
 import { dataDestructionPath } from "../../data-destruction-content";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -100,22 +101,15 @@ export default async function CategoryPage({ params }: Props) {
             <span aria-current="page">{category.shortTitle}</span>
           </nav>
         </div>
-        <section className="category-hero">
-          <div className="container">
-            <span className="eyebrow">
-              RECORE / {category.group.toUpperCase()} RECYCLING
-            </span>
-            <h1>{category.title}</h1>
-            <p>{category.summary}</p>
-            <Link
-              className="button"
-              href="/#contact"
-            >
-              Ask about {category.shortTitle.toLowerCase()}{" "}
-              <span aria-hidden="true">↗</span>
-            </Link>
-          </div>
-        </section>
+        <ServiceIntro
+          label={`${category.group} recycling`}
+          title={category.title}
+          photo={category.photo}
+          action={`Ask about ${category.shortTitle.toLowerCase()}`}
+        >
+          {category.summary}
+        </ServiceIntro>
+
         <section className="section">
           <div className="container category-layout">
             <div>
@@ -138,7 +132,6 @@ export default async function CategoryPage({ params }: Props) {
               </p>
             </div>
             <aside className="category-aside">
-              <span className="eyebrow">A CONSIDERED APPROACH</span>
               <h2>Good to know</h2>
               <p>{category.consideration}</p>
               <Link className="text-link" href={dataDestructionPath}>

@@ -16,9 +16,11 @@ export default function SiteFooter() {
           <h2>Explore Recore</h2>
           <div>
             <Link href="/#products">What we recycle</Link>
+            <Link href="/data-destruction">Data destruction</Link>
+            <Link href="/#services">Our services</Link>
             <Link href="/#certifications">Certifications</Link>
             <Link href="/#contact">Contact us</Link>
-            <Link href="/blogs">Blogs</Link>
+            <Link href="/blogs">Field notes</Link>
           </div>
         </nav>
       </div>

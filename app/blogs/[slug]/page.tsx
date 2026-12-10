@@ -76,27 +76,30 @@ export default async function ArticlePage({ params }: Props) {
     publisher: { "@id": organization["@id"] },
   };
   const cover = (
-    <Image {...article.image} alt={article.image.alt} className="blog-article-image" sizes="(max-width: 820px) 100vw, 780px" />
+    <Image {...article.image} alt={article.image.alt} className="article-cover" sizes="(max-width: 760px) 100vw, 42vw" />
   );
   return (
     <>
+      <a className="skip-link" href="#main-content">Skip to content</a>
       <SiteHeader />
-      <main className="section container">
+      <main id="main-content" className="section container">
         <article className="blog-article">
           <Link href="/blogs" className="text-link">
-            <span aria-hidden="true">←</span> Back to Blogs
+            <span aria-hidden="true">←</span> All field notes
           </Link>
-          <header>
-            <span className="eyebrow">{article.category}</span>
-            <h1>{article.title}</h1>
-            <p>{article.intro ?? article.description}</p>
+          <header className="article-lead">
+            <div>
+              <span className="eyebrow">{article.category}</span>
+              <h1>{article.title}</h1>
+              <p>{article.intro ?? article.description}</p>
+            </div>
+            {article.imageCaption ? (
+              <figure className="blog-article-cover">
+                {cover}
+                <figcaption>{article.imageCaption}</figcaption>
+              </figure>
+            ) : cover}
           </header>
-          {article.imageCaption ? (
-            <figure className="blog-article-cover">
-              {cover}
-              <figcaption>{article.imageCaption}</figcaption>
-            </figure>
-          ) : cover}
           {article.fieldGuide ? (
             <>
               {article.fieldGuide.lead.map((paragraph) => <p key={paragraph}>{articleInline(paragraph)}</p>)}

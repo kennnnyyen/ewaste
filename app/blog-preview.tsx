@@ -7,21 +7,24 @@ export default function BlogPreview({ nested = false }: { nested?: boolean }) {
   const visibleArticles = nested ? articles.slice(0, 3) : articles;
   return (
     <div className="blog-grid">
-      {visibleArticles.map((article) => (
-        <article className="blog-card" key={article.slug}>
-          <Link href={`/blogs/${article.slug}`} className="blog-preview-link">
-            <Image
-              {...article.image}
-              alt={article.image.alt}
-              className="blog-preview-image"
-              sizes="(max-width: 760px) 100vw, 50vw"
-            />
-            <span className="eyebrow">{article.category}</span>
-            <Heading>{article.title}</Heading>
-          </Link>
-          <p>{article.description}</p>
-        </article>
-      ))}
+      {visibleArticles.map((article) => {
+        const photo = (nested ? article.homeImage : article.journalImage) ?? article.image;
+        return (
+          <article className="blog-card" key={article.slug}>
+            <Link href={`/blogs/${article.slug}`} className="blog-preview-link">
+              <Image
+                {...photo}
+                alt={photo.alt}
+                className="blog-preview-image"
+                sizes="(max-width: 760px) 100vw, 50vw"
+              />
+              <span className="eyebrow">{article.category}</span>
+              <Heading>{article.title}</Heading>
+            </Link>
+            <p>{article.description}</p>
+          </article>
+        );
+      })}
     </div>
   );
 }

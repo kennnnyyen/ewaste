@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import Image from "next/image";
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { dataDestructionPath, dataDestructionSteps, dataDestructionSummary } from "./data-destruction-content";
 import { categories } from "./recycling-content";
@@ -34,6 +35,11 @@ export default function ProductFinder() {
   const visible = categories.filter(
     (category) => filter === "All products" || category.group === filter,
   );
+
+  const componentFeature = filter === "Components";
+  const featureSlug = componentFeature ? "circuit-boards" : "computers-and-laptops";
+  const feature = visible.find((category) => category.slug === featureSlug);
+  const indexEntries = visible.filter((category) => category !== feature);
 
   useEffect(() => {
     const element = dialog.current;
@@ -108,39 +114,58 @@ export default function ProductFinder() {
           {visible.length + Number(showDataDestruction)} options to explore
         </span>
       </div>
-      <div className="product-grid">
-        {visible.map((category) => (
+      <div className="equipment-spread">
+        {feature && (
           <Link
-            className="product-card"
-            href={`/recycling/${category.slug}`}
-            key={category.slug}
+            className="equipment-portrait"
+            href={`/recycling/${feature.slug}`}
             aria-haspopup="dialog"
-            onClick={(event) => openProduct(event, `#recycle-${category.slug}`)}
+            onClick={(event) => openProduct(event, `#recycle-${feature.slug}`)}
           >
-            <div className="product-card-top">
-              <RecyclingIcon name={category.icon} />
+            <Image
+              src={componentFeature ? "/photography/catalog-board.webp" : "/editorial-laptop.webp"}
+              alt=""
+              fill
+              sizes="(max-width: 740px) 100vw, 40vw"
+            />
+            <div className="portrait-caption">
+              <h3>{feature.shortTitle}</h3>
               <span aria-hidden="true">↗</span>
             </div>
-            <h3>{category.shortTitle}</h3>
-            <p>{category.examples.slice(0, 2).join(" · ")}</p>
-            <span className="product-card-link">Explore recycling options</span>
           </Link>
-        ))}
-        {showDataDestruction && (
-          <a
-            className="product-card"
-            href="#security"
-            aria-haspopup="dialog"
-          >
-            <div className="product-card-top">
-              <RecyclingIcon name="drive" />
-              <span aria-hidden="true">↗</span>
-            </div>
-            <h3>Secure data destruction</h3>
-            <p>Hard drives · SSDs · Data-bearing IT equipment</p>
-            <span className="product-card-link">Explore data destruction</span>
-          </a>
         )}
+        <div className="product-grid">
+          {indexEntries.map((category) => (
+            <Link
+              className="product-card"
+              href={`/recycling/${category.slug}`}
+              key={category.slug}
+              aria-haspopup="dialog"
+              onClick={(event) => openProduct(event, `#recycle-${category.slug}`)}
+            >
+              <div className="catalog-icon">
+                <RecyclingIcon name={category.icon} />
+              </div>
+              <h3>{category.shortTitle}</h3>
+              <p>{category.examples.slice(0, 2).join(" · ")}</p>
+              <span className="catalog-arrow" aria-hidden="true">↗</span>
+            </Link>
+          ))}
+          {showDataDestruction && (
+            <a
+              className="product-card"
+              href="#security"
+              aria-haspopup="dialog"
+            >
+              <div className="catalog-icon">
+                <RecyclingIcon name="drive" />
+              </div>
+              <h3>Secure data destruction</h3>
+              <p>Hard drives · SSDs · Data-bearing IT equipment</p>
+              <span className="catalog-arrow" aria-hidden="true">↗</span>
+            </a>
+          )}
+        </div>
       </div>
       <dialog
         id="security"

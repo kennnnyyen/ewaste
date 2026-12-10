@@ -4,6 +4,7 @@ import BlogPreview from "./blog-preview";
 import Image from "next/image";
 import SiteHeader from "./site-header";
 import SiteFooter from "./site-footer";
+import RecyclingIcon from "./recycling-icon";
 import ProductFinder from "./product-finder";
 import EnquiryComposer from "./enquiry-composer";
 import { categories, enquiryUrl, faqs } from "./recycling-content";
@@ -101,57 +102,113 @@ export default function Home() {
         Skip to content
       </a>
       <SiteHeader />
-      <main id="main-content" tabIndex={-1} className="landing-page">
-        <section className="hero" id="top">
-          <div className="container hero-grid">
-            <div className="hero-copy">
-              <span className="eyebrow">
-                E-WASTE RECYCLING & RESOURCE RECOVERY
-              </span>
-              <h1>
-                Business e-waste recycling
-                <br />
-                <span>in Melbourne.</span>
-              </h1>
-              <p>
-                Clear out retired IT, recover value from eligible components
-                and arrange secure data destruction with Recore.
-              </p>
-              <p className="hero-pickup-note">Free pickup for qualifying e-waste loads.</p>
-              <div className="hero-actions">
-                <a className="button" href="#contact">
-                  Check pickup eligibility <span aria-hidden="true">↗</span>
-                </a>
-                <a className="text-link" href="#products">
-                  Find what you can recycle <span aria-hidden="true">↗</span>
-                </a>
-              </div>
-              <div className="hero-note">
-                <span className="dot" /> Whole equipment. Individual components.
-                Mixed loads.
-              </div>
-            </div>
-            <figure className="hero-visual">
-              <div className="hero-image">
-                <Image
-                  src="/recore-business-it-collection.webp"
-                  alt="Retired computer towers, monitors and a laptop in a rolling collection cage at a loading bay."
-                  fill
-                  priority
-                  sizes="(max-width: 800px) 100vw, 50vw"
-                />
-              </div>
-            </figure>
+      <main id="main-content" className="landing-page">
+        <section className="cover" id="top" aria-labelledby="cover-title">
+          <Image className="cover-photo" src="/editorial-circuit.webp" alt="" fill fetchPriority="high" loading="eager" sizes="100vw" />
+          <div className="container cover-inner">
+            <p className="cover-location"><i aria-hidden="true" /> Oakleigh South, Melbourne</p>
+            <h1 id="cover-title">E-waste, <em>reimagined.</em></h1>
+            <p className="cover-description">Recycle retired IT, recover value from eligible components and arrange secure data destruction across Melbourne and most of Victoria.</p>
+            <a className="cover-action" href="#products">Find what you can recycle <span aria-hidden="true">↓</span></a>
+          <a className="cover-pickup" href="#business-collection">Check pickup eligibility ↗</a>
           </div>
         </section>
-        <div className="intro-strip">
-          <div className="container">
-            <p><a className="certification-link" href="#certifications">ISO certifications at YP ECYCLE</a></p>
-            <span>Equipment recycling</span>
-            <span>Component recovery</span>
-            <span>Secure data destruction</span>
+        <nav className="pathways" aria-label="Explore Recore services">
+          <div className="container pathways-inner">
+            {[
+              ["server", "Equipment recycling", "#products"],
+              ["chip", "Component recovery", "#component-recovery"],
+              ["drive", "Data destruction", dataDestructionPath],
+            ].map(([icon, title, href]) => (
+              <Link href={href} key={href}><RecyclingIcon name={icon} /><span>{title}</span><b aria-hidden="true">↗</b></Link>
+            ))}
           </div>
-        </div>
+        </nav>
+
+        <section className="section" id="products" tabIndex={-1}>
+          <div className="container">
+            <div className="section-heading">
+              <div>
+                <span className="eyebrow">WHAT WE RECYCLE</span>
+                <h2>What can you <em>recycle?</em></h2>
+              </div>
+              <p>
+                Find your equipment below. Every load starts with an assessment,
+                so you know what can be accepted and how to prepare it.
+              </p>
+            </div>
+            <ProductFinder />
+            <div className="help-note">
+              <span>Not sure where your items fit?</span>
+              <a
+                href="#contact"
+              >
+                Send us a photo <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <section className="section services-section" id="services" tabIndex={-1}>
+          <div className="container">
+            <div className="section-heading">
+              <div>
+                <span className="eyebrow">OUR SERVICES</span>
+                <h2>Choose the <em>right service.</em></h2>
+              </div>
+              <p>
+                Clearing an office, managing business assets or sorting valuable
+                components? Start with the service that fits.
+              </p>
+            </div>
+            <div className="service-gallery">
+              {[
+                {
+                  title: "Equipment recycling",
+                  photo: "/editorial-rack.webp",
+                  text: "Desktops, laptops, printers, monitors and infrastructure. Share your equipment list to plan a suitable recycling handover.",
+                  link: "Explore equipment",
+                  href: "#products",
+                },
+                {
+                  title: "Component & scrap recovery",
+                  id: "component-recovery",
+                  photo: "/editorial-board.webp",
+                  text: "PCBs, processors, memory and selected computer scrap assessed for material type, grade, quantity and recovery value.",
+                  link: "Request a scrap quote",
+                  href: "#contact",
+                },
+                {
+                  title: "Secure data destruction",
+                  photo: "/editorial-drive.webp",
+                  text: dataDestructionDescription,
+                  link: "Explore data destruction",
+                  href: dataDestructionPath,
+                  id: "data-destruction-service",
+                },
+              ].map((service) => (
+                <article className="service-print" id={service.id} key={service.title}>
+                  <div className="print-photo">
+                    <Image
+                      src={service.photo}
+                      alt=""
+                      fill
+                      sizes="(max-width: 740px) 100vw, 34vw"
+                    />
+                  </div>
+                  <div className="print-caption">
+                    <h3>{service.title}</h3>
+                    <p>{service.text}</p>
+                    <Link className="text-link" href={service.href}>
+                      {service.link}
+                      <span aria-hidden="true">↗</span>
+                    </Link>
+                  </div>
+                </article>
+              ))}
+            </div>
+          </div>
+        </section>
 
         <section className="section services-section certification-section" id="certifications">
           <div className="container">
@@ -175,77 +232,6 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="section" id="products" tabIndex={-1}>
-          <div className="container">
-            <div className="section-heading">
-              <div>
-                <span className="eyebrow">01 / WHAT WE RECYCLE</span>
-                <h2>What can you recycle?</h2>
-              </div>
-              <p>
-                Find your equipment below. Every load starts with an assessment,
-                so you know what can be accepted and how to prepare it.
-              </p>
-            </div>
-            <ProductFinder />
-            <div className="help-note">
-              <span>Not sure where your items fit?</span>
-              <a
-                href="#contact"
-              >
-                Send us a photo <span aria-hidden="true">↗</span>
-              </a>
-            </div>
-          </div>
-        </section>
-
-        <section className="section services-section" id="services" tabIndex={-1}>
-          <div className="container">
-            <div className="section-heading">
-              <div>
-                <span className="eyebrow">02 / OUR SERVICES</span>
-                <h2>Choose the right service.</h2>
-              </div>
-              <p>
-                Clearing an office, managing business assets or sorting valuable
-                components? Start with the service that fits.
-              </p>
-            </div>
-            <div className="service-grid">
-              {[
-                {
-                  title: "Equipment recycling",
-                  text: "Desktops, laptops, printers, monitors and infrastructure. Share your equipment list to plan a suitable recycling handover.",
-                  link: "Explore equipment",
-                  href: "#products",
-                },
-                {
-                  title: "Component & scrap recovery",
-                  text: "PCBs, processors, memory and selected computer scrap assessed for material type, grade, quantity and recovery value.",
-                  link: "Request a scrap quote",
-                  href: "#contact",
-                },
-                {
-                  title: "Secure data destruction",
-                  text: dataDestructionDescription,
-                  link: "Explore data destruction",
-                  href: dataDestructionPath,
-                  id: "data-destruction-service",
-                },
-              ].map((service) => (
-                <article className="service-card" id={service.id} key={service.title}>
-                  <h3>{service.title}</h3>
-                  <p>{service.text}</p>
-                  <Link className="text-link" href={service.href}>
-                    {service.link}
-                    <span aria-hidden="true">↗</span>
-                  </Link>
-                </article>
-              ))}
-            </div>
-          </div>
-        </section>
-
         <section className="section" id="process" tabIndex={-1}>
           <div className="container">
             <div className="section-heading">
@@ -254,8 +240,7 @@ export default function Home() {
                 <h2>From assessment to handover.</h2>
               </div>
               <p>
-                A useful first conversation makes the rest simpler. Here’s what
-                to expect.
+                Start with your equipment list, approximate quantities and postcode. We’ll confirm the details before handover.
               </p>
             </div>
             <div className="process-grid">
@@ -268,7 +253,7 @@ export default function Home() {
               ))}
             </div>
             <div className="preparation">
-              <strong>A little preparation goes a long way.</strong>
+              <strong>Before handover</strong>
               <p>
                 Keep loose batteries, toner and damaged screens separate.
                 Confirm acceptance and handover arrangements before travelling
@@ -327,89 +312,55 @@ export default function Home() {
         <section className="section services-section" id="blog">
           <div className="container">
             <div className="section-heading">
-              <h2>From the Recore Blogs</h2>
+              <h2>Recore field notes</h2>
               <Link className="text-link" href="/blogs">View all articles ↗</Link>
             </div>
             <BlogPreview nested />
           </div>
         </section>
 
-        <section className="section contact-section" id="contact" tabIndex={-1}>
-          <div className="container contact-grid">
-            <div className="contact-intro">
-              <span className="eyebrow">CONTACT US</span>
-              <h2>Tell us about your <span>retired IT.</span></h2>
-              <p>
-                Tell us what you have and where it is. We’ll help clarify
-                suitability, the service you need and the next practical step.
-              </p>
-              <div className="contact-phone">
-                <div className="contact-phone-number">
-                  <span>CALL OR SMS HARRY</span>
-                  <span>{contactDetails.phone}</span>
-                </div>
-                <div className="contact-phone-actions" role="group" aria-label="Contact Harry by phone">
-                  <a href={contactDetails.phoneHref} aria-label={`Call Harry on ${contactDetails.phone}`}>Call Harry</a>
-                  <a href={contactDetails.smsHref} aria-label={`SMS Harry on ${contactDetails.phone}`}>SMS Harry</a>
+        <section className="section contact-section" id="contact" tabIndex={-1} aria-labelledby="contact-title">
+          <div className="container contact-layout">
+            <header className="contact-cover">
+              <Image src="/photography/contact-workbench.webp" alt="" fill sizes="(max-width: 850px) 100vw, 45vw" />
+              <div className="contact-cover-copy">
+                <span className="eyebrow">Contact Recore</span>
+                <h2 id="contact-title">Tell us about<br />your <em>retired IT.</em></h2>
+                <p>From a box of parts to an office clear-out, start with what you have and where it is.</p>
+                <div className="contact-shortcuts">
+                  <a href="#enquiry-form">Write an enquiry <span aria-hidden="true">↓</span></a>
+                  <a href={enquiryUrl()} target="_blank" rel="noopener noreferrer">WhatsApp <span aria-hidden="true">↗</span></a>
                 </div>
               </div>
-            </div>
+            </header>
+
             <EnquiryComposer />
-            <div className="contact-details">
-              <div className="contact-signals" aria-label="Helpful enquiry details">
-                <div>
-                  <span>01</span>
-                  <strong>Show the load</strong>
-                  <small>Photos help identify equipment and component categories.</small>
-                </div>
-                <div>
-                  <span>02</span>
-                  <strong>Choose your channel</strong>
-                  <small>Email your details and photos through the form, or start a WhatsApp chat.</small>
-                </div>
-                <div>
-                  <span>03</span>
-                  <strong>Keep data private</strong>
-                  <small>Share equipment views, never passwords or personal records.</small>
-                </div>
-              </div>
-              <div className="contact-direct">
-                <span>WHATSAPP</span>
-                <a
-                  href={enquiryUrl()}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  Chat on WhatsApp <span aria-hidden="true">↗</span>
-                </a>
-              </div>
-              <div className="contact-direct">
-                <span>EMAIL</span>
-                <div className="contact-emails">
+
+            <div className="contact-directory">
+              <h3>Oakleigh South</h3>
+              <dl>
+                <div><dt>Phone</dt><dd>
+                  <strong>CALL OR SMS HARRY</strong>
+                  <p>{contactDetails.phone}</p>
+                  <a href={contactDetails.phoneHref}>Call Harry</a>
+                  <a href={contactDetails.smsHref}>SMS Harry</a>
+                </dd></div>
+                <div><dt>Email</dt><dd>
                   <a href={`mailto:${contactDetails.email}`}>{contactDetails.email}</a>
                   <a href={`mailto:${contactDetails.alternateEmail}`}>{contactDetails.alternateEmail}</a>
-                </div>
-              </div>
-              <div className="contact-direct">
-                <span>ADDRESS</span>
-                <a href={contactDetails.mapsUrl} target="_blank" rel="noopener noreferrer">
-                  {contactDetails.address} <span aria-hidden="true">↗</span>
-                </a>
-              </div>
-              <iframe
-                className="contact-map"
-                src={contactDetails.mapsEmbedUrl}
-                title={`Google map of Recore at ${contactDetails.address}`}
-                width={560}
-                height={260}
-                loading="lazy"
-                referrerPolicy="strict-origin-when-cross-origin"
-              />
-              <p className="contact-note">
-                Please confirm an appointment before arranging delivery. Service
-                availability and any charges are assessed for your location and
-                load.
-              </p>
+                </dd></div>
+                <div><dt>Visit</dt><dd>
+                  <a href={contactDetails.mapsUrl} target="_blank" rel="noopener noreferrer">
+                    {contactDetails.address} <span aria-hidden="true">↗</span>
+                  </a>
+                </dd></div>
+              </dl>
+              <p>Confirm an appointment before delivery. Availability and charges depend on your location and load.</p>
+              <details className="contact-location">
+                <summary>View location map</summary>
+                <iframe title={`Recore at ${contactDetails.address}`} src={contactDetails.mapsEmbedUrl}
+                  width={560} height={240} loading="lazy" referrerPolicy="strict-origin-when-cross-origin" />
+              </details>
             </div>
           </div>
         </section>

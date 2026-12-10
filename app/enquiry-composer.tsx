@@ -22,7 +22,7 @@ function formatBytes(bytes: number) {
   if (bytes === 0) return "0 KB";
   return bytes >= 1024 * 1024
     ? `${(bytes / (1024 * 1024)).toFixed(1)} MB`
-    : `${Math.max(1, Math.round(bytes / 1024))} KB`;
+    : `${Math.ceil(bytes / 1024)} KB`;
 }
 
 function formContactIsValid(form: HTMLFormElement) {
@@ -158,16 +158,9 @@ export default function EnquiryComposer() {
   const totalImageBytes = images.reduce((total, file) => total + file.size, 0);
 
   return (
-    <form className="enquiry-form" onSubmit={submitEnquiry}>
-      <div className="enquiry-heading">
-        <span>RECOVERY INTAKE / 01</span>
-        <strong>{images.length ? `${images.length} PHOTO${images.length === 1 ? "" : "S"} READY` : "READY FOR DETAILS"}</strong>
-      </div>
-      <h3>Show us what needs a next step.</h3>
-      <p>
-        Tell us what you have and add photos if useful. We’ll review your
-        enquiry and get back to you using the contact details you provide.
-      </p>
+    <form id="enquiry-form" tabIndex={-1} aria-labelledby="enquiry-title" className="enquiry-form" onSubmit={submitEnquiry}>
+      <h3 id="enquiry-title">Equipment enquiry</h3>
+      <p>Share a few details so we can assess your equipment and get back to you.</p>
 
       <div className="enquiry-field-grid">
         <div>
@@ -205,7 +198,7 @@ export default function EnquiryComposer() {
               inputMode="tel"
               maxLength={30}
               autoComplete="tel"
-              pattern="[0-9+() .-]{6,30}"
+              pattern={String.raw`[0-9+\(\) .\-]{6,30}`}
               placeholder="04xx xxx xxx"
               onInput={(event) => event.currentTarget.setCustomValidity("")}
             />

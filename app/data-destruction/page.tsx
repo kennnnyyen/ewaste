@@ -1,3 +1,4 @@
+import ServiceIntro from "../service-intro";
 import type { Metadata } from "next";
 import Link from "next/link";
 import {
@@ -15,10 +16,10 @@ const description =
   "Arrange hard drive destruction or verified erasure for suitable drives with Recore in Melbourne. Discuss HDDs, SSDs and job documentation.";
 const url = `${siteUrl}${dataDestructionPath}`;
 const image = {
-  url: `${siteUrl}/data-destruction-machine-art.webp`,
-  width: 1024,
-  height: 1024,
-  alt: "Illustration of a physical data destruction machine",
+  url: `${siteUrl}/photography/data-intro.webp`,
+  width: 933,
+  height: 1400,
+  alt: "Stacked internal hard drives",
 };
 
 export const metadata: Metadata = {
@@ -89,20 +90,18 @@ export default function DataDestructionPage() {
             <span aria-current="page">Data destruction</span>
           </nav>
         </div>
-        <section className="category-hero">
-          <div className="container">
-            <h1>Secure data destruction in Melbourne</h1>
-            <p>
-              Recore helps businesses across {serviceArea} arrange secure data destruction
-              for loose drives and storage inside retired laptops, desktops and servers.
-              From Oakleigh South, we help you plan what to erase for reuse, what to destroy
-              and which records to request before handover.
-            </p>
-            <Link className="button" href="/#contact">
-              Request a data destruction quote <span aria-hidden="true">↗</span>
-            </Link>
-          </div>
-        </section>
+        <ServiceIntro
+          label="Data services"
+          title="Secure data destruction in Melbourne"
+          photo="/photography/data-intro.webp"
+          action="Request a data destruction quote"
+        >
+          Recore helps businesses across {serviceArea} arrange secure data destruction
+          for loose drives and storage inside retired laptops, desktops and servers.
+          From Oakleigh South, we help you plan what to erase for reuse, what to destroy
+          and which records to request before handover.
+        </ServiceIntro>
+
         <section className="section services-section" aria-labelledby="methods-heading">
           <div className="container">
             <div className="section-heading">

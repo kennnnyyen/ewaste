@@ -56,12 +56,13 @@ export default function RecyclingIcon({ name }: { name: string }) {
       viewBox="0 0 24 24"
       fill="none"
       stroke="currentColor"
-      strokeWidth="1.35"
+      strokeWidth="1.55"
       strokeLinecap="round"
       strokeLinejoin="round"
       aria-hidden="true"
     >
       {paths[name] ?? paths.board}
+      <rect x="19" y="1" width="3" height="3" fill="var(--icon-copper, #b66f46)" stroke="none" />
     </svg>
   );
 }

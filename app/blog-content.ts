@@ -15,6 +15,8 @@ type BlogArticle = {
   description: string;
   image: BlogImage;
   imageCaption?: string;
+  homeImage?: BlogImage;
+  journalImage?: BlogImage;
   topics: string[];
   example?: string;
   fieldGuide?: { lead: string[]; heading: string; bullets: string[]; closing: string };
@@ -753,10 +755,22 @@ export const articles: BlogArticle[] = [
     title: "What makes old computer parts worth recycling?",
     description: "Follow old computer parts from collection to recycling, see what recovered metals can become, and find out how to get a quote in Victoria.",
     image: {
-      src: "/e-waste-recycling-lifecycle.webp",
-      alt: "A copper ribbon leads from retired computers through a sorting workshop to recovered metal and new components",
-      width: 1440,
-      height: 810,
+      src: "/photography/story-parts.webp",
+      alt: "Hands working on a computer component with a precision tool",
+      width: 1350,
+      height: 901,
+    },
+    homeImage: {
+      src: "/photography/home-parts.webp",
+      alt: "Memory modules and processors laid out together",
+      width: 840,
+      height: 560,
+    },
+    journalImage: {
+      src: "/photography/journal-parts.webp",
+      alt: "A selection of RAM modules on a wooden surface",
+      width: 840,
+      height: 630,
     },
     topics: ["Computer scrap recycling", "Circuit board recycling", "CPU and RAM recycling", "E-waste recovery Victoria"],
     example: "A Melbourne IT team clears a storeroom and finds a box of loose server memory, a stack of mixed motherboards and six intact desktops. It photographs the memory labels and both sides of a few representative boards, then lists the desktops separately and flags that they still contain drives. Recore can use that breakdown to assess the components and discuss data handling for the desktops.",
@@ -805,10 +819,22 @@ export const articles: BlogArticle[] = [
     title: "Office IT recycling checklist for Victorian businesses",
     description: "Plan an office clean-out or IT refresh with a checklist for inventory, data handling, equipment assessment and handover.",
     image: {
-      src: "/recycling-equipment-hero.webp",
-      alt: "Illustration of retired computers, a printer and networking equipment grouped for recycling",
-      width: 1440,
-      height: 960,
+      src: "/photography/story-office.webp",
+      alt: "Workstations and partitions in an open-plan office",
+      width: 1350,
+      height: 908,
+    },
+    homeImage: {
+      src: "/photography/home-office.webp",
+      alt: "Desktop computers beside office windows",
+      width: 840,
+      height: 560,
+    },
+    journalImage: {
+      src: "/photography/journal-office.webp",
+      alt: "A row of monitors at a shared workstation",
+      width: 840,
+      height: 630,
     },
     topics: ["Office IT recycling", "E-waste recycling Victoria", "IT asset retirement", "Component recovery"],
     example: "An office is replacing 30 laptops, 12 monitors and two printers. Its IT team flags the laptops for data handling, its facilities team records the collection postcode and access hours, and both teams use the same inventory to check what leaves the office.",
@@ -842,10 +868,22 @@ export const articles: BlogArticle[] = [
     title: "Hard drive destruction vs verified software erasure",
     description: "Compare two options for retiring HDDs and SSDs, and find out what to confirm about drive reuse, custody and documentation.",
     image: {
-      src: "/data-destruction-machine-art.webp",
-      alt: "Illustration of a physical data destruction machine",
-      width: 1024,
-      height: 1024,
+      src: "/photography/story-storage.webp",
+      alt: "An opened hard disk held in a hand",
+      width: 930,
+      height: 1400,
+    },
+    homeImage: {
+      src: "/photography/home-storage.webp",
+      alt: "A portable storage device held in one hand",
+      width: 561,
+      height: 840,
+    },
+    journalImage: {
+      src: "/photography/journal-storage.webp",
+      alt: "Black and silver hard disk drive",
+      width: 840,
+      height: 560,
     },
     topics: ["Secure data destruction", "Hard drive destruction", "Verified software erasure", "SSD sanitisation"],
     example: "A business retiring 40 laptops wants to redeploy 25 and recycle the rest. It can ask about verified erasure for working drives intended for reuse and physical destruction for drives that have failed or must be destroyed under its policy. The asset register should show the outcome for each drive if serial-number tracking is required.",

@@ -6,6 +6,7 @@ export type RecyclingCategory = {
   shortTitle: string;
   group: "Equipment" | "Components";
   icon: string;
+  photo: string;
   summary: string;
   examples: string[];
   prepare: string[];
@@ -19,6 +20,7 @@ export const categories: RecyclingCategory[] = [
     shortTitle: "Computers & laptops",
     group: "Equipment",
     icon: "computer",
+    photo: "/photography/guide-laptop.webp",
     summary:
       "Recycle old desktop PCs, laptops and all-in-one computers with Recore in Oakleigh South. Enquire about a few devices or a bulk office IT load in Melbourne.",
     examples: [
@@ -41,6 +43,7 @@ export const categories: RecyclingCategory[] = [
     shortTitle: "Printers & office IT",
     group: "Equipment",
     icon: "printer",
+    photo: "/editorial-printer.webp",
     summary:
       "Make space for what comes next. Enquire about desktop printers, multifunction devices and retired electronic office equipment.",
     examples: [
@@ -63,6 +66,7 @@ export const categories: RecyclingCategory[] = [
     shortTitle: "Monitors & displays",
     group: "Equipment",
     icon: "display",
+    photo: "/editorial-monitor.webp",
     summary:
       "Find the right recycling path for retired computer monitors and displays, with the screen type and condition assessed first.",
     examples: [
@@ -85,6 +89,7 @@ export const categories: RecyclingCategory[] = [
     shortTitle: "Servers & networking",
     group: "Equipment",
     icon: "server",
+    photo: "/photography/guide-server.webp",
     summary:
       "Plan a clear exit for retired infrastructure, from individual network switches to server equipment from an IT refresh.",
     examples: [
@@ -107,6 +112,7 @@ export const categories: RecyclingCategory[] = [
     shortTitle: "Circuit boards",
     group: "Components",
     icon: "board",
+    photo: "/photography/guide-board.webp",
     summary:
       "Looking to recycle computer scrap in Melbourne? Send Recore photos and an approximate count or weight of your circuit boards and motherboards for a quote.",
     examples: [
@@ -129,6 +135,7 @@ export const categories: RecyclingCategory[] = [
     shortTitle: "CPUs, RAM & GPUs",
     group: "Components",
     icon: "chip",
+    photo: "/editorial-chip.webp",
     summary:
       "Recover the potential in loose processors, memory modules and graphics cards. Send photos so the component mix can be assessed accurately.",
     examples: [
@@ -151,6 +158,7 @@ export const categories: RecyclingCategory[] = [
     shortTitle: "Drives & storage",
     group: "Components",
     icon: "drive",
+    photo: "/photography/guide-storage.webp",
     summary:
       "Treat the data and the device as separate priorities. Discuss data destruction before recycling hard drives, SSDs or other storage media.",
     examples: [
@@ -173,6 +181,7 @@ export const categories: RecyclingCategory[] = [
     shortTitle: "Cables & peripherals",
     group: "Equipment",
     icon: "cable",
+    photo: "/editorial-cable.webp",
     summary:
       "Include the smaller items in your IT clean-out. Enquire about computer cables, keyboards, mice and selected computer accessories alongside your equipment.",
     examples: [

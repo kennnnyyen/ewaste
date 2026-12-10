@@ -64,7 +64,7 @@ for (const path of ["/", dataDestructionPath, ...categoryPaths]) {
     assert.ok(html.includes(`q=${encodeURIComponent(businessAddress)}&amp;output=embed`), "Embedded map includes the full address");
     assert.ok(graph.some((node) => node["@type"] === "WebSite"), "Website identity");
     const faq = graph.find((node) => node["@type"] === "FAQPage");
-    assert.equal(faq.mainEntity.length, [...html.matchAll(/<details(?:\s|>)/g)].length, "FAQ markup matches visible question count");
+    assert.equal(faq.mainEntity.length, [...html.matchAll(/<details\b(?![^>]*class="contact-location")[^>]*>/g)].length, "FAQ markup matches visible question count");
     assert.match(html, /<a[^>]+href="#contact"[^>]*>\s*Send us a photo/, "Photo CTA goes to contact");
     assert.doesNotMatch(html, /<h1[^>]*>\s*<span class="sr-only">/, "Main topic is visible");
   } else if (path === dataDestructionPath) {

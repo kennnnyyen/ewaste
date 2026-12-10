@@ -5,8 +5,9 @@ import SiteFooter from "./site-footer";
 export default function NotFound() {
   return (
     <>
+      <a className="skip-link" href="#main-content">Skip to content</a>
       <SiteHeader />
-      <main className="section">
+      <main id="main-content" className="section missing-page">
         <div className="container">
           <span className="eyebrow">404 / PAGE NOT FOUND</span>
           <h1>Let’s find the right path.</h1>
