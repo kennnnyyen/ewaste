@@ -10,6 +10,7 @@ async function read(path) {
   const response = await fetch(new URL(path, base), { signal: AbortSignal.timeout(15_000) });
   assert.equal(response.status, 200, `${path}: HTTP 200`);
   const html = await response.text();
+  assert.doesNotMatch(html, /instagram\.com\/recorecycle/i, `${path}: retired Instagram profile is absent`);
   pages.set(path, html);
   return html;
 }
@@ -54,7 +55,7 @@ for (const path of ["/", dataDestructionPath, ...categoryPaths]) {
     for (const address of ["info@recore-cycle.com", "sales.recore@gmail.com"]) {
       assert.ok(html.includes(`href="mailto:${address}"`), `${path}: visible email ${address}`);
     }
-    assert.match(html, /CALL OR SMS HARRY[\s\S]*?0406 406 016/, "Phone and SMS use the visible existing number");
+    assert.match(html, /<dt>.*?<span class="sr-only">Phone<\/span><\/dt><dd>0406 406 016<\/dd>/, "Phone and SMS use the visible existing number");
     for (const scheme of ["tel:", "sms:"]) {
       assert.ok(html.includes(`href="${scheme}+61406406016"`), `Visible contact action: ${scheme}`);
     }
@@ -91,12 +92,11 @@ for (const path of ["/", dataDestructionPath, ...categoryPaths]) {
         assert.ok(["mailto:info@recore-cycle.com", "mailto:sales.recore@gmail.com"].includes(href), `${path}: confirmed email link`);
       } else if (url.hostname === "wa.me") {
         assert.equal(url.pathname, "/61406406016", `${path}: current messaging number`);
-        assert.match(match[2], /WhatsApp|0406 406 016/, `${path}: external messaging action labelled`);
-      } else if (["www.linkedin.com", "www.facebook.com", "www.instagram.com", "ypecycle.com.au"].includes(url.hostname)) {
+        assert.match(match[0], /WhatsApp|0406 406 016/, `${path}: external messaging action labelled`);
+      } else if (["www.linkedin.com", "www.facebook.com", "ypecycle.com.au"].includes(url.hostname)) {
         const expectedUrl = {
           "www.linkedin.com": "https://www.linkedin.com/company/recore-cycle",
           "www.facebook.com": "https://www.facebook.com/recorecycle/",
-          "www.instagram.com": "https://www.instagram.com/recorecycle/",
           "ypecycle.com.au": "https://ypecycle.com.au/about-yp-1",
         }[url.hostname];
         assert.equal(url.href, expectedUrl, `${path}: official external link`);
@@ -157,7 +157,7 @@ for (const path of ["/blogs", ...blogPaths]) {
 const llms = await read("/llms.txt");
 assert.ok(llms.includes(origin), "AI reference identifies the canonical site");
 assert.ok(llms.includes(businessAddress), "AI reference uses the visible business address");
-assert.ok(llms.includes("Call or SMS Harry: 0406 406 016"), "AI reference reflects the visible call and SMS options");
+assert.ok(llms.includes("Call or SMS Recore: 0406 406 016"), "AI reference reflects the visible call and SMS options");
 assert.ok(llms.includes(`[Recore Blogs](${origin}/blogs)`), "AI reference points to the full article library");
 for (const match of llms.matchAll(/\[[^\]]+\]\((https?:\/\/[^)]+)\)/g)) {
   const url = new URL(match[1]);

@@ -1,5 +1,6 @@
 "use client";
 
+import ModalClose from "./modal-close";
 import { useId, useRef } from "react";
 
 const certifications = [
@@ -56,9 +57,7 @@ function CertificationTile({ standard, scope, description, example }: (typeof ce
         <div className="product-modal-header">
           <span>YP ECYCLE certifications</span>
           <form method="dialog">
-            <button type="submit" className="product-modal-close">
-              Close <span aria-hidden="true">×</span>
-            </button>
+            <ModalClose type="submit" />
           </form>
         </div>
         <div className="product-modal-body">

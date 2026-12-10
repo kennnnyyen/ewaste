@@ -44,7 +44,7 @@ export default function SiteHeader() {
           href="/#contact"
           onClick={() => closeAndFocus("/#contact")}
         >
-          Get a quote <span aria-hidden="true">↗</span>
+          Get a quote
         </Link>
         <button
           type="button"
@@ -80,7 +80,7 @@ export default function SiteHeader() {
           href="/#contact"
           onClick={() => closeAndFocus("/#contact")}
         >
-          Get a quote <span aria-hidden="true">↗</span>
+          Get a quote
         </Link>
       </div>
     </header>

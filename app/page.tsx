@@ -6,8 +6,9 @@ import SiteHeader from "./site-header";
 import SiteFooter from "./site-footer";
 import RecyclingIcon from "./recycling-icon";
 import ProductFinder from "./product-finder";
+import ContactActions, { ContactIcon } from "./contact-actions";
 import EnquiryComposer from "./enquiry-composer";
-import { categories, enquiryUrl, faqs } from "./recycling-content";
+import { categories, faqs } from "./recycling-content";
 import { collectionEligibility, organization, serviceArea, siteDescription, siteTitle, siteUrl } from "./site-config";
 import { dataDestructionPath } from "./data-destruction-content";
 import { contactDetails } from "./contact-details";
@@ -107,10 +108,9 @@ export default function Home() {
           <Image className="cover-photo" src="/editorial-circuit.webp" alt="" fill fetchPriority="high" loading="eager" sizes="100vw" />
           <div className="container cover-inner">
             <p className="cover-location"><i aria-hidden="true" /> Oakleigh South, Melbourne</p>
-            <h1 id="cover-title">E-waste, <em>reimagined.</em></h1>
+            <h1 id="cover-title">Business e-waste recycling <em>in Melbourne.</em></h1>
             <p className="cover-description">Recycle retired IT, recover value from eligible components and arrange secure data destruction across Melbourne and most of Victoria.</p>
-            <a className="cover-action" href="#products">Find what you can recycle <span aria-hidden="true">↓</span></a>
-          <a className="cover-pickup" href="#business-collection">Check pickup eligibility ↗</a>
+            <a className="cover-action" href="#products">Find what you can recycle</a>
           </div>
         </section>
         <nav className="pathways" aria-label="Explore Recore services">
@@ -129,7 +129,6 @@ export default function Home() {
           <div className="container">
             <div className="section-heading">
               <div>
-                <span className="eyebrow">WHAT WE RECYCLE</span>
                 <h2>What can you <em>recycle?</em></h2>
               </div>
               <p>
@@ -153,7 +152,6 @@ export default function Home() {
           <div className="container">
             <div className="section-heading">
               <div>
-                <span className="eyebrow">OUR SERVICES</span>
                 <h2>Choose the <em>right service.</em></h2>
               </div>
               <p>
@@ -186,14 +184,20 @@ export default function Home() {
                   href: dataDestructionPath,
                   id: "data-destruction-service",
                 },
-              ].map((service) => (
-                <article className="service-print" id={service.id} key={service.title}>
+              ].map((service, index) => (
+                <article
+                  className={index === 0 ? "service-print service-print-featured" : "service-print"}
+                  id={service.id}
+                  key={service.title}
+                >
                   <div className="print-photo">
                     <Image
                       src={service.photo}
                       alt=""
                       fill
-                      sizes="(max-width: 740px) 100vw, 34vw"
+                      sizes={index === 0
+                        ? "(max-width: 900px) 100vw, 58vw"
+                        : "(max-width: 520px) 100vw, 25vw"}
                     />
                   </div>
                   <div className="print-caption">
@@ -214,7 +218,7 @@ export default function Home() {
           <div className="container">
             <div className="section-heading">
               <div>
-                <h2>ISO and e-waste certifications</h2>
+                <h2>ISO and e-waste <em>certifications.</em></h2>
               </div>
               <div>
                 <p>Our sister company, YP ECYCLE, lists certifications for quality, environmental management, workplace safety and e-waste handling.</p>
@@ -236,22 +240,21 @@ export default function Home() {
           <div className="container">
             <div className="section-heading">
               <div>
-                <span className="eyebrow">03 / HOW IT WORKS</span>
-                <h2>From assessment to handover.</h2>
+                <h2>From assessment <em>to handover.</em></h2>
               </div>
               <p>
                 Start with your equipment list, approximate quantities and postcode. We’ll confirm the details before handover.
               </p>
             </div>
-            <div className="process-grid">
+            <ol className="process-grid">
               {steps.map(([title, text], i) => (
-                <article key={title}>
-                  <span className="step-number">0{i + 1}</span>
+                <li key={title}>
+                  <span className="step-number" aria-hidden="true">0{i + 1}</span>
                   <h3>{title}</h3>
                   <p>{text}</p>
-                </article>
+                </li>
               ))}
-            </div>
+            </ol>
             <div className="preparation">
               <strong>Before handover</strong>
               <p>
@@ -265,28 +268,33 @@ export default function Home() {
 
         <section className="recovery-band" id="business-collection">
           <div className="container recovery-band-inner">
-            <h2>Business e-waste collection in Melbourne</h2>
-            <p>
-              {collectionEligibility} Recore serves {serviceArea}.
-              If you’re clearing out an office or upgrading your IT, send us your
-              equipment list, approximate quantities and postcode. We’ll confirm
-              what we can accept, whether your load qualifies for free pickup,
-              and any applicable charges or recovery value before you book.
-            </p>
-            <a className="text-link" href="#contact">
-              Enquire about e-waste collection <span aria-hidden="true">↗</span>
-            </a>
+            <div className="collection-copy">
+              <h2>Business e-waste collection <em>in Melbourne.</em></h2>
+              <p>
+                {collectionEligibility} We cover Melbourne and most of Victoria.
+                Send your equipment list, approximate quantities and postcode.
+                We’ll confirm eligibility, any charges and any recovery value before you book.
+              </p>
+              <a className="text-link" href="#contact">
+                Enquire about e-waste collection <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+            <div className="collection-photo">
+              <Image
+                src="/recore-business-it-collection.webp"
+                alt="Retired computers, monitors and a laptop in a rolling collection cage at a loading bay"
+                fill
+                sizes="(max-width: 1392px) 100vw, 1280px"
+              />
+            </div>
           </div>
         </section>
 
         <section className="section" id="faq" tabIndex={-1}>
           <div className="container faq-layout">
             <div>
-              <span className="eyebrow">04 / FAQS</span>
               <h2>
-                E-waste recycling:
-                <br />
-                your questions answered.
+                E-waste recycling, <em>your questions answered.</em>
               </h2>
               <p>
                 Can’t see your item listed? A photo is a good place to start.
@@ -312,7 +320,7 @@ export default function Home() {
         <section className="section services-section" id="blog">
           <div className="container">
             <div className="section-heading">
-              <h2>Recore field notes</h2>
+              <h2>Recore <em>field notes.</em></h2>
               <Link className="text-link" href="/blogs">View all articles ↗</Link>
             </div>
             <BlogPreview nested />
@@ -327,10 +335,7 @@ export default function Home() {
                 <span className="eyebrow">Contact Recore</span>
                 <h2 id="contact-title">Tell us about<br />your <em>retired IT.</em></h2>
                 <p>From a box of parts to an office clear-out, start with what you have and where it is.</p>
-                <div className="contact-shortcuts">
-                  <a href="#enquiry-form">Write an enquiry <span aria-hidden="true">↓</span></a>
-                  <a href={enquiryUrl()} target="_blank" rel="noopener noreferrer">WhatsApp <span aria-hidden="true">↗</span></a>
-                </div>
+                <ContactActions />
               </div>
             </header>
 
@@ -339,17 +344,12 @@ export default function Home() {
             <div className="contact-directory">
               <h3>Oakleigh South</h3>
               <dl>
-                <div><dt>Phone</dt><dd>
-                  <strong>CALL OR SMS HARRY</strong>
-                  <p>{contactDetails.phone}</p>
-                  <a href={contactDetails.phoneHref}>Call Harry</a>
-                  <a href={contactDetails.smsHref}>SMS Harry</a>
-                </dd></div>
-                <div><dt>Email</dt><dd>
+                <div><dt><ContactIcon name="phone" /><span className="sr-only">Phone</span></dt><dd>{contactDetails.phone}</dd></div>
+                <div><dt><ContactIcon name="email" /><span className="sr-only">Email</span></dt><dd>
                   <a href={`mailto:${contactDetails.email}`}>{contactDetails.email}</a>
                   <a href={`mailto:${contactDetails.alternateEmail}`}>{contactDetails.alternateEmail}</a>
                 </dd></div>
-                <div><dt>Visit</dt><dd>
+                <div><dt><ContactIcon name="location" /><span className="sr-only">Visit</span></dt><dd>
                   <a href={contactDetails.mapsUrl} target="_blank" rel="noopener noreferrer">
                     {contactDetails.address} <span aria-hidden="true">↗</span>
                   </a>

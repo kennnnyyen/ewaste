@@ -1,4 +1,5 @@
 "use client";
+import ModalClose from "./modal-close";
 import Link from "next/link";
 import Image from "next/image";
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
@@ -47,10 +48,15 @@ export default function ProductFinder() {
     const previousOverflow = document.body.style.overflow;
     document.body.style.overflow = "hidden";
     element.showModal();
+    element.scrollTop = 0;
     return () => {
       element.close();
       document.body.style.overflow = previousOverflow;
-      if (window.location.hash !== "#contact") trigger.current?.focus({ preventScroll: true });
+      const opener = trigger.current;
+      // History traversal can focus the destination fragment after the dialog closes.
+      window.requestAnimationFrame(() => {
+        if (!element.open && window.location.hash !== "#contact") opener?.focus({ preventScroll: true });
+      });
     };
   }, [modalOpen]);
 
@@ -185,17 +191,25 @@ export default function ProductFinder() {
       >
         {modalOpen && (
           <>
-            <div className="product-modal-header">
-              <span className="eyebrow">{selected ? `${selected.group} recycling` : "IT retirement service"}</span>
-              <button type="button" className="product-modal-close" onClick={closeProduct} autoFocus>
-                Close <span aria-hidden="true">×</span>
-              </button>
+            <div className="product-modal-toolbar">
+              <ModalClose onClick={closeProduct} autoFocus />
             </div>
+            <header className="product-modal-banner">
+              <Image
+                src={selected?.photo ?? "/photography/data-intro.webp"}
+                alt=""
+                fill
+                loading="eager"
+                sizes="(max-width: 932px) calc(100vw - 32px), 900px"
+              />
+              <div className="product-modal-banner-copy">
+                <span className="eyebrow">{selected ? `${selected.group} recycling` : "Data services"}</span>
+                <h2 id="product-modal-title">{selected?.title ?? "Secure data destruction for retired IT"}</h2>
+              </div>
+            </header>
             <div className="product-modal-body">
               {selected ? (
                 <>
-                  <RecyclingIcon name={selected.icon} />
-                  <h2 id="product-modal-title">{selected.title}</h2>
                   <p className="product-modal-summary">{selected.summary}</p>
                   <div className="product-modal-details">
                     <section aria-labelledby="product-modal-items">
@@ -224,8 +238,6 @@ export default function ProductFinder() {
                 </>
               ) : (
                 <>
-                  <RecyclingIcon name="drive" />
-                  <h2 id="product-modal-title">Secure data destruction for retired IT</h2>
                   <p className="product-modal-summary">{dataDestructionSummary}</p>
                   <div className="product-modal-details">
                     <section>

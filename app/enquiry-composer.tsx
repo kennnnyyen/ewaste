@@ -341,7 +341,6 @@ export default function EnquiryComposer() {
         aria-busy={status === "sending"}
       >
         {status === "sending" ? "Sending…" : "Send enquiry by email"}
-        <span aria-hidden="true">↗</span>
       </button>
       <small className="submission-note">
         Selected photos are included in your email enquiry. Please leave out

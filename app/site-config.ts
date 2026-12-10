@@ -11,7 +11,6 @@ export const collectionEligibility = "Free pickup is available for eligible load
 export const socialProfiles = {
   linkedin: "https://www.linkedin.com/company/recore-cycle",
   facebook: "https://www.facebook.com/recorecycle/",
-  instagram: "https://www.instagram.com/recorecycle/",
 };
 
 export const organization = {
