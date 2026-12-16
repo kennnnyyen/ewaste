@@ -11,6 +11,7 @@ import {
   salePriceCents,
   saleAmount,
   referenceAmount,
+  equipmentQuote,
   type Product,
 } from "../catalogue";
 import { AddToQuote } from "../quote";
@@ -61,6 +62,7 @@ function SpecList({ rows }: { rows: string[][] }) {
 export default async function ProductPage({ params }: Props) {
   const item = lookup((await params).slug);
   const title = label(item);
+  const singleItem = equipmentQuote([item], { [item.slug]: 1 });
   const guide = guideFor(item);
   const options = products
     .filter((p) => p.model === item.model)
@@ -173,7 +175,7 @@ export default async function ProductPage({ params }: Props) {
               <AddToQuote item={item} />
               <div className="shopDirect">
                 <a
-                  href={`mailto:${contactDetails.email}?subject=${encodeURIComponent("Purchase enquiry — " + title)}`}
+                  href={`mailto:${contactDetails.email}?subject=${encodeURIComponent("Purchase enquiry — " + title)}&body=${encodeURIComponent(singleItem.message)}`}
                 >
                   Email Recore
                 </a>

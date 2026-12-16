@@ -1,3 +1,5 @@
+import { equipmentQuote } from "../../shop/catalogue";
+import products from "../../shop/products.json";
 import { NextResponse } from "next/server";
 import { Resend } from "resend";
 import { contactDetails } from "../../contact-details";
@@ -124,9 +126,24 @@ export async function POST(request: Request) {
   const phone = text(formData.get("phone"), 30);
   const company = text(formData.get("company"), 120);
   const location = text(formData.get("location"), 120);
-  const message = text(formData.get("message"), 4000);
+  let message = text(formData.get("message"), 4000);
   const service = text(formData.get("service"), 40) as Service;
   const submissionId = text(formData.get("submissionId"), 36);
+  // Rebuild shop prices from the catalogue. Older tabs only submit free text.
+  const hasCart = service === "purchase" && formData.has("cart");
+  if (hasCart) {
+    let cart;
+    try {
+      cart = JSON.parse(text(formData.get("cart"), 4096));
+    } catch {
+      return validationError();
+    }
+    if (!cart || typeof cart !== "object" || Array.isArray(cart)) return validationError();
+    const quote = equipmentQuote(products, cart);
+    const notes = text(formData.get("notes"), 1000);
+    if (!quote.valid || notes.length > 1000) return validationError();
+    message = notes ? `${quote.message}\n\nCustomer notes:\n${notes}` : quote.message;
+  }
   const phoneDigits = phone.replace(/\D/g, "");
 
   if (
@@ -139,7 +156,7 @@ export async function POST(request: Request) {
     !location ||
     location.length > 120 ||
     !message ||
-    message.length > 4000 ||
+    (!hasCart && message.length > 4000) ||
     !Object.hasOwn(serviceLabels, service) ||
     !uuidPattern.test(submissionId)
   ) {
@@ -199,6 +216,7 @@ export async function POST(request: Request) {
   const companyLabel = company || "Not provided";
   const emailLabel = email || "Not provided";
   const phoneLabel = phone || "Not provided";
+  const heading = hasCart ? "Equipment purchase enquiry" : "Equipment and approximate quantity";
   const plainText = [
     "New Recore website enquiry",
     "",
@@ -210,7 +228,7 @@ export async function POST(request: Request) {
     `Location: ${location}`,
     `Photos attached: ${attachments.length}`,
     "",
-    "Equipment and approximate quantity:",
+    heading + ":",
     message,
   ].join("\n");
   const html = `
@@ -224,8 +242,8 @@ export async function POST(request: Request) {
       <tr><th align="left">Location</th><td>${escapeHtml(location)}</td></tr>
       <tr><th align="left">Photos attached</th><td>${attachments.length}</td></tr>
     </table>
-    <h2>Equipment and approximate quantity</h2>
-    <p style="white-space: pre-wrap">${escapeHtml(message)}</p>
+    <h2>${heading}</h2>
+    <p>${escapeHtml(message).replace(/\r?\n/g, '<br>')}</p>
   `;
 
   try {

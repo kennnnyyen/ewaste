@@ -16,7 +16,7 @@ import {
   label,
   photo,
   saleAmount,
-  salePriceCents,
+  equipmentQuote,
   type Listing,
 } from "./catalogue";
 
@@ -109,26 +109,7 @@ export function QuoteProvider({
   );
   const request = useRef<{ id: string; body: string } | null>(null);
   const sending = state === "sending";
-  const selected = listings.filter((item) => Object.hasOwn(cart, item.slug));
-  const summary = selected
-    .map((item) => `${cart[item.slug]} × ${label(item)}`)
-    .join("\n");
-  const message = "Please quote for the following equipment:\n" + summary;
-  const lines = selected.map((item) => {
-    const quantity = cart[item.slug];
-    const validQuantity =
-      Number.isInteger(quantity) && quantity >= 1 && quantity <= item.quantity;
-    return {
-      item,
-      lineCents: validQuantity ? salePriceCents(item) * quantity : null,
-    };
-  });
-  const valid = lines.every(({ lineCents }) => lineCents !== null);
-  const total = valid
-    ? formatAudCents(
-        lines.reduce((sum, { lineCents }) => sum + (lineCents ?? 0), 0),
-      )
-    : "—";
+  const { lines, valid, total, message } = equipmentQuote(listings, cart);
   function update(next: Cart) {
     setCart(next);
     try {
@@ -145,11 +126,11 @@ export function QuoteProvider({
   }
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
-    if (!selected.length || !valid || sending) return;
+    if (!lines.length || !valid || sending) return;
     const form = event.currentTarget;
     const data = new FormData(form);
     data.set("message", message + "\n\n" + data.get("notes"));
-    data.delete("notes");
+    data.set("cart", JSON.stringify(cart));
     const body = JSON.stringify(Array.from(data.entries()));
     setState("sending");
     try {
@@ -180,7 +161,7 @@ export function QuoteProvider({
             onClick={() => open()}
           >
             <Bag />
-            Quote list ({selected.length})
+            Quote list ({lines.length})
           </button>
         }
       />
@@ -208,7 +189,7 @@ export function QuoteProvider({
               ×
             </button>
           </header>
-          {selected.length === 0 ? (
+          {lines.length === 0 ? (
             <div role="status">
               <p>
                 {state === "sent"

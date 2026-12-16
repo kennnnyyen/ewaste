@@ -35,3 +35,48 @@ export const formatAudCents = (cents: number) =>
 
 export const saleAmount = (item: Pick<Product, "rrp">) =>
   formatAudCents(salePriceCents(item));
+
+export function equipmentQuote(
+  listings: Listing[],
+  cart: Record<string, number>,
+) {
+  const lines = listings
+    .filter((item) => Object.hasOwn(cart, item.slug))
+    .map((item) => {
+      const quantity = cart[item.slug];
+      const valid =
+        Number.isInteger(quantity) &&
+        quantity >= 1 &&
+        quantity <= item.quantity;
+      return {
+        item,
+        quantity,
+        lineCents: valid ? salePriceCents(item) * quantity : null,
+      };
+    });
+  const valid =
+    lines.length > 0 &&
+    lines.length === Object.keys(cart).length &&
+    lines.every(({ lineCents }) => lineCents !== null);
+  const total = valid
+    ? formatAudCents(
+        lines.reduce((sum, line) => sum + (line.lineCents ?? 0), 0),
+      )
+    : "—";
+  const message = valid
+    ? [
+        "Please quote for the following equipment.",
+        `Discounted prices (${discountPercent}% below RRP), including GST`,
+        "",
+        ...lines.map(
+          ({ item, quantity, lineCents }) =>
+            `${quantity} × ${label(item)} — ${saleAmount(item)} per ${item.pack ? "pack" : "unit"} = ${formatAudCents(lineCents!)}`,
+        ),
+        "",
+        `Subtotal (incl. GST): ${total}`,
+        `Total (incl. GST): ${total}`,
+        "Please confirm availability and any delivery charges.",
+      ].join("\n")
+    : "";
+  return { lines, valid, total, message };
+}
