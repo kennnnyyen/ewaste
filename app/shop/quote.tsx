@@ -11,7 +11,14 @@ import {
 } from "react";
 import SiteHeader from "../site-header";
 import { contactDetails } from "../contact-details";
-import { label, photo, saleAmount, type Listing } from "./catalogue";
+import {
+  formatAudCents,
+  label,
+  photo,
+  saleAmount,
+  salePriceCents,
+  type Listing,
+} from "./catalogue";
 
 const key = "recore-shop-quote-v1";
 type Cart = Record<string, number>;
@@ -107,12 +114,21 @@ export function QuoteProvider({
     .map((item) => `${cart[item.slug]} × ${label(item)}`)
     .join("\n");
   const message = "Please quote for the following equipment:\n" + summary;
-  const valid = selected.every(
-    (i) =>
-      Number.isInteger(cart[i.slug]) &&
-      cart[i.slug] >= 1 &&
-      cart[i.slug] <= i.quantity,
-  );
+  const lines = selected.map((item) => {
+    const quantity = cart[item.slug];
+    const validQuantity =
+      Number.isInteger(quantity) && quantity >= 1 && quantity <= item.quantity;
+    return {
+      item,
+      lineCents: validQuantity ? salePriceCents(item) * quantity : null,
+    };
+  });
+  const valid = lines.every(({ lineCents }) => lineCents !== null);
+  const total = valid
+    ? formatAudCents(
+        lines.reduce((sum, { lineCents }) => sum + (lineCents ?? 0), 0),
+      )
+    : "—";
   function update(next: Cart) {
     setCart(next);
     try {
@@ -208,12 +224,9 @@ export function QuoteProvider({
             </div>
           ) : (
             <form onSubmit={submit}>
-              <p>
-                Choose quantities for each item. Sending a request won’t reserve
-                stock or commit you to a purchase.
-              </p>
+              <p>Choose your quantities. All prices include GST.</p>
               <fieldset disabled={sending}>
-                {selected.map((item) => (
+                {lines.map(({ item, lineCents }) => (
                   <div className="shopLine" key={item.slug}>
                     <Image
                       src={photo(item.image)}
@@ -259,6 +272,12 @@ export function QuoteProvider({
                         }
                       />
                     </label>
+                    <div className="quoteLineTotal">
+                      <span>Line total</span>
+                      <strong>
+                        {lineCents === null ? "—" : formatAudCents(lineCents)}
+                      </strong>
+                    </div>
                   </div>
                 ))}
                 {!valid && (
@@ -267,6 +286,24 @@ export function QuoteProvider({
                     each item.
                   </p>
                 )}
+                <div className="quoteTotals" aria-live="polite">
+                  <dl>
+                    <div>
+                      <dt>Subtotal</dt>
+                      <dd>{total}</dd>
+                    </div>
+                    <div className="quoteTotal">
+                      <dt>
+                        Total <span>incl. GST</span>
+                      </dt>
+                      <dd>{total}</dd>
+                    </div>
+                  </dl>
+                  <p>
+                    Equipment total. We’ll confirm any delivery charges with
+                    your quote.
+                  </p>
+                </div>
                 <input type="hidden" name="service" value="purchase" />
                 <input
                   hidden

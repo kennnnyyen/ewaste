@@ -642,6 +642,51 @@ body:has(.shopDrawer[open]) {
   margin: 0;
   font-size: 12px;
 }
+.quoteLineTotal,
+.quoteTotals dl > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  font-variant-numeric: tabular-nums;
+}
+.quoteLineTotal {
+  grid-column: 2 / -1;
+  margin-top: -8px;
+  color: #535850;
+  font-size: 13px;
+}
+.quoteLineTotal strong {
+  color: var(--ink);
+}
+.quoteTotals {
+  margin-block: 8px 22px;
+  padding: 16px 18px;
+  border-radius: 12px;
+  background: #efeee7;
+}
+.quoteTotals dl,
+.quoteTotals dd {
+  margin: 0;
+}
+.quoteTotals dl > div {
+  font-size: 14px;
+}
+.quoteTotals .quoteTotal {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid #d5d5cb;
+  font-size: clamp(17px, 4.5vw, 22px);
+  font-weight: 600;
+}
+.quoteTotals .quoteTotal span {
+  font-size: 12px;
+  font-weight: 400;
+}
+.shopPanel .quoteTotals p {
+  margin: 8px 0 0;
+  font-size: 12px;
+}
 .shopLine + label,
 .shopPanel fieldset > label:first-of-type {
   margin-top: 14px;
@@ -902,6 +947,9 @@ body:has(.shopDrawer[open]) {
   }
   .shopLine img {
     display: none;
+  }
+  .quoteLineTotal {
+    grid-column: 1 / -1;
   }
 }
 @media (prefers-reduced-motion: reduce) {

@@ -26,9 +26,12 @@ export function referenceAmount({ rrp }: Product) {
 export const discountPercent = 15;
 export const salePriceCents = ({ rrp }: Pick<Product, "rrp">) =>
   Math.round((Math.round(rrp * 100) * (100 - discountPercent)) / 100);
-export const saleAmount = (item: Pick<Product, "rrp">) =>
+export const formatAudCents = (cents: number) =>
   "A$" +
-  (salePriceCents(item) / 100).toLocaleString("en-AU", {
+  (cents / 100).toLocaleString("en-AU", {
     minimumFractionDigits: 2,
     maximumFractionDigits: 2,
   });
+
+export const saleAmount = (item: Pick<Product, "rrp">) =>
+  formatAudCents(salePriceCents(item));
