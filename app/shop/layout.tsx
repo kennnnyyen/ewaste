@@ -9,13 +9,14 @@ export default function ShopLayout({
   children: React.ReactNode;
 }) {
   const listings = products.map(
-    ({ slug, model, brand, quantity, pack, image }) => ({
+    ({ slug, model, brand, quantity, pack, image, rrp }) => ({
       slug,
       model,
       brand,
       quantity,
       pack,
       image,
+      rrp,
     }),
   );
   return (

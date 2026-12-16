@@ -3,7 +3,7 @@ import type products from "./products.json";
 export type Product = (typeof products)[number];
 export type Listing = Pick<
   Product,
-  "slug" | "model" | "brand" | "pack" | "image" | "quantity"
+  "slug" | "model" | "brand" | "pack" | "image" | "quantity" | "rrp"
 >;
 
 export const stockDate = "16 December 2026";
@@ -23,4 +23,12 @@ export function referenceAmount({ rrp }: Product) {
   );
 }
 
-export const rrp = (item: Product) => "RRP " + referenceAmount(item);
+export const discountPercent = 15;
+export const salePriceCents = ({ rrp }: Pick<Product, "rrp">) =>
+  Math.round((Math.round(rrp * 100) * (100 - discountPercent)) / 100);
+export const saleAmount = (item: Pick<Product, "rrp">) =>
+  "A$" +
+  (salePriceCents(item) / 100).toLocaleString("en-AU", {
+    minimumFractionDigits: 2,
+    maximumFractionDigits: 2,
+  });

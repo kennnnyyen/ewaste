@@ -26,16 +26,19 @@
   align-items: center;
   gap: 12px;
 }
-.buyLine strong {
+.shopBuy .shopPrice {
+  margin-top: 0;
+}
+.shopBuy .shopPriceAmounts strong {
   font-size: clamp(24px, 2vw, 32px);
   letter-spacing: -0.045em;
 }
-.buyLine span {
+.buyLine .buyStock {
   font-weight: 500;
   color: #3b5e3c;
   font-size: 14px;
 }
-.buyLine span:before {
+.buyLine .buyStock:before {
   content: "";
   display: inline-block;
   width: 7px;

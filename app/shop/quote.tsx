@@ -11,7 +11,7 @@ import {
 } from "react";
 import SiteHeader from "../site-header";
 import { contactDetails } from "../contact-details";
-import { label, photo, type Listing } from "./catalogue";
+import { label, photo, saleAmount, type Listing } from "./catalogue";
 
 const key = "recore-shop-quote-v1";
 type Cart = Record<string, number>;
@@ -196,8 +196,8 @@ export function QuoteProvider({
             <div role="status">
               <p>
                 {state === "sent"
-                  ? "Thanks, your request has been sent to Recore. We’ll contact you about pricing and availability."
-                  : "Your list is empty. Add equipment to request pricing for one or more items."}
+                  ? "Thanks, your request has been sent to Recore. We’ll contact you about availability and delivery."
+                  : "Your list is empty. Add equipment to enquire about one or more items."}
               </p>
               <button
                 className="shopButton"
@@ -224,6 +224,9 @@ export function QuoteProvider({
                     />
                     <div>
                       <strong>{label(item)}</strong>
+                      <small className="quoteItemPrice">
+                        {saleAmount(item)} per {item.pack ? "pack" : "unit"}
+                      </small>
                       <button
                         type="button"
                         aria-label={"Remove " + label(item)}

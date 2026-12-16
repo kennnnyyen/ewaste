@@ -8,11 +8,13 @@ import {
   photo,
   count,
   stockDate,
-  rrp,
+  salePriceCents,
+  saleAmount,
   referenceAmount,
   type Product,
 } from "../catalogue";
 import { AddToQuote } from "../quote";
+import { ShopPrice } from "../shop-price";
 import { Gallery } from "../gallery";
 import { ProductScene } from "../product-scene";
 import { ProductFilms } from "../film";
@@ -87,6 +89,7 @@ export default async function ProductPage({ params }: Props) {
     ["Condition", "Brand new"],
     ["Stock at " + stockDate, count(item)],
     ["Reference RRP", referenceAmount(item)],
+    ["Recore price (incl. GST)", saleAmount(item)],
   ];
   const technical = Object.entries(guide.specs);
   return (
@@ -108,6 +111,14 @@ export default async function ProductPage({ params }: Props) {
               url,
               image: views.map(({ key }) => siteUrl + photo(key)),
               itemCondition: "https://schema.org/NewCondition",
+              offers: {
+                "@type": "Offer",
+                url,
+                price: (salePriceCents(item) / 100).toFixed(2),
+                priceCurrency: "AUD",
+                seller: { "@id": organization["@id"] },
+                itemCondition: "https://schema.org/NewCondition",
+              },
               additionalProperty: [...specs, ...technical].map(
                 ([name, value]) => ({ "@type": "PropertyValue", name, value }),
               ),
@@ -149,16 +160,15 @@ export default async function ProductPage({ params }: Props) {
             )}
             <div className="shopBuy">
               <div className="buyLine">
-                <strong>{rrp(item)}</strong>
-                <span>{count(item)} left</span>
+                <ShopPrice item={item} />
+                <span className="buyStock">{count(item)} left</span>
               </div>
               <p>
-                {isPhone
-                  ? "Acquire Australia reference, incl. GST."
-                  : "Supplier reference per " +
-                    (item.pack ? "pack." : "unit.")}{" "}
-                Stock at {stockDate}.<br />
-                Request a quote for Recore’s price and current availability.
+                Recore price per {item.pack ? "pack" : "unit"}, incl. GST. RRP
+                source:{" "}
+                {isPhone ? "Acquire Australia" : "TP-Link supplier list"}.<br />
+                Stock at {stockDate}. Enquire to confirm availability and
+                delivery.
               </p>
               <AddToQuote item={item} />
               <div className="shopDirect">

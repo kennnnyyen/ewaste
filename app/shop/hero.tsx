@@ -69,8 +69,8 @@ export function ShopHero({ slides }: { slides: Slide[] }) {
           The tech <em>shop.</em>
         </h1>
         <p>
-          Brand-new TP-Link networking gear and Cisco VoIP phones. Get a quote
-          for one item or a full rollout.
+          Brand-new TP-Link networking gear and Cisco VoIP phones, priced 15%
+          below the listed RRP.
         </p>
         <a className="shopButton" href="#catalogue">
           Browse equipment <span aria-hidden="true">↓</span>

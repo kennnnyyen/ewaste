@@ -133,7 +133,7 @@ export default function Home() {
               <div className={shopFeature.copy}>
                 <p className={shopFeature.label}>New in the Recore shop</p>
                 <h2 id="equipment-shop-title">Brand-new <em>network gear.</em></h2>
-                <p>Shop TP-Link Wi-Fi routers, Deco mesh kits and access points, plus Cisco 7841 VoIP phones. Browse what’s in stock and request a quote from Recore in Oakleigh South.</p>
+                <p>Shop TP-Link Wi-Fi routers, Deco mesh kits and access points, plus Cisco 7841 VoIP phones. Prices are 15% below the listed RRP. Enquire with Recore in Oakleigh South.</p>
                 <Link className={shopFeature.action} href="/shop">
                   Browse the shop <span aria-hidden="true">↗</span>
                 </Link>

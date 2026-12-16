@@ -201,11 +201,44 @@
   border-left: 1px solid #deddd6;
   border-radius: 0 40px 40px 0;
 }
-.tilePrice {
-  font-size: 16px;
-  font-weight: 500;
+.shopPrice {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px 10px;
   margin-top: 12px;
-  letter-spacing: -0.02em;
+}
+.shopPriceAmounts {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 8px;
+}
+.shopPriceAmounts strong {
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: -0.035em;
+  font-variant-numeric: tabular-nums;
+}
+.shopReferencePrice {
+  color: #555c53;
+  font-size: 12px;
+  white-space: nowrap;
+}
+.shopDiscount {
+  display: inline-block;
+  border-radius: 50px;
+  padding: 3px 9px;
+  background: #f7e8dc;
+  color: #713c24;
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.quoteItemPrice {
+  display: block;
+  color: #535850;
+  font-variant-numeric: tabular-nums;
 }
 .mobileStock {
   display: none;
@@ -644,7 +677,12 @@ body:has(.shopDrawer[open]) {
 }
 @media (min-width: 601px) and (max-width: 1050px) {
   .shopHero:not(.shopDark):before {
-    background: linear-gradient(90deg, #edede5fa, #edede5da 37%, transparent 64%);
+    background: linear-gradient(
+      90deg,
+      #edede5fa,
+      #edede5da 37%,
+      transparent 64%
+    );
   }
   .featureControls {
     bottom: 12px;
@@ -752,9 +790,11 @@ body:has(.shopDrawer[open]) {
       transparent 70%
     );
   }
-  .tilePrice {
-    font-size: 14px;
-    margin-top: 8px;
+  .shopGrid .shopPrice {
+    margin-top: 9px;
+  }
+  .shopGrid .shopPriceAmounts strong {
+    font-size: 18px;
   }
   .mobileStock {
     display: block;

@@ -21,11 +21,11 @@ const featured = [
 const questions = [
   [
     "What does RRP mean?",
-    "RRP is the recommended retail price in Australian dollars for one item or the selected pack. These reference prices come from the TP-Link supplier list and Acquire Australia for the Cisco phone. Request a quote for Recore’s selling price.",
+    "RRP is the recommended retail price in Australian dollars for one item or the selected pack. These reference prices come from the TP-Link supplier list and Acquire Australia for the Cisco phone. Recore’s displayed prices are 15% below these references.",
   ],
   [
     "How do I buy equipment from Recore?",
-    "Add the items you want to your quote list. Enter your quantities and postcode, then send the list to Recore for pricing. You can also call or email us directly.",
+    "Add the items you want to your quote list. Enter your quantities and postcode, then send the list to Recore to confirm availability and delivery. You can also call or email us directly.",
   ],
   [
     "Can I request a bulk quote?",
@@ -83,7 +83,7 @@ export default function ShopPage() {
         <div>
           <h2>Buying from Recore</h2>
           <p>
-            Stock listed on {stockDate}.<br />
+            Prices include GST. Stock listed on {stockDate}.<br />
             We’ll confirm availability when we quote.
           </p>
           <a href={contactDetails.phoneHref}>{contactDetails.phone}</a> ·{" "}

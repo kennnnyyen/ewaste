@@ -2,9 +2,10 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
-import { count, label, photo, rrp, stockDate } from "./catalogue";
+import { count, label, photo, salePriceCents, stockDate } from "./catalogue";
 import products from "./products.json";
 import { AddToQuote } from "./quote";
+import { ShopPrice } from "./shop-price";
 
 const categories = [
   "All",
@@ -47,8 +48,10 @@ export default function Browse() {
     visible.sort((a, b) =>
       label(a).localeCompare(label(b), "en-AU", { numeric: true }),
     );
-  if (sort === "RRP low to high") visible.sort((a, b) => a.rrp - b.rrp);
-  if (sort === "RRP high to low") visible.sort((a, b) => b.rrp - a.rrp);
+  if (sort === "Price low to high")
+    visible.sort((a, b) => salePriceCents(a) - salePriceCents(b));
+  if (sort === "Price high to low")
+    visible.sort((a, b) => salePriceCents(b) - salePriceCents(a));
   if (sort === "Most stock") visible.sort((a, b) => b.quantity - a.quantity);
 
   return (
@@ -108,7 +111,7 @@ export default function Browse() {
       <div className="shopResults">
         <span role="status">
           {visible.length} {visible.length === 1 ? "product" : "products"}
-          <span> · Stock at {stockDate} · Request a quote for our price</span>
+          <span> · Stock at {stockDate} · Prices in AUD, incl. GST</span>
         </span>
         <label>
           Sort by{" "}
@@ -120,12 +123,12 @@ export default function Browse() {
             <option>Featured</option>
             <option>Name A–Z</option>
             <option>Most stock</option>
-            <option>RRP low to high</option>
-            <option>RRP high to low</option>
+            <option>Price low to high</option>
+            <option>Price high to low</option>
           </select>
         </label>
       </div>
-      <p className="mobileStock">Stock at {stockDate} · Ask for our price</p>
+      <p className="mobileStock">Stock at {stockDate} · Prices incl. GST</p>
       {!visible.length ? (
         <div className="shopEmpty">
           <h2>No matches</h2>
@@ -160,7 +163,7 @@ export default function Browse() {
                 <p>
                   {item.kind} · {item.spec.split(" · ")[0]}
                 </p>
-                <div className="tilePrice">{rrp(item)}</div>
+                <ShopPrice item={item} />
               </Link>
               <AddToQuote compact item={item} />
             </article>

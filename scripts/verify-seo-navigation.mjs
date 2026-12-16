@@ -168,7 +168,11 @@ for (const product of products) {
   assert.equal(entity.url, origin + path);
   assert.equal(entity.model, product.model);
   assert.equal(entity.itemCondition, "https://schema.org/NewCondition");
-  assert.ok(!entity.offers, "Quote only, no invented price");
+  const expectedPrice = (Math.round(Math.round(product.rrp * 100) * 85 / 100) / 100).toFixed(2);
+  assert.equal(entity.offers["@type"], "Offer", path);
+  assert.equal(entity.offers.price, expectedPrice, path);
+  assert.equal(entity.offers.priceCurrency, "AUD", path);
+  assert.equal(entity.offers.url, origin + path, path);
   assert.ok(Number.isInteger(product.quantity) && product.quantity > 0);
   assert.ok(
     entity.additionalProperty.some(
@@ -191,7 +195,14 @@ for (const product of products) {
   assert.ok(entity.additionalProperty.some(p => p.name === "Reference RRP" && p.value === amount), path);
   const units = (product.pack ? "pack" : "unit") + (product.quantity === 1 ? "" : "s");
   for (const page of [shop, html]) {
-    assert.ok(page.includes("RRP " + amount), path);
+    const sale = Number(expectedPrice).toLocaleString("en-AU", {
+      minimumFractionDigits: 2,
+      maximumFractionDigits: 2,
+    });
+    const visible = page.replaceAll("<!-- -->", "");
+    assert.ok(visible.includes("RRP " + amount), path);
+    assert.ok(visible.includes("A$" + sale), path);
+    assert.ok(visible.includes("15% below RRP"), path);
     assert.ok(page.replaceAll("<!-- -->", "").includes(`${product.quantity} ${units} left`), path);
   }
   assert.ok(Object.keys(guide.specs).length >= 3 && html.includes('id="specs"'), path);
