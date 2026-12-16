@@ -1,4 +1,5 @@
 import Link from "next/link";
+import shopFeature from "./home-shop.module.css";
 import CertificationGrid from "./certification-grid";
 import BlogPreview from "./blog-preview";
 import Image from "next/image";
@@ -52,6 +53,7 @@ export default function Home() {
           description: siteDescription,
           isPartOf: { "@id": `${siteUrl}/#website` },
           about: { "@id": `${siteUrl}/#organisation` },
+          relatedLink: `${siteUrl}/shop`,
           mainEntity: [
             { "@id": `${siteUrl}/#recycling-service` },
             { "@id": `${siteUrl}/#data-destruction-service` },
@@ -124,6 +126,30 @@ export default function Home() {
             ))}
           </div>
         </nav>
+
+        <section className={shopFeature.section} id="equipment-shop" aria-labelledby="equipment-shop-title">
+          <div className="container">
+            <div className={shopFeature.feature}>
+              <div className={shopFeature.copy}>
+                <p className={shopFeature.label}>New in the Recore shop</p>
+                <h2 id="equipment-shop-title">Brand-new <em>network gear.</em></h2>
+                <p>Shop TP-Link Wi-Fi routers, Deco mesh kits and access points, plus Cisco 7841 VoIP phones. Browse what’s in stock and request a quote from Recore in Oakleigh South.</p>
+                <Link className={shopFeature.action} href="/shop">
+                  Browse the shop <span aria-hidden="true">↗</span>
+                </Link>
+              </div>
+              <Link className={shopFeature.media} href="/shop/deco-be65-3-pack">
+                <Image
+                  src="/images/shop/deco-banner.webp"
+                  fill
+                  alt=""
+                  sizes="(max-width: 760px) 100vw, 55vw"
+                />
+                <span>TP-Link Deco BE65 <b aria-hidden="true">↗</b></span>
+              </Link>
+            </div>
+          </div>
+        </section>
 
         <section className="section" id="products" tabIndex={-1}>
           <div className="container">

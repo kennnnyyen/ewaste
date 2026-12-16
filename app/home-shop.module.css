@@ -1,0 +1,101 @@
+.section {
+  padding-block: clamp(32px, 5vw, 80px);
+  border-bottom: 1px solid var(--line);
+}
+.feature {
+  display: grid;
+  grid-template-columns: minmax(0, 0.86fr) minmax(0, 1.14fr);
+  overflow: hidden;
+  border-radius: 16px;
+  background: #20241f;
+  color: var(--paper);
+}
+.copy {
+  align-self: center;
+  padding: clamp(28px, 4vw, 68px);
+}
+.copy .label {
+  margin: 0 0 18px;
+  color: #f3ba92;
+  font:
+    600 11px/1.5 ui-monospace,
+    Menlo,
+    monospace;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.copy h2 {
+  margin: 0;
+  font:
+    400 clamp(36px, 4.3vw, 66px) / 1.04 Georgia,
+    serif;
+  letter-spacing: -0.05em;
+  text-wrap: balance;
+}
+.copy h2 em {
+  color: #f3ba92;
+  font-weight: inherit;
+}
+.copy p {
+  margin: 20px 0 24px;
+  color: #dfdfd5;
+  max-width: 42ch;
+  font-size: clamp(15px, 1.12vw, 18px);
+  line-height: 1.58;
+}
+.action {
+  display: inline-flex;
+  align-items: center;
+  gap: 24px;
+  min-height: 46px;
+  padding-inline: 19px;
+  border-radius: 50px;
+  background: #f3ba92;
+  color: #20241f;
+  font-weight: 600;
+}
+.action:hover {
+  background: #ffccaa;
+}
+.feature :focus-visible {
+  outline-color: #f3ba92;
+  outline-offset: 5px;
+}
+.media {
+  position: relative;
+  display: block;
+  min-height: 340px;
+  background: #dadcd4;
+}
+.media:focus-visible {
+  outline-offset: -6px;
+}
+.media img {
+  object-fit: cover;
+  object-position: 65% 50%;
+}
+.media span {
+  position: absolute;
+  right: 16px;
+  bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 11px 15px;
+  border-radius: 40px;
+  background: var(--paper);
+  color: var(--ink);
+  font-weight: 500;
+}
+.media:hover span {
+  background: #f3ba92;
+}
+@media (max-width: 760px) {
+  .feature {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .media {
+    min-height: 0;
+    aspect-ratio: 1.65;
+  }
+}

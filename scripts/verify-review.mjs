@@ -9,7 +9,7 @@ assert.match(html, /name="email"/, "Enquiry form collects a reply email");
 assert.match(html, /name="phone"/, "Enquiry form collects a contact number");
 assert.match(html, /id="images"[^>]+multiple/, "Enquiry form accepts multiple images");
 assert.match(html, /Send enquiry by email/, "Enquiry form submits by email");
-assert.match(html, /Chat on WhatsApp/, "WhatsApp is available as a separate chat link");
+assert.match(html, /<a [^>]*href="https:\/\/wa\.me\/61406406016\?[^"]*"[^>]*aria-label="WhatsApp[^"]*"/, "WhatsApp is available as a separate chat link");
 const categories = [
   ...new Set(
     [...html.matchAll(/href="(\/recycling\/[a-z-]+)"/g)].map(
@@ -100,6 +100,17 @@ assert.equal(
   503,
   "Unconfigured email delivery never reports success",
 );
+// Use the existing bot sink to exercise validation without sending email.
+undeliveredPayload.set("website", "automated-test");
+undeliveredPayload.set("message", "2 × Cisco IP Phone 7841");
+for (const [service, status] of [["purchase", 200], ["constructor", 400]]) {
+  undeliveredPayload.set("service", service);
+  const result = await fetch(`${base}/api/enquiry`, {
+    method: "POST",
+    body: undeliveredPayload,
+  });
+  assert.equal(result.status, status, `Service validation for ${service}`);
+}
 console.log(
   `Verified ${titles.size} content pages, email enquiry form and separate WhatsApp chat, image signature checks, crawl/social/image endpoints, category 404 and unconfigured delivery handling.`,
 );

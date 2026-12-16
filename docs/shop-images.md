@@ -1,0 +1,280 @@
+# Shop image provenance
+
+Sourced 16 December 2026. Manufacturer images illustrate each model. The listing defines the pack quantity. Several models share manufacturer photography across hardware revisions. Original image URLs document provenance only. Confirm reseller image permissions before publishing.
+
+- `deco-banner.webp` — https://static-product.tp-link.com/deco-be65_v1/img/a.jpg
+- `archer-ax10.webp` — https://static.tp-link.com/upload/image-line/1_large_20240529030144h.jpg
+- `archer-ax10-alt.webp` — https://static.tp-link.com/upload/image-line/2_large_20240529030144h.jpg
+- `archer-ax1500.webp` — https://static.tp-link.com/AX1500_F_large_1570670146005k.jpg
+- `archer-ax1500-alt.webp` — https://static.tp-link.com/AX1500_A_large_1570670155355a.jpg
+- `archer-ax1800.webp` — https://static.tp-link.com/1large_1627273016330o.jpg
+- `archer-ax1800-alt.webp` — https://static.tp-link.com/2large_1627273016557j.jpg
+- `archer-ax23.webp` — https://static.tp-link.com/1large_1627273016330o.jpg
+- `archer-ax23-alt.webp` — https://static.tp-link.com/2large_1627273016557j.jpg
+- `archer-ax53.webp` — https://static.tp-link.com/upload/image-line/Overview_AX53_01_large_20211209063330u.jpg
+- `archer-ax53-alt.webp` — https://static.tp-link.com/upload/image-line/Overview_AX53_02_large_20211209063348t.jpg
+- `archer-ax55.webp` — https://static.tp-link.com/upload/image-line/Overview_Archer_AX55_01_large_20210816012555f.jpg
+- `archer-ax55-alt.webp` — https://static.tp-link.com/upload/image-line/Overview_Archer_AX55_02_large_20210816012609l.jpg
+- `archer-ax55-pro.webp` — https://static.tp-link.com/upload/image-line/Archer_AX55_Pro_AX3000_2.5G_Multi-Gigabit_VPN_WiFi_6_Router_01_large_20220816055033n.jpg
+- `archer-ax55-pro-alt.webp` — https://static.tp-link.com/upload/image-line/Archer_AX55_Pro_AX3000_2.5G_Multi-Gigabit_VPN_WiFi_6_Router_02_large_20220816055044p.jpg
+- `archer-ax72.webp` — https://static.tp-link.com/upload/image-line/product_01_large_20210812031149e.png
+- `archer-ax72-alt.webp` — https://static.tp-link.com/upload/image-line/product_02_large_20210812031204v.jpg
+- `archer-ax72-pro.webp` — https://static.tp-link.com/upload/image-line/overview_1_large_20221208074026c.jpg
+- `archer-ax73.webp` — https://static.tp-link.com/Archer_AX73(US)1.0_A_rgb_large_1598425219977a.jpg
+- `archer-ax73-alt.webp` — https://static.tp-link.com/product_02_large_1605581295125i.jpg
+- `archer-ax80.webp` — https://static.tp-link.com/upload/image-line/Archer_AX80_AX6000_WiFi_6_2.5G_Multi-Gigabit_VPN_Router_1_large_20220916033848m.jpg
+- `archer-ax80-alt.webp` — https://static.tp-link.com/upload/image-line/Archer_AX80_AX6000_WiFi_6_2.5G_Multi-Gigabit_VPN_Router_2_large_20220916033909p.jpg
+- `archer-axe75.webp` — https://static.tp-link.com/upload/image-line/Archer_AXE75_EU_2.0_Overview_01_large_20260304073407j.jpg
+- `archer-axe75-alt.webp` — https://static.tp-link.com/upload/image-line/Archer_AXE75_EU_2.0_Overview_02_large_20260304073422u.jpg
+- `archer-be230.webp` — https://static.tp-link.com/upload/image-line/Archer_BE230_US_1.0_01_large_20231212120701s.jpg
+- `archer-be230-alt.webp` — https://static.tp-link.com/upload/image-line/Archer_BE230_US_1.0_02_large_20231212120717w.jpg
+- `archer-be550.webp` — https://static.tp-link.com/upload/image-line/01_large_20241202062256x.jpg
+- `archer-be550-alt.webp` — https://static.tp-link.com/upload/image-line/02_large_20241202062256p.jpg
+- `archer-be800.webp` — https://static.tp-link.com/upload/image-line/01_large_20240109110429s.jpg
+- `archer-be800-alt.webp` — https://static.tp-link.com/upload/image-line/09_large_20240109110558u.jpg
+- `archer-be900.webp` — https://static.tp-link.com/upload/image-line/Archer_BE900_WiFi_7_Router_with_10G_Ports_1_large_20221223105436i.jpg
+- `archer-be900-alt.webp` — https://static.tp-link.com/upload/image-line/Archer_BE900_WiFi_7_Router_with_10G_Ports_2_large_20221223105452g.jpg
+- `archer-ge550.webp` — https://static.tp-link.com/upload/image-line/Archer_GE550_EU_1.0_overview_01_large_20240702074723v.jpg
+- `archer-ge550-alt.webp` — https://static.tp-link.com/upload/image-line/Archer_GE550_EU_1.0_overview_02_large_20240702074742t.jpg
+- `archer-mr500.webp` — https://static.tp-link.com/upload/image-line/Archer_MR500_EU_1.0_1_large_20211214013844u.jpg
+- `archer-mr500-alt.webp` — https://static.tp-link.com/upload/image-line/Archer_MR500_EU_1.0_5_large_20211214013858r.jpg
+- `archer-nx200.webp` — https://static.tp-link.com/upload/image-line/NX200_EU_1.0_overview_01_large_20240226020306n.jpg
+- `archer-nx200-alt.webp` — https://static.tp-link.com/upload/image-line/NX200_EU_1.0_overview_02_large_20240226020317i.jpg
+- `archer-vr300.webp` — https://static.tp-link.com/1_large_1548314433847w.jpg
+- `archer-vr300-alt.webp` — https://static.tp-link.com/2_large_1548314443605e.jpg
+- `archer-vr400.webp` — https://static.tp-link.com/Overview_01_large_1594280638483p.jpg
+- `archer-vr400-alt.webp` — https://static.tp-link.com/Overview_03_large_1594280650662y.jpg
+- `archer-vx1800v.webp` — https://static.tp-link.com/upload/image-line/01_large_20230731035106v.jpg
+- `archer-vx1800v-alt.webp` — https://static.tp-link.com/upload/image-line/02_large_20230731035115g.jpg
+- `deco-be25.webp` — https://static.tp-link.com/upload/image-line/01-1_pack_large_20260615032051i.jpg
+- `deco-be65.webp` — https://static.tp-link.com/upload/image-line/Deco-BE65(EU&US)1_large_20230419065554s.jpg
+- `deco-be65-alt.webp` — https://static.tp-link.com/upload/image-line/02_large_20230417085453r.jpg
+- `deco-e4.webp` — https://static.tp-link.com/DecoE4(2-pack)EUV1001large_1605775391970O.jpg
+- `deco-e4-3.webp` — https://static.tp-link.com/upload/image-line/Deco_E4(2-pack)_EU_V1.0_01_large_20220828085935l.jpg
+- `deco-m4.webp` — https://static.tp-link.com/Deco_M4_01_large_1543901956214y.jpg
+- `deco-m4-alt.webp` — https://static.tp-link.com/Deco_M4_02_large_1543901965546j.jpg
+- `deco-x10.webp` — https://static.tp-link.com/upload/image-line/Deco_X10(3-pack)_Overview_01_large_20230724015438v.jpg
+- `deco-x10-2.webp` — https://static.tp-link.com/upload/image-line/Deco_X10(2-pack)_Overview_01_large_20230724015239i.jpg
+- `deco-x50.webp` — https://static.tp-link.com/upload/image-line/Deco_X50(1-pack)_Overview_01_large_20211225093734f.jpg
+- `deco-x50-alt.webp` — https://static.tp-link.com/upload/image-line/Deco_X50_Overview_02_large_20211225094042l.jpg
+- `deco-x50-dsl.webp` — https://static.tp-link.com/upload/image-line/Deco-X20-DSL_3-pack_Overview_01_large_20240315031251w.jpg
+- `deco-x50-dsl-1.webp` — https://static.tp-link.com/upload/image-line/Deco-X20-DSL_01_large_20221020122835q.jpg
+- `deco-x73-dsl.webp` — https://static.tp-link.com/upload/image-line/Deco_X73-DSL_Overview_2202_01_large_20220210084337a.jpg
+- `deco-x73-dsl-alt.webp` — https://static.tp-link.com/upload/image-line/Deco_X73-DSL_Overview_2202_02_large_20220210084346j.jpg
+- `deco-xe75-pro.webp` — https://static.tp-link.com/upload/image-line/overview_01_large_20220621025023o.jpg
+- `deco-xe75.webp` — https://static.tp-link.com/upload/image-line/Deco_XE75_EU_1.0_Overview_2_large_20220411022108b.jpg
+- `eap225-outdoor.webp` — https://static.tp-link.com/upload/image-line/EAP225-Outdoor_UN_3.2_Overview_01_large_20251029071341t.jpg
+- `eap610.webp` — https://static.tp-link.com/upload/image-line/EAP613_UN_2.0_overview_01_large_20250902082823e.jpg
+- `eap610-alt.webp` — https://static.tp-link.com/upload/image-line/EAP613_UN_2.0_overview_02_large_20250612031846w.jpg
+- `eap610-outdoor.webp` — https://static.tp-link.com/upload/image-line/EAP650-Outdoor_UN_1.20_overview_01_large_20260921014507z.jpg
+- `eap650-outdoor.webp` — https://static.tp-link.com/upload/image-line/EAP650-Outdoor_UN_1.20_overview_01_large_20260921015003p.jpg
+- `eap653.webp` — https://static.tp-link.com/upload/image-line/EAP650_EU_3.0_overview_01_large_20260206072215k.jpg
+- `eap653-alt.webp` — https://static.tp-link.com/upload/image-line/EAP650_EU_3.0_overview_02_large_20260206072229p.jpg
+- `eap655-wall.webp` — https://static.tp-link.com/upload/image-line/EAP655-Wall_UN_1.20_overview_01_large_20251226065552w.jpg
+- `eap655-wall-alt.webp` — https://static.tp-link.com/upload/image-line/EAP655-Wall_UN_1.20_overview_02_large_20251226065605a.jpg
+- `eap673-extender.webp` — https://static.tp-link.com/upload/image-line/EAP673_UN_1.0_overview_01_large_20250113062159l.jpg
+- `re450.webp` — https://static.tp-link.com/RE450_EU_4.0_01_large_1619689222128e.jpg
+- `re450-alt.webp` — https://static.tp-link.com/RE450_EU_4.0_02_large_1619689233904j.jpg
+- `re815xe.webp` — https://static.tp-link.com/upload/image-line/RE815XE_F_large_20211227064817p.png
+- `tl-pa8033p-kit.webp` — https://static.tp-link.com/TL-PA8033P_KIT_AU_2.0_01_large_1538298556369z.jpg
+- `tl-pa8033p-kit-alt.webp` — https://static.tp-link.com/TL-PA8033P_KIT_2.0_AU_10001000px_large_1573804217148i.jpg
+- `eap211-bridge-kit.webp` — https://static.tp-link.com/upload/image-line/EAP211-Bridge_kit_UN_3.0_overview_01_large_20250124012333a.jpg
+- `cisco-7841.webp` — Owner-supplied Cisco 7841 photo, 16 December 2026
+## Expanded galleries and model guides
+
+Selected from the Australian and global TP-Link and Omada catalogues and the Cisco 7841 page and 7800 Series data sheet, 16 December 2026. Product images are illustrative. Check supplied hardware revision and permission for public use.
+
+- gallery/archer-ax10-wide.webp — https://static.tp-link.com/res/images/vi/archer-ax10_v1/a.jpg
+- gallery/archer-ax10-2.webp — https://static.tp-link.com/upload/image-line/03_large_20240529030428a.jpg
+- gallery/archer-ax10-5.webp — https://static.tp-link.com/upload/image-line/Lifestyle-Images_03_large_20240529030148e.jpg
+- gallery/archer-ax10-7.webp — https://static.tp-link.com/upload/image-line/Lifestyle-Images_05_large_20240529030149o.jpg
+- gallery/archer-ax1500-wide.webp — https://static.tp-link.com/res/images/vi/archer-ax1500_us/a.jpg
+- gallery/archer-ax1500-2.webp — https://static.tp-link.com/AX1500_B_large_1570670073898d.jpg
+- gallery/archer-ax1500-3.webp — https://static.tp-link.com/Archer_AX1500_Lifestyle_02_72ppi_large_1570670095374h.jpg
+- gallery/archer-ax1500-4.webp — https://static.tp-link.com/Archer_AX1500_Lifestyle_01_72ppi_large_1570670110464g.jpg
+- gallery/archer-ax1800-wide.webp — https://static-product.tp-link.com/archer-ax23_v1/img/a.jpg
+- gallery/archer-ax1800-2.webp — https://static.tp-link.com/3large_1627273016805D.jpg
+- gallery/archer-ax1800-3.webp — https://static.tp-link.com/Overview_AX23_02_large_1627273064914q.jpg
+- gallery/archer-ax1800-5.webp — https://static.tp-link.com/Overview_AX23_04_large_1627273099820e.jpg
+- gallery/archer-ax23-wide.webp — https://static-product.tp-link.com/archer-ax23_v1/img/a.jpg
+- gallery/archer-ax23-2.webp — https://static.tp-link.com/3large_1627273016805D.jpg
+- gallery/archer-ax23-3.webp — https://static.tp-link.com/Overview_AX23_02_large_1627273064914q.jpg
+- gallery/archer-ax23-7.webp — https://static.tp-link.com/Lifestyle-Images_04_large_1627435591305m.jpg
+- gallery/archer-ax53-wide.webp — https://static-product.tp-link.com/archer-ax53_v1/img/a.jpg
+- gallery/archer-ax53-2.webp — https://static.tp-link.com/upload/image-line/3_large_20220318021533r.jpg
+- gallery/archer-ax53-3.webp — https://static.tp-link.com/upload/image-line/Overview_AX53_04_large_20220422021145r.jpg
+- gallery/archer-ax53-4.webp — https://static.tp-link.com/upload/image-line/Overview_AX53_05_large_20211209063547f.jpg
+- gallery/archer-ax55-wide.webp — https://static-product.tp-link.com/archer-ax55_v1/img/a.jpg
+- gallery/archer-ax55-2.webp — https://static.tp-link.com/upload/image-line/Archer_AX55(US)1.0_B_large_20220318035004t.png
+- gallery/archer-ax55-3.webp — https://static.tp-link.com/upload/image-line/Overview_Archer_AX55_06_large_20210816012711l.jpg
+- gallery/archer-ax55-pro-wide.webp — https://static-product.tp-link.com/archer-ax55-pro_v1/img/a.jpg
+- gallery/archer-ax55-pro-2.webp — https://static.tp-link.com/upload/image-line/Archer_AX55_Pro_AX3000_2.5G_Multi-Gigabit_VPN_WiFi_6_Router_03_large_20220816055051e.jpg
+- gallery/archer-ax55-pro-7.webp — https://static.tp-link.com/upload/image-line/Archer_AX55_Pro_AX3000_2.5G_Multi-Gigabit_VPN_WiFi_6_Router_08_large_20220816055143i.jpg
+- gallery/archer-ax72-wide.webp — https://static-product.tp-link.com/archer-ax72_v2/img/01-bg.jpg
+- gallery/archer-ax72-2.webp — https://static.tp-link.com/upload/image-line/product_03_large_20210812031219r.jpg
+- gallery/archer-ax72-3.webp — https://static.tp-link.com/upload/image-line/product_04_large_20210812031235b.jpg
+- gallery/archer-ax72-pro-wide.webp — https://static-product.tp-link.com/archer-ax72-pro_v1/img/a.jpg
+- gallery/archer-ax72-pro-1.webp — https://static.tp-link.com/upload/image-line/overview_2_large_20221208074043l.jpg
+- gallery/archer-ax72-pro-4.webp — https://static.tp-link.com/upload/image-line/overview_4_large_20221208074116x.jpg
+- gallery/archer-ax72-pro-2.webp — https://static.tp-link.com/upload/image-line/Archer_AX72_Pro(US)_1.6-328X265X120mm-H-7022510023_large_20221208074314n.png
+- gallery/archer-ax73-wide.webp — https://static.tp-link.com/assets/images/product/archer-ax73_v1/img/01-bg.jpg
+- gallery/archer-ax73-2.webp — https://static.tp-link.com/Archer_AX73(US)1.0_B_RGB_large_1598425230023k.jpg
+- gallery/archer-ax73-3.webp — https://static.tp-link.com/Archer_AX73(EU)1.0-415X265X90mm-7022507601_large_1602491876550u.jpg
+- gallery/archer-ax80-wide.webp — https://static-product.tp-link.com/archer-ax80_v1/img/a.jpg
+- gallery/archer-ax80-2.webp — https://static.tp-link.com/upload/image-line/Archer_AX80_AX6000_WiFi_6_2.5G_Multi-Gigabit_VPN_Router_3_large_20220916033918z.jpg
+- gallery/archer-ax80-7.webp — https://static.tp-link.com/upload/image-line/Archer_AX80_AX6000_WiFi_6_2.5G_Multi-Gigabit_VPN_Router_8_large_20220916034011h.jpg
+- gallery/archer-axe75-wide.webp — https://static-product.tp-link.com/archer-axe75_v1/img/a.jpg
+- gallery/archer-axe75-2.webp — https://static.tp-link.com/upload/image-line/Archer_AXE75_EU_2.0_Overview_03_large_20260304073434j.jpg
+- gallery/archer-axe75-6.webp — https://static.tp-link.com/upload/image-line/Archer_AXE75_EU_2.0_Overview_08_large_20260304073618w.jpg
+- gallery/archer-axe75-8.webp — https://static.tp-link.com/upload/image-line/Archer_AXE75_EU_2.0_Overview_10_large_20260304073727e.jpg
+- gallery/archer-be230-wide.webp — https://static-product.tp-link.com/archer-be230_v1/img/a.jpg
+- gallery/archer-be230-2.webp — https://static.tp-link.com/upload/image-line/Archer_BE230_US_1.0_03_large_20231212120731l.jpg
+- gallery/archer-be230-5.webp — https://static.tp-link.com/upload/image-line/05_large_20240516090904z.jpg
+- gallery/archer-be230-8.webp — https://static.tp-link.com/upload/image-line/08_large_20240516090952t.jpg
+- gallery/archer-be550-wide.webp — https://static-product.tp-link.com/archer-be550_v1/img/a.jpg
+- gallery/archer-be550-2.webp — https://static.tp-link.com/upload/image-line/03_large_20241202062256j.jpg
+- gallery/archer-be550-3.webp — https://static.tp-link.com/upload/image-line/04_large_20241202062257q.jpg
+- gallery/archer-be550-6.webp — https://static.tp-link.com/upload/image-line/07_large_20241202062258x.jpg
+- gallery/archer-be800-wide.webp — https://static-product.tp-link.com/archer-be800_v1/img/a.jpg
+- gallery/archer-be800-2.webp — https://static.tp-link.com/upload/image-line/02_large_20240109110541f.jpg
+- gallery/archer-be800-3.webp — https://static.tp-link.com/upload/image-line/10_large_20240109110610d.jpg
+- gallery/archer-be800-8.webp — https://static.tp-link.com/upload/image-line/Archer_BE800_WiFi_7_Router_with_10G_Ports_7_large_20230327071914n.jpg
+- gallery/archer-be900-wide.webp — https://static-product.tp-link.com/archer-be900_v1/img/a.jpg
+- gallery/archer-be900-2.webp — https://static.tp-link.com/upload/image-line/BE900(US)1.0-L_large_20230419063408k.jpg
+- gallery/archer-be900-3.webp — https://static.tp-link.com/upload/image-line/Archer_BE900_WiFi_7_Router_with_10G_Ports_3_large_20221223105526l.jpg
+- gallery/archer-be900-8.webp — https://static.tp-link.com/upload/image-line/Archer_BE900_WiFi_7_Router_with_10G_Ports_8_large_20221223105610t.jpg
+- gallery/archer-ge550-wide.webp — https://static-product.tp-link.com/archer-ge550_v1/img/a.jpg
+- gallery/archer-ge550-2.webp — https://static.tp-link.com/upload/image-line/Archer_GE550_EU_1.0_overview_03_large_20240702074759a.jpg
+- gallery/archer-ge550-3.webp — https://static.tp-link.com/upload/image-line/Archer_GE550_EU_1.0_overview_04_large_20240702074814k.jpg
+- gallery/archer-ge550-4.webp — https://static.tp-link.com/upload/image-line/Archer_GE550_EU_1.0_overview_05_large_20240702074832q.jpg
+- gallery/archer-ge550-6.webp — https://static.tp-link.com/upload/image-line/Archer_GE550_EU_1.0_A%2b_overview_10_large_20240702075134f.jpg
+- gallery/archer-mr500-wide.webp — https://static-product.tp-link.com/archer-mr500_v1/img/a.jpg
+- gallery/archer-mr500-2.webp — https://static.tp-link.com/upload/image-line/Archer_MR500_EU_1.0_4_large_20211214013910b.jpg
+- gallery/archer-mr500-3.webp — https://static.tp-link.com/upload/image-line/Archer_MR500_EU_1.0_2_large_20211214013920g.jpg
+- gallery/archer-mr500-4.webp — https://static.tp-link.com/upload/image-line/Archer_MR500_EU_1.0_7_large_20211214013934c.jpg
+- gallery/archer-nx200-wide.webp — https://static-product.tp-link.com/archer-nx200_v1/img/Banner_20240124015328g.jpg
+- gallery/archer-nx200-2.webp — https://static.tp-link.com/upload/image-line/NX200_EU_1.0_overview_03_large_20240226020331e.jpg
+- gallery/archer-nx200-4.webp — https://static.tp-link.com/upload/image-line/NX200_EU_1.0_overview_05_large_20240226020406r.jpg
+- gallery/archer-nx200-7.webp — https://static.tp-link.com/upload/image-line/NX200_EU_1.0_overview_08_large_20240226020459j.jpg
+- gallery/archer-vr300-wide.webp — https://static.tp-link.com/res/images/vi/archer-vr300_v1.2/a.jpg
+- gallery/archer-vr300-2.webp — https://static.tp-link.com/3_large_1548314453039s.jpg
+- gallery/archer-vr300-3.webp — https://static.tp-link.com/4_large_1548314468411k.jpg
+- gallery/archer-vr300-4.webp — https://static.tp-link.com/5_large_1548314481736s.jpg
+- gallery/archer-vr400-wide.webp — https://static.tp-link.com/assets/images/product/archer-vr400_v3/img/01-bg.jpg
+- gallery/archer-vr400-2.webp — https://static.tp-link.com/Overview_02_large_1594280666509j.jpg
+- gallery/archer-vr400-3.webp — https://static.tp-link.com/Overview_04_large_1594280681777p.jpg
+- gallery/archer-vx1800v-wide.webp — https://static-product.tp-link.com/archer-vx1800v_v1/img/a.jpg
+- gallery/archer-vx1800v-2.webp — https://static.tp-link.com/upload/image-line/03_large_20230731035126e.jpg
+- gallery/archer-vx1800v-3.webp — https://static.tp-link.com/upload/image-line/04_large_20230731035136a.jpg
+- gallery/archer-vx1800v-4.webp — https://static.tp-link.com/upload/image-line/5_large_20230731035146q.jpg
+- gallery/deco-be25-wide.webp — https://static-product.tp-link.com/deco-be25_v1/img/hero.webp?v2
+- gallery/deco-be25-2.webp — https://static.tp-link.com/upload/image-line/09-Deco_BE25_T_large_20260615032112x.jpg
+- gallery/deco-be25-3.webp — https://static.tp-link.com/upload/image-line/10-Deco_BE25_B_large_20260615032142j.jpg
+- gallery/deco-be25-7.webp — https://static.tp-link.com/upload/image-line/04-2.5×_Faster__Than_Standard_Gigabit__large_20260615032349u.jpg
+- gallery/deco-be65-e1.webp — https://static.tp-link.com/upload/image-line/06_Deco_BE65_Product_3_pack_large_20261123083340k.jpg
+- gallery/deco-be65-e3.webp — https://static.tp-link.com/upload/image-line/03_Deco_BE65_Top_large_20261123083341j.jpg
+- gallery/deco-be65-6.webp — https://static.tp-link.com/upload/image-line/06_large_20230417085703s.jpg
+- gallery/deco-e4-wide.webp — https://static.tp-link.com/res/images/vi/deco-e4_2_pack_v1/a.jpg
+- gallery/deco-e4-3.webp — https://static.tp-link.com/DecoE4(2-pack)EUV1004large_1605775393571S.jpg
+- gallery/deco-m4-wide.webp — https://static.tp-link.com/res/images/vi/deco-m4_3pack_v1/a.jpg
+- gallery/deco-m4-2.webp — https://static.tp-link.com/Deco_M4_03_large_1543901976400g.jpg
+- gallery/deco-m4-3.webp — https://static.tp-link.com/Deco_M4_04_large_1543901996636t.jpg
+- gallery/deco-x10-wide.webp — https://static-product.tp-link.com/deco-x10_v1/img/a.jpg
+- gallery/deco-x10-3.webp — https://static.tp-link.com/upload/image-line/Deco_X10_Overview_04_large_20230724014738i.jpg
+- gallery/deco-x10-5.webp — https://static.tp-link.com/upload/image-line/Deco_X10_Overview_06_large_20230724014739j.jpg
+- gallery/deco-x50-wide.webp — https://static-product.tp-link.com/deco-x50_1-pack_v1/img/a_20211227022342j.jpg
+- gallery/deco-x50-6.webp — https://static.tp-link.com/upload/image-line/Deco_X50_Overview_07_large_20211225113618l.jpg
+- gallery/deco-x50-3.webp — https://static.tp-link.com/upload/image-line/Deco_X50(1-pack)_Overview_04_large_20211225094059n.jpg
+- gallery/deco-x50-dsl-wide.webp — https://static-product.tp-link.com/deco-x20-dsl_3-pack_v1/img/a.jpg
+- gallery/deco-x50-dsl-e1.webp — https://static.tp-link.com/upload/image-line/Deco-X50-DSL_02_large_20221020122913v.jpg
+- gallery/deco-x50-dsl-e3.webp — https://static.tp-link.com/upload/image-line/Deco-X20-DSL_05_large_20221020122837g.jpg
+- gallery/deco-x73-dsl-wide.webp — https://static-product.tp-link.com/deco-x73-dsl_v1/img/a.jpg
+- gallery/deco-x73-dsl-2.webp — https://static.tp-link.com/upload/image-line/Deco_X73-DSL_Overview_2202_03_large_20220210084355x.jpg
+- gallery/deco-x73-dsl-8.webp — https://static.tp-link.com/upload/image-line/Deco_X73-DSL_Overview_2202_09_large_20220210084549a.jpg
+- gallery/deco-xe75-wide.webp — https://static-product.tp-link.com/deco-xe75_v1/img/a.jpg
+- gallery/deco-xe75-e0.webp — https://static.tp-link.com/upload/image-line/Deco_XE75(3pack)_EU_1.0_Overview_1_large_20220411023329e.jpg
+- gallery/deco-xe75-e1.webp — https://static.tp-link.com/upload/image-line/Deco_XE75(3pack)_EU_1.0_Overview_2_large_20220411023341d.jpg
+- gallery/deco-xe75-e2.webp — https://static.tp-link.com/upload/image-line/Deco_XE75_EU_1.0_Overview_03_large_20220411021758e.jpg
+- gallery/deco-xe75-pro-wide.webp — https://static-product.tp-link.com/deco-xe75-pro_v1/img/a.jpg
+- gallery/deco-xe75-pro-e1.webp — https://static.tp-link.com/upload/image-line/overview_02_large_20220621024250i.jpg
+- gallery/deco-xe75-pro-7.webp — https://static.tp-link.com/upload/image-line/overview_08_large_20220621024554j.jpg
+- gallery/deco-xe75-pro-5.webp — https://static.tp-link.com/upload/image-line/overview_06_large_20220621024554a.jpg
+- gallery/eap225-outdoor-wide.webp — https://static-product.tp-link.com/eap225-outdoor_v3.2/img/a.jpg?2
+- gallery/eap225-outdoor-1.webp — https://static.tp-link.com/upload/image-line/EAP225-Outdoor_UN_3.2_Overview_02_large_20251029071353c.jpg
+- gallery/eap225-outdoor-2.webp — https://static.tp-link.com/upload/image-line/EAP225-Outdoor_UN_3.2_Overview_03_large_20251029071414x.jpg
+- gallery/eap225-outdoor-3.webp — https://static.tp-link.com/upload/image-line/EAP225-Outdoor_UN_3.2_Overview_04_large_20251029071426a.jpg
+- gallery/eap225-outdoor-4.webp — https://static.tp-link.com/upload/image-line/EAP225-Outdoor_UN_3.2_Overview_05_large_20251029071438c.jpg
+- gallery/eap610-wide.webp — https://static-product.tp-link.com/eap613_v2/img/a.jpg
+- gallery/eap610-2.webp — https://static.tp-link.com/upload/image-line/EAP613_UN_2.0_overview_03_large_20250612031900g.jpg
+- gallery/eap610-3.webp — https://static.tp-link.com/upload/image-line/EAP613_UN_2.0_overview_04_large_20250612031915d.jpg
+- gallery/eap610-4.webp — https://static.tp-link.com/upload/image-line/EAP613_UN_2.0_overview_05_large_20250612031929y.jpg
+- gallery/eap610-outdoor-wide.webp — https://static-product.tp-link.com/eap650-outdoor_v1.2/img/a.jpg?3
+- gallery/eap610-outdoor-2.webp — https://static.tp-link.com/upload/image-line/EAP650-Outdoor_UN_1.20_overview_03_large_20260831074913j.jpg
+- gallery/eap610-outdoor-3.webp — https://static.tp-link.com/upload/image-line/EAP650-Outdoor_UN_1.20_overview_04_large_20260831074922i.jpg
+- gallery/eap650-outdoor-wide.webp — https://static-product.tp-link.com/eap650-outdoor_v1.2/img/a.jpg?3
+- gallery/eap650-outdoor-2.webp — https://static.tp-link.com/upload/image-line/EAP650-Outdoor_UN_1.20_overview_03_large_20260831074329c.jpg
+- gallery/eap650-outdoor-3.webp — https://static.tp-link.com/upload/image-line/EAP650-Outdoor_UN_1.20_overview_04_large_20260831074337c.jpg
+- gallery/eap653-wide.webp — https://static-product.tp-link.com/eap650_v3/web/hero-background.jpg
+- gallery/eap653-2.webp — https://static.tp-link.com/upload/image-line/EAP650_EU_3.0_overview_03_large_20260206072242u.jpg
+- gallery/eap653-3.webp — https://static.tp-link.com/upload/image-line/EAP650_EU_3.0_overview_04_large_20260206072259m.jpg
+- gallery/eap653-4.webp — https://static.tp-link.com/upload/image-line/EAP650_EU_3.0_overview_05_large_20260206072313x.jpg
+- gallery/eap655-wall-wide.webp — https://static-product.tp-link.com/eap655-wall_v1.2/img/a-1.jpg?2
+- gallery/eap655-wall-2.webp — https://static.tp-link.com/upload/image-line/EAP655-Wall_UN_1.20_overview_03_large_20251226065621c.jpg
+- gallery/eap655-wall-3.webp — https://static.tp-link.com/upload/image-line/EAP655-Wall_UN_1.20_overview_04_large_20251226065633z.jpg
+- gallery/eap673-extender-wide.webp — https://static-product.tp-link.com/eap673-extender_v1/img/a.jpg
+- gallery/eap673-extender-1.webp — https://static.tp-link.com/upload/image-line/EAP673_UN_1.0_overview_02_large_20250113062211k.jpg
+- gallery/eap673-extender-2.webp — https://static.tp-link.com/upload/image-line/EAP673_UN_1.0_overview_03_large_20250113062222c.jpg
+- gallery/re450-wide.webp — https://static-product.tp-link.com/re450_v4/img/a_20210426072158.jpg
+- gallery/re450-2.webp — https://static.tp-link.com/RE450_EU_4.0_03_large_1619689244970w.jpg
+- gallery/re450-3.webp — https://static.tp-link.com/RE450_EU_4.0_04_large_1619689271291i.jpg
+- gallery/re815xe-wide.webp — https://static-product.tp-link.com/re815xe_v1/img/a.jpg
+- gallery/re815xe-2.webp — https://static.tp-link.com/upload/image-line/RE815XE_US_1.0_05_large_20220921035840n.jpg
+- gallery/re815xe-3.webp — https://static.tp-link.com/upload/image-line/RE815XE_US_1.0_03_large_20220921035857j.jpg
+- gallery/re815xe-4.webp — https://static.tp-link.com/upload/image-line/RE815XE_US_1.0_07_large_20220921035911a.jpg
+- gallery/tl-pa8033p-kit-wide.webp — https://static.tp-link.com/res/images/vi/tl-pa8033pkit_v2/a.jpg
+- gallery/tl-pa8033p-kit-2.webp — https://static.tp-link.com/TL-PA8033P_KIT_AU_2.0_02_large_1538298565836p.jpg
+- gallery/eap211-bridge-kit-wide.webp — https://static-page.tp-link.com/solution/omada-long-distance-wireless-bridge/img/a.jpg?3
+- gallery/eap211-bridge-kit-1.webp — https://static.tp-link.com/upload/image-line/EAP211-Bridge_kit_UN_3.0_overview_02_large_20250124012344c.jpg
+- gallery/eap211-bridge-kit-2.webp — https://static.tp-link.com/upload/image-line/EAP211-Bridge_kit_UN_3.0_overview_03_large_20250124012356f.jpg
+- gallery/eap211-bridge-kit-3.webp — https://static.tp-link.com/upload/image-line/EAP211-Bridge_kit_UN_3.0_overview_04_large_20250520110853z.jpg
+- gallery/cisco-7841-wide.webp — https://www.cisco.com/c/dam/en/us/products/collateral/collaboration-endpoints/unified-ip-phone-7800-series/data-sheet-c78-729488.docx/_jcr_content/renditions/data-sheet-c78-729488_0.png
+- gallery/cisco-7841-0.webp — https://www.cisco.com/c/dam/assets/swa/img/600/unified-ip-phone-7841-600x400.jpg
+- gallery/cisco-7841-4.webp — https://www.cisco.com/c/en/us/products/collaboration-endpoints/unified-ip-phone-7800-series/index/_jcr_content/Grid/category_atl_1c33/layout-category-atl/anchor_info_410e.img.png/1603306746946.png
+- gallery/deco-e4-rear-2.webp — https://static.tp-link.com/DecoE4(2-pack)EUV1002large_1605775392602T.jpg
+- gallery/deco-e4-rear-3.webp — https://static.tp-link.com/upload/image-line/Deco_E4(2-pack)_EU_V1.0_02_large_20220828085956b.jpg
+- gallery/deco-x50-dsl-trio.webp — https://static.tp-link.com/upload/image-line/Deco-X20-DSL_3-pack_Overview_02_large_20240315031251k.jpg
+
+## Verified video references
+
+- TP-Link Global Support — [Unboxing of TP-Link Archer BE800 WiFi 7 Router](https://www.youtube.com/watch?v=0rAyGTixLQg)
+- TP-Link Systems Inc. — [How To: Setup the TP-Link Deco Mesh WiFi System](https://www.youtube.com/watch?v=5F03chUcwxQ)
+- TP-Link Global Support — [A Newly Updated TP-Link Deco Mesh solution](https://www.youtube.com/watch?v=7-k8pE7HF30)
+- TP-Link Global Support — [Archer AX80 — AX6000 8-Stream WiFi 6 Router with 2.5G Port](https://www.youtube.com/watch?v=K9nUt7ZBz0Q)
+- TP-Link Global Support — [Unboxing of TP-Link Archer GE550 WiFi 7 Gaming Router](https://www.youtube.com/watch?v=LKS96-OEjhE)
+- TP-Link Global Support — [TP Link Archer AX Series (Archer AX10) Setup](https://www.youtube.com/watch?v=Max48ktqVnQ)
+- TP-Link Global Support — [What is WiFi 7? Who needs WiFi 7? | TP-Link WiFi 7 Technology](https://www.youtube.com/watch?v=NhVdaOMGvaU)
+- TP-Link Global Support — [TP-Link's AXE5400 Tri-Band Mesh Wi-Fi 6E System - Deco XE75](https://www.youtube.com/watch?v=RWLQYH_8RpE)
+- TP-Link Global Support — [Archer BE800 — BE19000 Tri-Band WiFi 7 Router with built-in LED screen](https://www.youtube.com/watch?v=aneHdb2bIms)
+- TP-Link Systems Inc. — [TP-Link RE450 AC1750 Dual Band Wireless Range Extender](https://www.youtube.com/watch?v=bOntvUMWQH8)
+- TP-Link Systems Inc. — [What is WiFi 6? Fastest WiFi? Learn about New AX WiFi Routers from TP-Link!](https://www.youtube.com/watch?v=bQTc72t64z0)
+- TP-Link Global Support — [Deco Whole Home Mesh WiFi 7 Overview — True Whole Home Multi-Gigabit Mesh WiFi 7 System](https://www.youtube.com/watch?v=hxvem8VbbE0)
+- TP-Link Global Support — [HomeShield](https://www.youtube.com/watch?v=it2iw-bYVNE)
+- TP-Link Global Support — [TP-Link Archer BE230｜Exploring the New Era of Home Wi-Fi](https://www.youtube.com/watch?v=jjvHqusavhc)
+- TP-Link Global Support — [TP-Link Archer BE900｜24.4Gbps Quad-Band WiFi 7 Router](https://www.youtube.com/watch?v=lpShmqwdbzk)
+- Cisco Collaboration Technical Marketing — [Cisco IP Phone 7800 Series Tutorial](https://www.youtube.com/watch?v=nHCGROATnsI)
+- TP-Link Global Support — [WiFi 6E - Beyond the Boundaries of WiFi 6](https://www.youtube.com/watch?v=t73VNQdmrpU)
+- TP-Link Global Support — [How to Set up TP-Link Wireless Router Archer AX73 & AX21](https://www.youtube.com/watch?v=5nZY1M_RH-k)
+- TP-Link Global Support — [How to Set up TP-Link 4G WiFi Router](https://www.youtube.com/watch?v=GW2NyB_LT6M)
+- TP-Link Global Support — [How to configure the wireless router mode for TP Link DSL modem router](https://www.youtube.com/watch?v=dpmO10tSStA)
+- TP-Link Global Support — [How to set up a TP-Link Wi-Fi 6 VDSL/ADSL Modem Router (Take Archer VX1800v as an example)?](https://www.youtube.com/watch?v=1LsjM5T2uiY)
+- TP-Link Systems Inc. — [introduction to TP-Link Power Line adapters](https://www.youtube.com/watch?v=ziWUI88dGLY)
+- TP-Link Global Support — [How to set up TP-Link powerline adapters](https://www.youtube.com/watch?v=JFo_obQH0Y0)
+- TP-Link Global Support — [Omada AC1200 Gigabit Indoor/Outdoor Access Point | TP-Link EAP225-Outdoor](https://www.youtube.com/watch?v=IfGFGT4yF8o)
+- TP-Link Global Support — [How to Set Up the Whole Network of Gateway, Switches, and EAPs Using Omada SDN Controller | TP-Link](https://www.youtube.com/watch?v=-mkU3rI9coE)
+- TP-Link Global Support — [How to: Build an Omada Mesh Network via the Omada SDN Controller](https://www.youtube.com/watch?v=XkM20V__JDA)
+- TP-Link Global Support — [How to: Set Up Omada EAP Bridge KIT (Standalone Mode)](https://www.youtube.com/watch?v=AQcr_lr6-Mw)
+- TP-Link Global Support — [How to Set Up the Omada EAP Bridge KIT via Omada SDN Controller](https://www.youtube.com/watch?v=wqfbexjGwMg)
+
+## Reference prices
+
+TP-Link RRPs use the supplier’s Standard RRP column per pack or item. For Cisco, Acquire Australia lists A$1,358.50 including GST for [CP-7841-K9=](https://acquireit.com.au/p/cisco/ip-sip-phones/cisco-up-phone-7841-cp-7841-k9-488480) and [CP-7841-3PCC-K9=](https://acquireit.com.au/p/cisco/ip-sip-phones/cisco-ip-phone-7841-for-3rd-party-call-control-cp-7841-3pcc-k9-3059843). These are reference prices as of 16 December 2026. The actual phone SKU and Recore selling prices remain unconfirmed.

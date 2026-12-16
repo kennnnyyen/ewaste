@@ -1,0 +1,516 @@
+.shopDetail {
+  gap: clamp(34px, 5vw, 90px);
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  align-items: start;
+}
+.productIntro {
+  padding-block: 12px;
+}
+.productIntro h1 {
+  font-size: clamp(38px, 4vw, 68px);
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+.shop .productIntro .shopSubtitle {
+  font-size: clamp(16px, 1.3vw, 21px);
+  letter-spacing: -0.02em;
+}
+.productIntro > p:not(.shopSubtitle) {
+  font-size: 16px;
+  max-width: 62ch;
+}
+.shopBuy .buyLine {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+.buyLine strong {
+  font-size: clamp(24px, 2vw, 32px);
+  letter-spacing: -0.045em;
+}
+.buyLine span {
+  font-weight: 500;
+  color: #3b5e3c;
+  font-size: 14px;
+}
+.buyLine span:before {
+  content: "";
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  background: #507951;
+  border-radius: 100%;
+  margin-right: 7px;
+  vertical-align: 2px;
+}
+.shopBuy .shopButton {
+  margin-top: 3px;
+  min-height: 54px;
+  font-size: 16px;
+}
+.shopBuy .shopDirect {
+  justify-content: center;
+  gap: 26px;
+  margin-top: 18px;
+}
+.detailLinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 26px;
+  margin-top: 26px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+  font-size: 14px;
+  color: #80482f;
+}
+.detailLinks a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 42px;
+}
+.detailLinks a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.gallery button,
+.photoDialog button,
+.filmList button {
+  background: none;
+  color: inherit;
+  border: none;
+  padding: 0;
+}
+.photoStage {
+  border-radius: 16px;
+  background: #efefea;
+  position: relative;
+  aspect-ratio: 1.22;
+  overflow: hidden;
+  touch-action: pan-y pinch-zoom;
+}
+.gallery .shopCondition {
+  left: 22px;
+  top: 22px;
+  pointer-events: none;
+  background: #fbfaf6eb;
+  border-radius: 40px;
+  padding: 7px 12px;
+}
+.gallery .photoView {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  cursor: zoom-in;
+}
+.photoView:focus-visible {
+  outline-offset: -5px;
+}
+.photoView img {
+  object-fit: contain;
+  padding: 10% 10% 13%;
+  mix-blend-mode: multiply;
+}
+.wideView img {
+  padding: 0;
+  mix-blend-mode: normal;
+}
+.expandIcon,
+.galleryArrows,
+.photoTop button,
+.productScene span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 30px;
+  background: #fffef9ed;
+  color: var(--ink);
+}
+.expandIcon,
+.productScene span {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  width: 44px;
+  height: 44px;
+}
+.photoStage .galleryArrows {
+  position: absolute;
+  bottom: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.galleryArrows {
+  gap: 4px;
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.galleryArrows button,
+.photoTop button {
+  width: 44px;
+  height: 44px;
+  font-size: 22px;
+  border-radius: 100%;
+}
+.galleryArrows button:hover,
+.photoTop button:hover,
+.photoView:hover .expandIcon {
+  background: var(--ink);
+  color: white;
+}
+.photoRail {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+}
+.photoRail button {
+  width: min(19%, 104px);
+  min-width: 0;
+  aspect-ratio: 1.22;
+  border: 1px solid transparent;
+  border-radius: 9px;
+  overflow: hidden;
+  background: #eeeee9;
+  transition: border-color 0.15s;
+}
+.photoRail button[aria-pressed="true"] {
+  border-color: var(--ink);
+  box-shadow: 0 0 0 1px var(--ink);
+}
+.photoRail button:hover {
+  border-color: var(--ink);
+}
+.photoRail img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  padding: 5%;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+.photoRail button:last-child img {
+  object-fit: cover;
+  padding: 0;
+  mix-blend-mode: normal;
+}
+.photoDialog {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  max-height: none;
+  border: none;
+  background: #fff;
+  color: var(--ink);
+  padding: 0;
+  overscroll-behavior: contain;
+}
+.photoDialog[open] {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+}
+.photoDialog::backdrop {
+  background: white;
+  overscroll-behavior: contain;
+  overflow: hidden;
+}
+.photoTop,
+.photoBottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px clamp(16px, 4vw, 72px);
+  gap: 14px;
+  background: var(--paper);
+}
+.photoTop strong {
+  font-size: 16px;
+  font-weight: 500;
+}
+.photoTop button {
+  font-size: 30px;
+  flex-shrink: 0;
+}
+.photoBottom {
+  font-size: 14px;
+}
+.zoomArea {
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+.zoomArea button {
+  display: block;
+  width: 100%;
+  height: 100%;
+  cursor: zoom-in;
+  touch-action: pan-y pinch-zoom;
+}
+.zoomArea button:focus-visible {
+  outline-offset: -6px;
+}
+.zoomArea .zoomed {
+  width: 185%;
+  height: 185%;
+  cursor: zoom-out;
+  touch-action: auto;
+}
+.zoomArea img {
+  display: block;
+  object-fit: contain;
+  width: 100%;
+  height: 100%;
+}
+.productScene {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  color: inherit;
+  text-align: left;
+  cursor: zoom-in;
+  aspect-ratio: 2.4;
+  max-width: 1920px;
+  margin: auto;
+  overflow: hidden;
+  background: #f0eee7;
+}
+.productScene img {
+  object-fit: cover;
+  object-position: center;
+}
+.productScene.phoneFamily {
+  background: white;
+}
+.phoneFamily img {
+  object-fit: contain;
+  padding: 4% 5% max(6%, 54px);
+}
+.phoneFamily small {
+  position: absolute;
+  left: 5%;
+  bottom: 18px;
+  font-size: clamp(11px, 1.2vw, 16px);
+  max-width: 72%;
+}
+.productScene span {
+  top: auto;
+  bottom: 20px;
+  font-size: 22px;
+}
+.story,
+.specColumns,
+.filmLayout {
+  display: grid;
+  gap: clamp(32px, 6vw, 100px);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.story {
+  padding-block: clamp(42px, 6vw, 105px);
+}
+.story h2,
+.productFilm h2 {
+  margin-top: 20px;
+  font-size: clamp(36px, 4.1vw, 72px);
+  letter-spacing: -0.052em;
+  text-wrap: balance;
+}
+.story p {
+  font-size: clamp(16px, 1.22vw, 21px);
+}
+.story p:first-child {
+  color: #20251f;
+}
+.story h3 {
+  margin: 24px 0 8px;
+  font-size: 18px;
+  letter-spacing: -0.02em;
+}
+.shop .shopSpecs {
+  display: block;
+}
+.specColumns {
+  margin-block: 26px 34px;
+}
+.shopSpecs .specColumns dl {
+  margin: 0;
+}
+.shopSpecs .specColumns dl div {
+  grid-template-columns: 38% 1fr;
+  overflow-wrap: anywhere;
+}
+.specColumns dd {
+  font-weight: 500;
+}
+.specNote {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+.specNote p {
+  max-width: 74ch;
+  font-size: 14px;
+}
+.specNote a {
+  white-space: nowrap;
+}
+.productFilm {
+  background: #1a1e1b;
+  color: #fcfaf1;
+  padding-block: clamp(46px, 6vw, 100px);
+}
+.productFilm .shopKicker {
+  color: #f3ba92;
+}
+.filmLayout {
+  grid-template-columns: minmax(0, 0.72fr) minmax(0, 1.28fr);
+  align-items: center;
+}
+.filmLayout iframe {
+  display: block;
+  border: none;
+  border-radius: 12px;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16/9;
+  background: #111;
+}
+.filmLayout a {
+  display: inline-block;
+  margin-top: 25px;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+.filmList {
+  margin-top: 28px;
+  display: grid;
+}
+.filmList button {
+  text-align: left;
+  border-top: 1px solid #444b42;
+  padding: 14px 0;
+  display: flex;
+  gap: 12px;
+}
+.filmList button[aria-pressed="true"],
+.filmList button:hover {
+  color: #f3ba92;
+}
+.shopEnd {
+  align-items: center;
+  grid-template-columns: 1.45fr 1fr;
+}
+.shopEnd p {
+  margin-top: 18px;
+}
+.shopEnd > div:last-child {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+@media (max-width: 1000px) {
+  .photoStage {
+    aspect-ratio: 1;
+  }
+  .shopDetail {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .photoView:not(.wideView) img {
+    padding: 16% 10% 20%;
+  }
+  .photoRail {
+    gap: 7px;
+  }
+  .productIntro {
+    padding: 0;
+  }
+}
+@media (max-width: 780px) {
+  .shopDetail,
+  .story,
+  .specColumns,
+  .filmLayout,
+  .shopEnd {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .photoStage {
+    aspect-ratio: 1.25;
+    max-height: 450px;
+  }
+  .photoView:not(.wideView) img {
+    padding: 10% 12% 14%;
+  }
+  .productScene {
+    aspect-ratio: 1.85;
+  }
+  .productScene img {
+    object-position: 65% center;
+  }
+  .story {
+    gap: 20px;
+  }
+  .specColumns {
+    gap: 0;
+  }
+  .specNote {
+    flex-direction: column;
+    align-items: start;
+  }
+  .filmLayout {
+    gap: 24px;
+  }
+  .shopEnd > div:last-child {
+    align-items: flex-start;
+  }
+  .shopEnd button {
+    width: 100%;
+  }
+}
+@media (max-width: 540px) {
+  .photoStage {
+    aspect-ratio: 1.05;
+  }
+  .photoView:not(.wideView) img {
+    padding: 15% 9% 19%;
+  }
+  .gallery .shopCondition {
+    left: 12px;
+    top: 12px;
+  }
+  .expandIcon {
+    right: 10px;
+    top: 8px;
+  }
+  .photoStage .galleryArrows {
+    bottom: 9px;
+  }
+  .photoRail button {
+    min-height: 44px;
+  }
+  .shopDetail h1 {
+    font-size: clamp(34px, 9vw, 48px);
+  }
+  .detailLinks {
+    gap: 6px 16px;
+    font-size: 13px;
+  }
+  .shopSpecs .specColumns dl div {
+    font-size: 14px;
+  }
+  .shop .shopSpecs {
+    padding-block: 36px;
+  }
+  .photoBottom {
+    font-size: 12px;
+  }
+  .productScene span {
+    bottom: 9px;
+    right: 9px;
+  }
+}

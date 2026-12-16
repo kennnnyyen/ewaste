@@ -1,0 +1,1472 @@
+{
+  "Archer AX10": {
+    "headline": "A wired desk and wireless living room",
+    "feature": "Four LAN ports leave space for a desktop, TV, printer and console. You can give visitors a separate network on either Wi-Fi band.",
+    "tip": "Already have a router? Connect the AX10 by Ethernet and select access point mode to extend coverage in another room.",
+    "banner": "gallery/archer-ax10-wide",
+    "gallery": [
+      {
+        "key": "gallery/archer-ax10-2",
+        "caption": "Rear ports"
+      },
+      {
+        "key": "gallery/archer-ax10-5",
+        "caption": "On a shelf"
+      },
+      {
+        "key": "gallery/archer-ax10-7",
+        "caption": "Living room placement"
+      }
+    ],
+    "specs": {
+      "2.4 GHz max.": "300 Mbps",
+      "5 GHz max.": "1,201 Mbps",
+      "Modes": "Router or access point",
+      "Mesh": "EasyMesh compatible",
+      "Antennas": "4",
+      "Body size": "260.2 × 135.0 × 38.6 mm"
+    },
+    "videos": [
+      {
+        "id": "Max48ktqVnQ",
+        "title": "Set up the Archer AX10"
+      },
+      {
+        "id": "bQTc72t64z0",
+        "title": "How Wi-Fi 6 works"
+      }
+    ]
+  },
+  "Archer AX1500": {
+    "headline": "Two bands for a home office",
+    "feature": "Keep older smart devices on 2.4 GHz and connect a nearby laptop over 5 GHz. The four fixed antennas fold upright, so allow space above the shelf.",
+    "tip": "This model accepts an Ethernet internet feed. If your service arrives over a telephone line, keep a compatible modem in front of it.",
+    "banner": "gallery/archer-ax1500-wide",
+    "gallery": [
+      {
+        "key": "gallery/archer-ax1500-2",
+        "caption": "Rear ports"
+      },
+      {
+        "key": "gallery/archer-ax1500-3",
+        "caption": "Desk setup"
+      },
+      {
+        "key": "gallery/archer-ax1500-4",
+        "caption": "Home office placement"
+      }
+    ],
+    "specs": {
+      "2.4 GHz max.": "300 Mbps",
+      "5 GHz max.": "1,201 Mbps",
+      "Modes": "Router or access point",
+      "Mesh": "EasyMesh compatible",
+      "Antennas": "4",
+      "Body size": "260.2 × 135.0 × 38.6 mm"
+    },
+    "videos": [
+      {
+        "id": "bQTc72t64z0",
+        "title": "How Wi-Fi 6 works"
+      }
+    ]
+  },
+  "Archer AX1800": {
+    "headline": "More capacity for shared connections",
+    "feature": "Both bands support Wi-Fi 6. Compared with an AX1500 model, the 2.4 GHz band has a higher rated link speed for compatible devices farther from the router.",
+    "tip": "Choose a central position for the four antennas. Use the four wired LAN ports for devices that stay in one place.",
+    "banner": "gallery/archer-ax1800-wide",
+    "gallery": [
+      {
+        "key": "gallery/archer-ax1800-2",
+        "caption": "Rear ports"
+      },
+      {
+        "key": "gallery/archer-ax1800-3",
+        "caption": "Top angle"
+      },
+      {
+        "key": "gallery/archer-ax1800-5",
+        "caption": "Overhead view"
+      }
+    ],
+    "specs": {
+      "2.4 GHz max.": "574 Mbps",
+      "5 GHz max.": "1,201 Mbps",
+      "Modes": "Router or access point",
+      "Mesh": "EasyMesh compatible",
+      "Antennas": "4",
+      "Body size": "260.2 × 135.0 × 38.6 mm"
+    },
+    "videos": [
+      {
+        "id": "Max48ktqVnQ",
+        "title": "Archer AX series setup with the AX10"
+      }
+    ]
+  },
+  "Archer AX23": {
+    "headline": "One router, room to expand",
+    "feature": "The AX23 supports EasyMesh with compatible devices. Start with a single router and add a node if a separate floor or rear room has patchy coverage.",
+    "tip": "If you already have Ethernet in that room, use access point mode behind your main router. Check EasyMesh and firmware compatibility before combining devices.",
+    "banner": "gallery/archer-ax23-wide",
+    "gallery": [
+      {
+        "key": "gallery/archer-ax23-2",
+        "caption": "Rear ports"
+      },
+      {
+        "key": "gallery/archer-ax23-3",
+        "caption": "Top angle"
+      },
+      {
+        "key": "gallery/archer-ax23-7",
+        "caption": "Console placement"
+      }
+    ],
+    "specs": {
+      "2.4 GHz max.": "574 Mbps",
+      "5 GHz max.": "1,201 Mbps",
+      "Modes": "Router or access point",
+      "Mesh": "EasyMesh compatible",
+      "Antennas": "4",
+      "Body size": "260.2 × 135.0 × 38.6 mm"
+    },
+    "videos": [
+      {
+        "id": "bQTc72t64z0",
+        "title": "How Wi-Fi 6 works"
+      }
+    ]
+  },
+  "Archer AX53": {
+    "headline": "Wide channels for large transfers",
+    "feature": "The 5 GHz radio supports a 160 MHz channel, useful when moving large project files between a compatible laptop and local storage.",
+    "tip": "Check whether your laptop supports 160 MHz. In a crowded apartment block, a narrower channel can perform better when neighbouring networks compete for space.",
+    "banner": "gallery/archer-ax53-wide",
+    "gallery": [
+      {
+        "key": "gallery/archer-ax53-2",
+        "caption": "Rear ports"
+      },
+      {
+        "key": "gallery/archer-ax53-3",
+        "caption": "Channel width diagram"
+      },
+      {
+        "key": "gallery/archer-ax53-4",
+        "caption": "Retail packaging example"
+      }
+    ],
+    "specs": {
+      "2.4 GHz max.": "574 Mbps",
+      "5 GHz max.": "2,402 Mbps",
+      "Modes": "Router or access point",
+      "Mesh": "EasyMesh compatible",
+      "Antennas": "4",
+      "Body size": "260.2 × 135 × 41.6 mm"
+    },
+    "videos": [
+      {
+        "id": "bQTc72t64z0",
+        "title": "How Wi-Fi 6 works"
+      }
+    ]
+  },
+  "Archer AX55": {
+    "headline": "Local storage without a second computer",
+    "feature": "Plug a compatible drive into the USB 3.0 port for shared files. The four Gigabit LAN ports remain available for devices such as a TV or workstation.",
+    "tip": "The internet port is Gigabit Ethernet. For a faster wired handoff, compare this model with the AX55 Pro before ordering.",
+    "banner": "gallery/archer-ax55-wide",
+    "gallery": [
+      {
+        "key": "gallery/archer-ax55-2",
+        "caption": "Rear ports"
+      },
+      {
+        "key": "gallery/archer-ax55-3",
+        "caption": "Retail packaging example"
+      }
+    ],
+    "specs": {
+      "2.4 GHz max.": "574 Mbps",
+      "5 GHz max.": "2,402 Mbps",
+      "Modes": "Router or access point",
+      "Mesh": "EasyMesh compatible",
+      "Antennas": "4",
+      "USB": "USB 3.0",
+      "Body size": "261.1 × 134.5 × 41.0 mm"
+    },
+    "videos": [
+      {
+        "id": "5nZY1M_RH-k",
+        "title": "Archer router setup with the AX73 and AX21"
+      }
+    ]
+  },
+  "Archer AX55 Pro": {
+    "headline": "Choose where the faster port goes",
+    "feature": "The flexible 2.5 Gbps socket can face your internet service or a device on your network. The other WAN/LAN socket handles Gigabit Ethernet.",
+    "tip": "You get one 2.5 Gbps port. If both your modem and computer need separate multi-gigabit connections, consider a model with two faster ports.",
+    "banner": "gallery/archer-ax55-pro-wide",
+    "gallery": [
+      {
+        "key": "gallery/archer-ax55-pro-2",
+        "caption": "Port guide"
+      },
+      {
+        "key": "gallery/archer-ax55-pro-7",
+        "caption": "Overhead view"
+      }
+    ],
+    "specs": {
+      "2.4 GHz max.": "574 Mbps",
+      "5 GHz max.": "2,402 Mbps",
+      "Modes": "Router or access point",
+      "Mesh": "EasyMesh compatible",
+      "Antennas": "4",
+      "USB": "USB 3.0",
+      "Body size": "261.1 × 134.5 × 41.0 mm"
+    },
+    "videos": [
+      {
+        "id": "5nZY1M_RH-k",
+        "title": "Archer router setup with the AX73 and AX21"
+      }
+    ]
+  },
+  "Archer AX72": {
+    "headline": "A busy household on two bands",
+    "feature": "The six antennas and four-stream 5 GHz radio let several compatible devices share wireless capacity. The separate 2.4 GHz band suits smaller connected devices.",
+    "tip": "Allow room for the antennas and ventilation. If the internet connection exceeds a gigabit, look at the AX72 Pro for a faster WAN option.",
+    "banner": "gallery/archer-ax72-wide",
+    "gallery": [
+      {
+        "key": "gallery/archer-ax72-2",
+        "caption": "Rear ports"
+      },
+      {
+        "key": "gallery/archer-ax72-3",
+        "caption": "Retail packaging example"
+      }
+    ],
+    "specs": {
+      "2.4 GHz max.": "574 Mbps",
+      "5 GHz max.": "4,804 Mbps",
+      "Modes": "Router or access point",
+      "Antennas": "6",
+      "USB": "USB 3.0",
+      "Body size": "272.5 × 147.2 × 49.2 mm"
+    },
+    "videos": [
+      {
+        "id": "5nZY1M_RH-k",
+        "title": "Archer router setup with the AX73 and AX21"
+      }
+    ]
+  },
+  "Archer AX72 Pro": {
+    "headline": "A faster wired connection for AX5400 Wi-Fi",
+    "feature": "The Pro model adds a configurable 2.5 Gbps port. It can take a fast connection from a modem or connect to compatible network storage.",
+    "tip": "Use the USB 3.0 port for a supported drive. Check the file system of an existing drive before relying on router-based sharing.",
+    "banner": "gallery/archer-ax72-pro-wide",
+    "gallery": [
+      {
+        "key": "gallery/archer-ax72-pro-1",
+        "caption": "USB connection"
+      },
+      {
+        "key": "gallery/archer-ax72-pro-4",
+        "caption": "WAN and LAN guide"
+      },
+      {
+        "key": "gallery/archer-ax72-pro-2",
+        "caption": "Retail packaging example"
+      }
+    ],
+    "specs": {
+      "2.4 GHz max.": "574 Mbps",
+      "5 GHz max.": "4,804 Mbps",
+      "Modes": "Router or access point",
+      "Antennas": "6",
+      "USB": "USB 3.0",
+      "Body size": "272.5 × 147.2 × 49.2 mm"
+    },
+    "videos": [
+      {
+        "id": "bQTc72t64z0",
+        "title": "How Wi-Fi 6 works"
+      }
+    ]
+  },
+  "Archer AX73": {
+    "headline": "Wired storage for several users",
+    "feature": "Two LAN connections can work together with compatible storage equipment. This can increase total throughput when more than one device is reading files.",
+    "tip": "Static link aggregation needs support at both ends. A single download may still run at the speed of one Gigabit link.",
+    "banner": "gallery/archer-ax73-wide",
+    "gallery": [
+      {
+        "key": "gallery/archer-ax73-2",
+        "caption": "Rear ports"
+      },
+      {
+        "key": "gallery/archer-ax73-3",
+        "caption": "Retail packaging example"
+      }
+    ],
+    "specs": {
+      "2.4 GHz max.": "574 Mbps",
+      "5 GHz max.": "4,804 Mbps",
+      "Modes": "Router or access point",
+      "Antennas": "6",
+      "USB": "USB 3.0",
+      "Body size": "272.5 × 147.2 × 49.2 mm"
+    },
+    "videos": [
+      {
+        "id": "5nZY1M_RH-k",
+        "title": "Archer router setup with the AX73 and AX21"
+      }
+    ]
+  },
+  "Archer AX80": {
+    "headline": "Eight streams in a vertical design",
+    "feature": "The AX80 divides eight streams across two Wi-Fi bands. Its upright enclosure keeps the antennas inside the footprint of the router.",
+    "tip": "Connect a compatible media drive via USB or reserve the 2.5 Gbps port for network storage. Leave overhead clearance when placing the unit in a cabinet.",
+    "banner": "gallery/archer-ax80-wide",
+    "gallery": [
+      {
+        "key": "gallery/archer-ax80-2",
+        "caption": "Port guide"
+      },
+      {
+        "key": "gallery/archer-ax80-7",
+        "caption": "Standing profile"
+      }
+    ],
+    "specs": {
+      "2.4 GHz max.": "1,148 Mbps",
+      "5 GHz max.": "4,804 Mbps",
+      "Modes": "Router or access point",
+      "Antennas": "4",
+      "USB": "USB 3.0",
+      "Body size": "200 × 189 × 59 mm"
+    },
+    "videos": [
+      {
+        "id": "K9nUt7ZBz0Q",
+        "title": "Explore the Archer AX80"
+      }
+    ]
+  },
+  "Archer AXE75": {
+    "headline": "A separate band for newer devices",
+    "feature": "Wi-Fi 6E adds 6 GHz alongside 5 and 2.4 GHz. A compatible laptop near the router can use this band while older devices keep their usual connections.",
+    "tip": "Check the radio support on your devices and the router hardware version. Port specifications can differ between revisions.",
+    "banner": "gallery/archer-axe75-wide",
+    "gallery": [
+      {
+        "key": "gallery/archer-axe75-2",
+        "caption": "Rear ports"
+      },
+      {
+        "key": "gallery/archer-axe75-6",
+        "caption": "Wired connection guide"
+      },
+      {
+        "key": "gallery/archer-axe75-8",
+        "caption": "Coverage diagram"
+      }
+    ],
+    "specs": {
+      "2.4 GHz max.": "574 Mbps",
+      "5 GHz max.": "2,402 Mbps",
+      "6 GHz max.": "2,402 Mbps",
+      "Modes": "Router or access point",
+      "Mesh": "EasyMesh compatible",
+      "Antennas": "6",
+      "USB": "USB 2.0",
+      "Body size": "272.5 × 147.2 × 49.2 mm"
+    },
+    "videos": [
+      {
+        "id": "t73VNQdmrpU",
+        "title": "What Wi-Fi 6E adds"
+      }
+    ]
+  },
+  "Archer BE230": {
+    "headline": "Wi-Fi 7 with a wired path to your desk",
+    "feature": "A 2.5 Gbps WAN port and a separate 2.5 Gbps LAN port let your modem and desktop use fast wired links at the same time.",
+    "tip": "This dual-band model operates on 2.4 and 5 GHz. Choose a tri-band model if your devices specifically need the 6 GHz band.",
+    "banner": "gallery/archer-be230-wide",
+    "gallery": [
+      {
+        "key": "gallery/archer-be230-2",
+        "caption": "Rear ports"
+      },
+      {
+        "key": "gallery/archer-be230-5",
+        "caption": "Multi-gigabit connections"
+      },
+      {
+        "key": "gallery/archer-be230-8",
+        "caption": "Retail packaging example"
+      }
+    ],
+    "specs": {
+      "2.4 GHz max.": "688 Mbps",
+      "5 GHz max.": "2,882 Mbps",
+      "Mesh": "EasyMesh compatible",
+      "Antennas": "4",
+      "USB": "USB 3.0"
+    },
+    "videos": [
+      {
+        "id": "jjvHqusavhc",
+        "title": "Explore the Archer BE230"
+      }
+    ]
+  },
+  "Archer BE550": {
+    "headline": "Four desks. One router.",
+    "feature": "Each LAN port supports up to 2.5 Gbps. Connect a workstation, a storage server and two more wired devices without adding a switch. The separate WAN port handles the internet connection.",
+    "tip": "The 6 GHz band gives newer devices their own space close to the router. A Wi-Fi 7 client with Multi-Link Operation can use multiple bands together.",
+    "banner": "gallery/archer-be550-wide",
+    "gallery": [
+      {
+        "key": "gallery/archer-be550-2",
+        "caption": "Rear ports"
+      },
+      {
+        "key": "gallery/archer-be550-3",
+        "caption": "Front panel"
+      },
+      {
+        "key": "gallery/archer-be550-6",
+        "caption": "Internal antenna diagram"
+      }
+    ],
+    "specs": {
+      "2.4 GHz max.": "688 Mbps",
+      "5 GHz max.": "2,880 Mbps",
+      "6 GHz max.": "5,760 Mbps",
+      "Modes": "Router or access point",
+      "Mesh": "EasyMesh compatible",
+      "Antennas": "6",
+      "USB": "USB 3.0",
+      "Body size": "76 × 231.7 × 203 mm"
+    },
+    "videos": [
+      {
+        "id": "NhVdaOMGvaU",
+        "title": "Who needs Wi-Fi 7?"
+      }
+    ]
+  },
+  "Archer BE800": {
+    "headline": "Two ways to connect at 10 Gbps",
+    "feature": "One high-speed port accepts RJ45 Ethernet. The other combines RJ45 and SFP+ in a single interface, so you can choose a cable type to suit the uplink.",
+    "tip": "Only one connector on the combo port can be active at a time. Check the compatibility of your SFP+ module and switch before ordering.",
+    "banner": "gallery/archer-be800-wide",
+    "gallery": [
+      {
+        "key": "gallery/archer-be800-2",
+        "caption": "LED display"
+      },
+      {
+        "key": "gallery/archer-be800-3",
+        "caption": "Rear ports"
+      },
+      {
+        "key": "gallery/archer-be800-8",
+        "caption": "Living room placement"
+      }
+    ],
+    "specs": {
+      "2.4 GHz max.": "1,376 Mbps",
+      "5 GHz max.": "5,760 Mbps",
+      "6 GHz max.": "11,520 Mbps",
+      "Modes": "Router or access point",
+      "Mesh": "EasyMesh compatible",
+      "Antennas": "8",
+      "USB": "USB 3.0",
+      "Body size": "96 × 302 × 262.5 mm"
+    },
+    "videos": [
+      {
+        "id": "aneHdb2bIms",
+        "title": "Explore the Archer BE800"
+      },
+      {
+        "id": "0rAyGTixLQg",
+        "title": "Unbox the Archer BE800"
+      },
+      {
+        "id": "NhVdaOMGvaU",
+        "title": "Who needs Wi-Fi 7?"
+      }
+    ]
+  },
+  "Archer BE900": {
+    "headline": "Separate radios for a crowded network",
+    "feature": "The BE900 has two 5 GHz radios in addition to 2.4 GHz and 6 GHz. A second 5 GHz network can separate groups of devices without moving them to a different frequency band.",
+    "tip": "The two 10 Gbps interfaces suit a fast uplink and a local server. The front touchscreen brings network information within reach.",
+    "banner": "gallery/archer-be900-wide",
+    "gallery": [
+      {
+        "key": "gallery/archer-be900-2",
+        "caption": "Opposite angle"
+      },
+      {
+        "key": "gallery/archer-be900-3",
+        "caption": "Rear ports"
+      },
+      {
+        "key": "gallery/archer-be900-8",
+        "caption": "Tabletop placement"
+      }
+    ],
+    "specs": {
+      "2.4 GHz max.": "1,376 Mbps",
+      "5 GHz-2 max.": "5,760 Mbps",
+      "5 GHz-1 max.": "5,760 Mbps",
+      "6 GHz max.": "11,520 Mbps",
+      "Modes": "Router or access point",
+      "Mesh": "EasyMesh compatible",
+      "Antennas": "12",
+      "USB": "USB 3.0 and USB 2.0",
+      "Body size": "96 × 302 × 262.5 mm"
+    },
+    "videos": [
+      {
+        "id": "lpShmqwdbzk",
+        "title": "Explore the Archer BE900"
+      },
+      {
+        "id": "NhVdaOMGvaU",
+        "title": "Who needs Wi-Fi 7?"
+      }
+    ]
+  },
+  "Archer GE550": {
+    "headline": "Keep a wired lane for the gaming PC",
+    "feature": "Connect the PC to the 5 Gbps gaming port and use the remaining 2.5 Gbps ports for consoles or storage. A separate 5 Gbps WAN port connects to the modem.",
+    "tip": "Traffic prioritisation can help when the local connection is busy. Match the Ethernet adapter on your gaming machine to the port speed you want.",
+    "banner": "gallery/archer-ge550-wide",
+    "gallery": [
+      {
+        "key": "gallery/archer-ge550-2",
+        "caption": "Side profile"
+      },
+      {
+        "key": "gallery/archer-ge550-3",
+        "caption": "Opposite angle"
+      },
+      {
+        "key": "gallery/archer-ge550-4",
+        "caption": "Port and antenna layout"
+      },
+      {
+        "key": "gallery/archer-ge550-6",
+        "caption": "Gaming desk"
+      }
+    ],
+    "specs": {
+      "2.4 GHz max.": "574 Mbps",
+      "5 GHz max.": "2,882 Mbps",
+      "6 GHz max.": "5,764 Mbps",
+      "Modes": "Router or access point",
+      "USB": "USB 3.0"
+    },
+    "videos": [
+      {
+        "id": "LKS96-OEjhE",
+        "title": "Unbox the Archer GE550"
+      }
+    ]
+  },
+  "Archer MR500": {
+    "headline": "A mobile connection for a temporary site",
+    "feature": "Two detachable LTE antennas receive the mobile signal. The router shares that connection with wireless devices and equipment that needs an Ethernet socket.",
+    "tip": "Check the mobile operator’s coverage at the installation address. A compatible nano SIM and active data plan are needed for mobile service.",
+    "banner": "gallery/archer-mr500-wide",
+    "gallery": [
+      {
+        "key": "gallery/archer-mr500-2",
+        "caption": "Top angle"
+      },
+      {
+        "key": "gallery/archer-mr500-3",
+        "caption": "Front angle"
+      },
+      {
+        "key": "gallery/archer-mr500-4",
+        "caption": "Tabletop placement"
+      }
+    ],
+    "specs": {
+      "2.4 GHz max.": "300 Mbps",
+      "5 GHz max.": "867 Mbps",
+      "Body size": "202 × 141 × 33.6 mm",
+      "Mobile service": "4G+ LTE Cat 6",
+      "Antennas": "2 detachable LTE antennas"
+    },
+    "videos": [
+      {
+        "id": "GW2NyB_LT6M",
+        "title": "Set up a TP-Link 4G router"
+      }
+    ]
+  },
+  "Archer NX200": {
+    "headline": "Bring 5G to a wired office",
+    "feature": "The NX200 shares mobile data over Wi-Fi 6 and Gigabit Ethernet. An Ethernet WAN/LAN port also gives you a way to connect fixed broadband.",
+    "tip": "Try a position near a window for mobile reception. Check the carrier bands and SIM plan for the site before choosing an external antenna.",
+    "banner": "gallery/archer-nx200-wide",
+    "gallery": [
+      {
+        "key": "gallery/archer-nx200-2",
+        "caption": "Rear ports"
+      },
+      {
+        "key": "gallery/archer-nx200-4",
+        "caption": "Placement guide"
+      },
+      {
+        "key": "gallery/archer-nx200-7",
+        "caption": "Retail packaging example"
+      }
+    ],
+    "specs": {
+      "2.4 GHz max.": "574 Mbps",
+      "5 GHz max.": "1,201 Mbps",
+      "Body size": "99 × 99 × 190 mm",
+      "Mobile service": "5G and 4G LTE",
+      "Antenna inputs": "2 external 5G/4G sockets"
+    },
+    "videos": [
+      {
+        "id": "bQTc72t64z0",
+        "title": "How Wi-Fi 6 works"
+      }
+    ]
+  },
+  "Archer VR300": {
+    "headline": "One box for a copper line",
+    "feature": "The RJ11 input connects to a compatible ADSL or VDSL service. A separate guest network gives visitors internet access without sharing your main Wi-Fi password.",
+    "tip": "The Ethernet sockets top out at 100 Mbps. If you regularly transfer large files between computers, a model with Gigabit LAN may suit you better.",
+    "banner": "gallery/archer-vr300-wide",
+    "gallery": [
+      {
+        "key": "gallery/archer-vr300-2",
+        "caption": "Rear ports"
+      },
+      {
+        "key": "gallery/archer-vr300-3",
+        "caption": "Band guide"
+      },
+      {
+        "key": "gallery/archer-vr300-4",
+        "caption": "DSL connection diagram"
+      }
+    ],
+    "specs": {
+      "2.4 GHz max.": "300 Mbps",
+      "5 GHz max.": "867 Mbps",
+      "Body size": "230 × 144 × 37 mm"
+    },
+    "videos": [
+      {
+        "id": "dpmO10tSStA",
+        "title": "Use a DSL modem router in wireless router mode"
+      }
+    ]
+  },
+  "Archer VR400": {
+    "headline": "Connect over DSL today, Ethernet later",
+    "feature": "Use the DSL socket for compatible copper broadband. If the service changes to an Ethernet handoff, one LAN port can become the WAN input.",
+    "tip": "In Ethernet WAN mode, three dedicated Gigabit LAN ports remain for wired equipment. Confirm the service type and login details with your provider.",
+    "banner": "gallery/archer-vr400-wide",
+    "gallery": [
+      {
+        "key": "gallery/archer-vr400-2",
+        "caption": "Rear ports"
+      },
+      {
+        "key": "gallery/archer-vr400-3",
+        "caption": "Tabletop placement"
+      }
+    ],
+    "specs": {
+      "2.4 GHz max.": "300 Mbps",
+      "5 GHz max.": "867 Mbps",
+      "Body size": "215.6 × 124.6 × 31.6 mm",
+      "USB": "USB 2.0"
+    },
+    "videos": [
+      {
+        "id": "dpmO10tSStA",
+        "title": "Use a DSL modem router in wireless router mode"
+      }
+    ]
+  },
+  "Archer VX1800v": {
+    "headline": "Keep an analogue phone on a VoIP service",
+    "feature": "The two small RJ11 sockets do different jobs. One takes the DSL line and the other connects an analogue phone to the router’s voice service.",
+    "tip": "Ask whether your provider supports third-party modem routers and supplies SIP credentials. Some voice services require the provider’s own equipment.",
+    "banner": "gallery/archer-vx1800v-wide",
+    "gallery": [
+      {
+        "key": "gallery/archer-vx1800v-2",
+        "caption": "Front angle"
+      },
+      {
+        "key": "gallery/archer-vx1800v-3",
+        "caption": "Wireless feature guide"
+      },
+      {
+        "key": "gallery/archer-vx1800v-4",
+        "caption": "Retail packaging example"
+      }
+    ],
+    "specs": {
+      "2.4 GHz max.": "574 Mbps",
+      "5 GHz max.": "1,201 Mbps",
+      "Body size": "260.2 × 135.0 × 41.6 mm",
+      "Voice": "1 FXS socket, SIP",
+      "DSL": "VDSL2 up to profile 35b, ADSL"
+    },
+    "videos": [
+      {
+        "id": "1LsjM5T2uiY",
+        "title": "Set up the Archer VX1800v"
+      }
+    ]
+  },
+  "Deco BE25": {
+    "headline": "Two fast ports in every room",
+    "feature": "Both Ethernet ports on each Deco support 2.5 Gbps. Use a cable to link the nodes and keep wireless capacity available for phones and laptops.",
+    "tip": "This is a dual-band Wi-Fi 7 system. It suits homes using 2.4 and 5 GHz devices, including homes with Ethernet already installed between rooms.",
+    "banner": "gallery/deco-be25-wide",
+    "gallery": [
+      {
+        "key": "gallery/deco-be25-2",
+        "caption": "Top view"
+      },
+      {
+        "key": "gallery/deco-be25-3",
+        "caption": "Rear ports"
+      },
+      {
+        "key": "gallery/deco-be25-7",
+        "caption": "Multi-gigabit port detail"
+      }
+    ],
+    "specs": {
+      "2.4 GHz max.": "688 Mbps",
+      "5 GHz max.": "4,324 Mbps",
+      "Modes": "Router or access point",
+      "Node link": "Wireless or Ethernet backhaul",
+      "Body size": "150 × 150 × 62 mm"
+    },
+    "videos": [
+      {
+        "id": "NhVdaOMGvaU",
+        "title": "Who needs Wi-Fi 7?"
+      },
+      {
+        "id": "5F03chUcwxQ",
+        "title": "Set up a Deco mesh network"
+      }
+    ]
+  },
+  "Deco BE65": {
+    "headline": "A multi-gigabit connection on each floor",
+    "feature": "All three nodes have four 2.5 Gbps Ethernet ports. One node can serve a media room while another connects wired workstations in a study.",
+    "tip": "The system can link nodes over Wi-Fi or Ethernet. Put a wireless node where it still has a strong connection to its neighbour, before the signal drops away.",
+    "banner": "deco-banner",
+    "gallery": [
+      {
+        "key": "gallery/deco-be65-e3",
+        "caption": "Top view"
+      },
+      {
+        "key": "gallery/deco-be65-6",
+        "caption": "Port detail"
+      }
+    ],
+    "specs": {
+      "2.4 GHz max.": "574 Mbps",
+      "5 GHz max.": "4,320 Mbps",
+      "6 GHz max.": "5,760 Mbps",
+      "Modes": "Router or access point",
+      "Node link": "Wireless or Ethernet backhaul",
+      "USB": "USB 3.0",
+      "Body size": "107.5 × 107.5 × 176 mm"
+    },
+    "videos": [
+      {
+        "id": "hxvem8VbbE0",
+        "title": "Deco Wi-Fi 7 explained"
+      },
+      {
+        "id": "NhVdaOMGvaU",
+        "title": "Who needs Wi-Fi 7?"
+      },
+      {
+        "id": "7-k8pE7HF30",
+        "title": "How Deco mesh works"
+      },
+      {
+        "id": "it2iw-bYVNE",
+        "title": "HomeShield overview"
+      },
+      {
+        "id": "5F03chUcwxQ",
+        "title": "Set up a Deco mesh network"
+      }
+    ]
+  },
+  "Deco E4": {
+    "headline": "One network for everyday browsing",
+    "feature": "The E4 shares one Wi-Fi name across rooms. Compatible devices can switch nodes as you move from the living area to a bedroom.",
+    "tip": "Each node has two 100 Mbps ports. This is a practical choice for lighter broadband use. The Deco M4 has Gigabit ports for faster wired devices.",
+    "banner": "gallery/deco-e4-wide",
+    "gallery": [
+      {
+        "key": "gallery/deco-e4-3",
+        "caption": "Single node in a room"
+      }
+    ],
+    "specs": {
+      "2.4 GHz max.": "300 Mbps",
+      "5 GHz max.": "867 Mbps",
+      "Modes": "Router or access point",
+      "Node link": "Wireless or Ethernet backhaul",
+      "Body size": "90.7 × 90.7 × 190 mm"
+    },
+    "videos": [
+      {
+        "id": "5F03chUcwxQ",
+        "title": "Set up a Deco mesh network"
+      }
+    ]
+  },
+  "Deco M4": {
+    "headline": "A wired connection in three rooms",
+    "feature": "Place one Deco beside the modem and use the other two to extend coverage. An Ethernet socket on a remote node can connect a TV without Wi-Fi.",
+    "tip": "Where Ethernet is available between rooms, connect the nodes by cable. The wireless radios then have more capacity for phones and laptops.",
+    "banner": "gallery/deco-m4-wide",
+    "gallery": [
+      {
+        "key": "gallery/deco-m4-2",
+        "caption": "Three-unit layout"
+      },
+      {
+        "key": "gallery/deco-m4-3",
+        "caption": "Single unit placement"
+      }
+    ],
+    "specs": {
+      "2.4 GHz max.": "300 Mbps",
+      "5 GHz max.": "867 Mbps",
+      "Modes": "Router or access point",
+      "Node link": "Wireless or Ethernet backhaul",
+      "Body size": "90.7 × 90.7 × 190 mm"
+    },
+    "videos": [
+      {
+        "id": "5F03chUcwxQ",
+        "title": "Set up a Deco mesh network"
+      }
+    ]
+  },
+  "Deco X10": {
+    "headline": "Wi-Fi 6 for the rooms you use most",
+    "feature": "Dual-band Wi-Fi 6 helps multiple devices share airtime. Each node has two Gigabit ports for a wired client or a cable linking it to the other nodes.",
+    "tip": "Use the Deco app to set up the main unit first. Test the signal in the hall or landing before placing another unit in a distant room.",
+    "banner": "gallery/deco-x10-wide",
+    "gallery": [
+      {
+        "key": "gallery/deco-x10-3",
+        "caption": "Mesh coverage diagram"
+      },
+      {
+        "key": "gallery/deco-x10-5",
+        "caption": "Node placement guide"
+      }
+    ],
+    "specs": {
+      "2.4 GHz max.": "300 Mbps",
+      "5 GHz max.": "1,201 Mbps",
+      "Modes": "Router or access point",
+      "Node link": "Wireless or Ethernet backhaul",
+      "Body size": "110 × 110 × 114 mm"
+    },
+    "videos": [
+      {
+        "id": "5F03chUcwxQ",
+        "title": "Set up a Deco mesh network"
+      }
+    ]
+  },
+  "Deco X50": {
+    "headline": "Three wired connections per node",
+    "feature": "Put a Deco in the study to connect a computer, printer and storage drive. If you link it to another node by cable, that cable uses one of the three sockets.",
+    "tip": "The 5 GHz radio supports 160 MHz channels. Check client support and your local wireless environment if fast transfers between devices are a priority.",
+    "banner": "gallery/deco-x50-wide",
+    "gallery": [
+      {
+        "key": "gallery/deco-x50-6",
+        "caption": "Bedside placement"
+      },
+      {
+        "key": "gallery/deco-x50-3",
+        "caption": "Mesh layout diagram"
+      }
+    ],
+    "specs": {
+      "2.4 GHz max.": "574 Mbps",
+      "5 GHz max.": "2,402 Mbps",
+      "Modes": "Router or access point",
+      "Node link": "Wireless or Ethernet backhaul",
+      "Body size": "110 × 110 × 114 mm"
+    },
+    "videos": [
+      {
+        "id": "bQTc72t64z0",
+        "title": "How Wi-Fi 6 works"
+      },
+      {
+        "id": "5F03chUcwxQ",
+        "title": "Set up a Deco mesh network"
+      }
+    ]
+  },
+  "Deco X50-DSL": {
+    "headline": "Start a mesh network at the phone socket",
+    "feature": "Use the DSL port to connect directly to a compatible VDSL2 or ADSL service. Four Gigabit ports on the modem unit can connect nearby equipment.",
+    "tip": "When planning a multi-room system, check the companion node models with Recore. DSL connections belong on the main modem unit.",
+    "banner": "gallery/deco-x50-dsl-wide",
+    "gallery": [
+      {
+        "key": "gallery/deco-x50-dsl-e1",
+        "caption": "Modem ports"
+      },
+      {
+        "key": "gallery/deco-x50-dsl-e3",
+        "caption": "Single unit placement"
+      }
+    ],
+    "specs": {
+      "2.4 GHz max.": "574 Mbps",
+      "5 GHz max.": "2,402 Mbps",
+      "Modes": "DSL modem, router or access point",
+      "Node link": "Wireless or Ethernet backhaul",
+      "Body size": "105 × 105 × 167 mm"
+    },
+    "videos": [
+      {
+        "id": "5F03chUcwxQ",
+        "title": "Set up a Deco mesh network"
+      }
+    ]
+  },
+  "Deco X73-DSL": {
+    "headline": "Broadband and voice at the main node",
+    "feature": "The DSL unit combines four Gigabit ports, two FXS phone connections and USB 3.0. The phone sockets require a compatible voice service.",
+    "tip": "Confirm your provider’s SIP settings and the exact satellite models before buying. Ports on companion units can differ from the main DSL node.",
+    "banner": "gallery/deco-x73-dsl-wide",
+    "gallery": [
+      {
+        "key": "gallery/deco-x73-dsl-2",
+        "caption": "Port guide"
+      },
+      {
+        "key": "gallery/deco-x73-dsl-8",
+        "caption": "Desk placement"
+      }
+    ],
+    "specs": {
+      "2.4 GHz max.": "574 Mbps",
+      "5 GHz max.": "4,804 Mbps",
+      "Modes": "DSL modem, router or access point",
+      "Node link": "Wireless or Ethernet backhaul",
+      "Body size": "130 × 123 × 210.5 mm",
+      "Main node": "2 FXS sockets and USB 3.0"
+    },
+    "videos": [
+      {
+        "id": "5F03chUcwxQ",
+        "title": "Set up a Deco mesh network"
+      }
+    ]
+  },
+  "Deco XE75": {
+    "headline": "A third band between rooms",
+    "feature": "A 6 GHz connection can carry traffic between Deco units, leaving the other bands available to clients. You can also allow compatible devices to use 6 GHz.",
+    "tip": "Each node has three Gigabit ports. In a home with thick walls, a wired link between floors can make the biggest difference to consistency.",
+    "banner": "gallery/deco-xe75-wide",
+    "gallery": [
+      {
+        "key": "gallery/deco-xe75-e1",
+        "caption": "Rear angle"
+      },
+      {
+        "key": "gallery/deco-xe75-e2",
+        "caption": "Port detail"
+      }
+    ],
+    "specs": {
+      "2.4 GHz max.": "574 Mbps",
+      "5 GHz max.": "2,402 Mbps",
+      "6 GHz max.": "2,402 Mbps",
+      "Modes": "Router or access point",
+      "Node link": "Wireless or Ethernet backhaul",
+      "Body size": "105 × 105 × 169 mm"
+    },
+    "videos": [
+      {
+        "id": "RWLQYH_8RpE",
+        "title": "Explore the Deco XE75"
+      },
+      {
+        "id": "t73VNQdmrpU",
+        "title": "What Wi-Fi 6E adds"
+      },
+      {
+        "id": "5F03chUcwxQ",
+        "title": "Set up a Deco mesh network"
+      }
+    ]
+  },
+  "Deco XE75 Pro": {
+    "headline": "A faster port on every node",
+    "feature": "Use the 2.5 Gbps socket for a fast uplink or a compatible workstation. Two additional Gigabit sockets are available for devices such as TVs and printers.",
+    "tip": "Each node has one multi-gigabit port. If a wired link between nodes uses that port, plan to connect other equipment through the remaining Gigabit ports.",
+    "banner": "gallery/deco-xe75-pro-wide",
+    "gallery": [
+      {
+        "key": "gallery/deco-xe75-pro-e1",
+        "caption": "Rear angle"
+      },
+      {
+        "key": "gallery/deco-xe75-pro-7",
+        "caption": "Port detail"
+      },
+      {
+        "key": "gallery/deco-xe75-pro-5",
+        "caption": "Mesh layout diagram"
+      }
+    ],
+    "specs": {
+      "2.4 GHz max.": "574 Mbps",
+      "5 GHz max.": "2,402 Mbps",
+      "6 GHz max.": "2,402 Mbps",
+      "Modes": "Router or access point",
+      "Node link": "Wireless or Ethernet backhaul",
+      "Body size": "105 × 105 × 169 mm"
+    },
+    "videos": [
+      {
+        "id": "t73VNQdmrpU",
+        "title": "What Wi-Fi 6E adds"
+      },
+      {
+        "id": "5F03chUcwxQ",
+        "title": "Set up a Deco mesh network"
+      }
+    ]
+  },
+  "EAP225-Outdoor": {
+    "headline": "Wi-Fi for a courtyard or terrace",
+    "feature": "The two detachable antennas distribute a dual-band signal around the mounting point. Pole and wall mounting let you choose a position close to the area people use.",
+    "tip": "A network cable carries both data and power from a compatible PoE source. Confirm the power equipment and cable route before arranging installation.",
+    "banner": "gallery/eap225-outdoor-wide",
+    "gallery": [
+      {
+        "key": "gallery/eap225-outdoor-1",
+        "caption": "Side profile"
+      },
+      {
+        "key": "gallery/eap225-outdoor-2",
+        "caption": "Rear view"
+      },
+      {
+        "key": "gallery/eap225-outdoor-3",
+        "caption": "Ethernet port"
+      },
+      {
+        "key": "gallery/eap225-outdoor-4",
+        "caption": "Rear mount"
+      }
+    ],
+    "specs": {
+      "2.4 GHz max.": "300 Mbps",
+      "5 GHz max.": "867 Mbps",
+      "Mount": "Pole or wall",
+      "Enclosure": "IP65",
+      "Body size": "46 × 26.7 × 214.9 mm",
+      "Power": "802.3af PoE or 24 V passive PoE"
+    },
+    "videos": [
+      {
+        "id": "IfGFGT4yF8o",
+        "title": "Explore the EAP225-Outdoor"
+      }
+    ]
+  },
+  "EAP610": {
+    "headline": "Coverage above the meeting table",
+    "feature": "An overhead position keeps the access point clear of desks and partitions. A Gigabit cable connects it to the existing router or switch.",
+    "tip": "For multiple rooms, check the Omada controller version and supported PoE standard for the supplied hardware revision.",
+    "banner": "gallery/eap610-wide",
+    "gallery": [
+      {
+        "key": "gallery/eap610-2",
+        "caption": "Mounting plate"
+      },
+      {
+        "key": "gallery/eap610-3",
+        "caption": "Edge profile"
+      },
+      {
+        "key": "gallery/eap610-4",
+        "caption": "Underside"
+      }
+    ],
+    "specs": {
+      "2.4 GHz max.": "574 Mbps",
+      "5 GHz max.": "1,201 Mbps",
+      "Mount": "Ceiling, wall or junction box",
+      "Body size": "160 × 160 × 33.6 mm"
+    },
+    "videos": [
+      {
+        "id": "-mkU3rI9coE",
+        "title": "Connect access points to an Omada SDN controller"
+      }
+    ]
+  },
+  "EAP610-Outdoor": {
+    "headline": "Extend Wi-Fi beyond the office",
+    "feature": "Use an outdoor access point to serve wireless clients in a yard or covered walkway. Run Ethernet back to the existing network for its uplink.",
+    "tip": "Check the pole or wall location and the available PoE switch capacity. Ask Recore to confirm the hardware version and supplied mounting parts.",
+    "banner": "gallery/eap610-outdoor-wide",
+    "gallery": [
+      {
+        "key": "gallery/eap610-outdoor-2",
+        "caption": "Rear mount"
+      },
+      {
+        "key": "gallery/eap610-outdoor-3",
+        "caption": "Underside"
+      }
+    ],
+    "specs": {
+      "2.4 GHz max.": "574 Mbps",
+      "5 GHz max.": "1,201 Mbps",
+      "Mount": "Pole or wall",
+      "Enclosure": "IP68",
+      "Body size": "106.5 × 57 × 281 mm",
+      "Power": "802.3at PoE or 48 V passive PoE"
+    },
+    "videos": [
+      {
+        "id": "-mkU3rI9coE",
+        "title": "Connect access points to an Omada SDN controller"
+      },
+      {
+        "id": "XkM20V__JDA",
+        "title": "Build a mesh network with an Omada controller"
+      }
+    ]
+  },
+  "EAP650-Outdoor": {
+    "headline": "Capacity for a busy outdoor area",
+    "feature": "The 5 GHz radio supports 160 MHz channels for compatible clients. The second band lets everyday devices stay connected on 2.4 GHz.",
+    "tip": "A Gigabit uplink carries traffic back to the wired network. For several outdoor zones, plan mounting locations and cable runs before choosing quantities.",
+    "banner": "gallery/eap650-outdoor-wide",
+    "gallery": [
+      {
+        "key": "gallery/eap650-outdoor-2",
+        "caption": "Rear mount"
+      },
+      {
+        "key": "gallery/eap650-outdoor-3",
+        "caption": "Underside"
+      }
+    ],
+    "specs": {
+      "2.4 GHz max.": "574 Mbps",
+      "5 GHz max.": "2,402 Mbps",
+      "Mount": "Pole or wall",
+      "Enclosure": "IP68",
+      "Body size": "106.5 × 57 × 281 mm",
+      "Power": "802.3at PoE or 48 V passive PoE"
+    },
+    "videos": [
+      {
+        "id": "-mkU3rI9coE",
+        "title": "Connect access points to an Omada SDN controller"
+      },
+      {
+        "id": "XkM20V__JDA",
+        "title": "Build a mesh network with an Omada controller"
+      }
+    ]
+  },
+  "EAP653": {
+    "headline": "A low-profile fit for shared spaces",
+    "feature": "The ceiling unit measures 33.6 mm deep. Mounting options include walls, junction boxes and T-bars, useful when the same site has several ceiling types.",
+    "tip": "The Gigabit uplink accepts 802.3at power. Check your switch’s available PoE budget across all proposed access points.",
+    "banner": "gallery/eap653-wide",
+    "gallery": [
+      {
+        "key": "gallery/eap653-2",
+        "caption": "Side profile"
+      },
+      {
+        "key": "gallery/eap653-3",
+        "caption": "Edge detail"
+      },
+      {
+        "key": "gallery/eap653-4",
+        "caption": "Underside"
+      }
+    ],
+    "specs": {
+      "2.4 GHz max.": "574 Mbps",
+      "5 GHz max.": "2,402 Mbps",
+      "Mount": "Ceiling, wall, junction box or T-bar",
+      "Body size": "160 × 160 × 33.6 mm"
+    },
+    "videos": [
+      {
+        "id": "-mkU3rI9coE",
+        "title": "Connect access points to an Omada SDN controller"
+      }
+    ]
+  },
+  "EAP655-Wall": {
+    "headline": "Give a single room its own access point",
+    "feature": "A rear uplink connects to the building network. Three downlink ports let a TV, desktop and desk phone share that connection alongside room Wi-Fi.",
+    "tip": "One downlink can power compatible equipment when the uplink provides PoE+. Check the wall box, port clearance and power requirements before fitting.",
+    "banner": "gallery/eap655-wall-wide",
+    "gallery": [
+      {
+        "key": "gallery/eap655-wall-2",
+        "caption": "Room-facing ports"
+      },
+      {
+        "key": "gallery/eap655-wall-3",
+        "caption": "Rear connection"
+      }
+    ],
+    "specs": {
+      "2.4 GHz max.": "574 Mbps",
+      "5 GHz max.": "2,402 Mbps",
+      "Mount": "Wall Plate",
+      "Body size": "143 × 86 × 42.6 mm",
+      "PoE input": "802.3af or 802.3at",
+      "PoE output": "1 port with PoE+ input"
+    },
+    "videos": [
+      {
+        "id": "-mkU3rI9coE",
+        "title": "Connect access points to an Omada SDN controller"
+      }
+    ]
+  },
+  "EAP673-Extender": {
+    "headline": "Reach a room without a network outlet",
+    "feature": "Use an existing Omada mesh connection to extend service to a plug-in location. The Gigabit socket can connect a local wired device.",
+    "tip": "Check that your existing Omada access point and controller support this extender. Choose an outlet within good signal range of the parent access point.",
+    "banner": "gallery/eap673-extender-wide",
+    "gallery": [
+      {
+        "key": "gallery/eap673-extender-1",
+        "caption": "Rear view"
+      },
+      {
+        "key": "gallery/eap673-extender-2",
+        "caption": "Side view"
+      }
+    ],
+    "specs": {
+      "2.4 GHz max.": "574 Mbps",
+      "5 GHz max.": "4,804 Mbps",
+      "Mount": "Plug in",
+      "Body size": "160 × 80 × 37.8 mm",
+      "Antennas": "4 external"
+    },
+    "videos": [
+      {
+        "id": "XkM20V__JDA",
+        "title": "Build a mesh network with an Omada controller"
+      }
+    ]
+  },
+  "RE450": {
+    "headline": "A plug-in extension for an existing router",
+    "feature": "Position the extender where the main signal is still strong. The signal indicator helps narrow down a suitable outlet between the router and the room that needs coverage.",
+    "tip": "With Ethernet available, switch to access point mode for a wired connection back to the router. Allow clearance around the outlet for the antennas.",
+    "banner": "gallery/re450-wide",
+    "gallery": [
+      {
+        "key": "gallery/re450-2",
+        "caption": "Side profile"
+      },
+      {
+        "key": "gallery/re450-3",
+        "caption": "Retail packaging example"
+      }
+    ],
+    "specs": {
+      "2.4 GHz max.": "450 Mbps",
+      "5 GHz max.": "1,300 Mbps",
+      "Modes": "Extender or access point",
+      "Body size": "163 × 76.4 × 66.5 mm",
+      "Antennas": "3 external"
+    },
+    "videos": [
+      {
+        "id": "bOntvUMWQH8",
+        "title": "Explore the RE450"
+      }
+    ]
+  },
+  "RE815XE": {
+    "headline": "Extend a network across three bands",
+    "feature": "The 6 GHz radio can serve compatible Wi-Fi 6E clients. The 2.4 and 5 GHz bands remain useful for older equipment.",
+    "tip": "For a wired uplink, use access point mode with the Gigabit port. In extender mode, choose a position where the source Wi-Fi is still reliable.",
+    "banner": "gallery/re815xe-wide",
+    "gallery": [
+      {
+        "key": "gallery/re815xe-2",
+        "caption": "Band diagram"
+      },
+      {
+        "key": "gallery/re815xe-3",
+        "caption": "Coverage illustration"
+      },
+      {
+        "key": "gallery/re815xe-4",
+        "caption": "Retail packaging example"
+      }
+    ],
+    "specs": {
+      "2.4 GHz max.": "574 Mbps",
+      "5 GHz max.": "2,402 Mbps",
+      "6 GHz max.": "2,402 Mbps",
+      "Modes": "Extender or access point",
+      "Body size": "106.6 × 39.7 × 348.2 mm",
+      "Antennas": "4 external"
+    },
+    "videos": [
+      {
+        "id": "t73VNQdmrpU",
+        "title": "What Wi-Fi 6E adds"
+      }
+    ]
+  },
+  "TL-PA8033P KIT": {
+    "headline": "Turn a power point into a wired connection",
+    "feature": "Connect the single-port adapter to the router. The three-port adapter at the other end can serve a TV, console and streaming device through the home’s electrical wiring.",
+    "tip": "Both adapters need a compatible electrical circuit. Wiring quality affects performance, and the AV1300 rating describes the powerline link rather than an internet plan.",
+    "banner": "gallery/tl-pa8033p-kit-wide",
+    "gallery": [
+      {
+        "key": "gallery/tl-pa8033p-kit-2",
+        "caption": "Retail packaging example"
+      }
+    ],
+    "specs": {
+      "Adapters": "TL-PA8010P and TL-PA8030P",
+      "Security": "128-bit AES",
+      "Controls": "Pair button on each adapter",
+      "Indicators": "Power, powerline and Ethernet",
+      "Connection": "Powerline over compatible electrical wiring",
+      "Body size": "131 × 72 × 42 mm"
+    },
+    "videos": [
+      {
+        "id": "ziWUI88dGLY",
+        "title": "How powerline networking works"
+      },
+      {
+        "id": "JFo_obQH0Y0",
+        "title": "Set up TP-Link powerline adapters"
+      }
+    ]
+  },
+  "EAP211-Bridge KIT": {
+    "headline": "Link a pair of buildings",
+    "feature": "The bridge sends traffic across a directional 5 GHz link. Use it to connect a remote shed or second building to a wired network without laying cable between the buildings.",
+    "tip": "Check the distance and clear line of sight between mounting points. Each end needs power, and the exact PoE options depend on the hardware revision.",
+    "banner": "gallery/eap211-bridge-kit-wide",
+    "gallery": [
+      {
+        "key": "gallery/eap211-bridge-kit-1",
+        "caption": "Single bridge"
+      },
+      {
+        "key": "gallery/eap211-bridge-kit-2",
+        "caption": "Ethernet connections"
+      },
+      {
+        "key": "gallery/eap211-bridge-kit-3",
+        "caption": "Mounting profile"
+      }
+    ],
+    "specs": {
+      "Antenna": "10 dBi directional, 2 × 2 MIMO",
+      "Mount": "Pole or wall",
+      "Radio": "5 GHz, 802.11a/n/ac",
+      "Enclosure": "IP65",
+      "Body size": "79 × 60 × 224 mm"
+    },
+    "videos": [
+      {
+        "id": "AQcr_lr6-Mw",
+        "title": "Set up a standalone Omada bridge"
+      },
+      {
+        "id": "wqfbexjGwMg",
+        "title": "Set up a bridge with an Omada controller"
+      }
+    ]
+  },
+  "IP Phone 7841": {
+    "headline": "Four lines at one desk",
+    "feature": "Use the four programmable line keys to move between calls. The backlit 3.5-inch display shows call information, while a dedicated headset connection leaves the handset free.",
+    "tip": "The built-in Gigabit switch lets a computer and phone share a single network outlet. Ask Recore to confirm the part number and Enterprise or MPP firmware against your phone system.",
+    "banner": "gallery/cisco-7841-wide",
+    "gallery": [
+      {
+        "key": "gallery/cisco-7841-0",
+        "caption": "Colour options for reference"
+      },
+      {
+        "key": "gallery/cisco-7841-4",
+        "caption": "Line keys and keypad"
+      }
+    ],
+    "specs": {
+      "Display": "3.5-inch backlit greyscale, 396 × 162 px",
+      "Line keys": "4 programmable keys",
+      "Audio": "Wideband handset, full-duplex speakerphone",
+      "Power": "802.3af PoE, Class 1 (up to 3.84 W)",
+      "Stand": "30° or 45° viewing angle",
+      "Body (H × W × D)": "207 × 206 × 28 mm without stand",
+      "Weight": "868 g"
+    },
+    "videos": [
+      {
+        "id": "nHCGROATnsI",
+        "title": "Cisco 7800 Series tutorial"
+      }
+    ]
+  }
+}

@@ -16,6 +16,7 @@ const serviceLabels = {
   recycling: "Equipment recycling",
   quote: "Computer scrap quote",
   destruction: "Data destruction",
+  purchase: "Equipment purchase quote",
   mixed: "A mixed load / not sure",
 } as const;
 const imageExtensions = {
@@ -139,7 +140,7 @@ export async function POST(request: Request) {
     location.length > 120 ||
     !message ||
     message.length > 4000 ||
-    !(service in serviceLabels) ||
+    !Object.hasOwn(serviceLabels, service) ||
     !uuidPattern.test(submissionId)
   ) {
     return validationError();

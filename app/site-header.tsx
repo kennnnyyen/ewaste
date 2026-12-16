@@ -4,7 +4,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import Wordmark from "./recore-wordmark";
 
-export default function SiteHeader() {
+export default function SiteHeader({ action }: { action?: React.ReactNode }) {
   const [open, setOpen] = useState(false);
   const button = useRef<HTMLButtonElement>(null);
   const pathname = usePathname();
@@ -14,7 +14,9 @@ export default function SiteHeader() {
       // Keep the normal fragment navigation but move keyboard focus out of
       // the collapsing disclosure and onto the destination.
       const target = document.getElementById(href.slice(2));
-      window.requestAnimationFrame(() => target?.focus({ preventScroll: true }));
+      window.requestAnimationFrame(() =>
+        target?.focus({ preventScroll: true }),
+      );
     }
   }
   useEffect(() => {
@@ -39,13 +41,15 @@ export default function SiteHeader() {
         >
           <Wordmark />
         </Link>
-        <Link
-          className="button small nav-cta nav-cta-mobile"
-          href="/#contact"
-          onClick={() => closeAndFocus("/#contact")}
-        >
-          Get a quote
-        </Link>
+        {!action && (
+          <Link
+            className="button small nav-cta nav-cta-mobile"
+            href="/#contact"
+            onClick={() => closeAndFocus("/#contact")}
+          >
+            Get a quote
+          </Link>
+        )}
         <button
           type="button"
           ref={button}
@@ -67,21 +71,34 @@ export default function SiteHeader() {
             ["Our services", "/#services"],
             ["How it works", "/#process"],
             ["FAQs", "/#faq"],
+            ["Shop", "/shop"],
             ["Field notes", "/blogs"],
             ["Contact us", "/#contact"],
           ].map(([label, href]) => (
-            <Link href={href} key={href} onClick={() => closeAndFocus(href)}>
+            <Link
+              href={href}
+              key={href}
+              aria-current={
+                href === "/shop" &&
+                (pathname === href || pathname.startsWith("/shop/"))
+                  ? "location"
+                  : undefined
+              }
+              onClick={() => closeAndFocus(href)}
+            >
               {label}
             </Link>
           ))}
         </nav>
-        <Link
-          className="button small nav-cta nav-cta-desktop"
-          href="/#contact"
-          onClick={() => closeAndFocus("/#contact")}
-        >
-          Get a quote
-        </Link>
+        {action ?? (
+          <Link
+            className="button small nav-cta nav-cta-desktop"
+            href="/#contact"
+            onClick={() => closeAndFocus("/#contact")}
+          >
+            Get a quote
+          </Link>
+        )}
       </div>
     </header>
   );

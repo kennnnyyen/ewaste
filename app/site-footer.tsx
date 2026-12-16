@@ -20,6 +20,7 @@ export default function SiteFooter() {
             <Link href="/#services">Our services</Link>
             <Link href="/#certifications">Certifications</Link>
             <Link href="/#contact">Contact us</Link>
+            <Link href="/shop">Equipment shop</Link>
             <Link href="/blogs">Field notes</Link>
           </div>
         </nav>
