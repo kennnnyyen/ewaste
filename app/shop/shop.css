@@ -78,8 +78,7 @@
   justify-content: center;
   padding-block: 46px;
 }
-.shopKicker,
-.shopMeta {
+.shopKicker {
   font:
     600 11px/1.5 ui-monospace,
     Menlo,
@@ -258,7 +257,6 @@
 }
 .shopTools,
 .shopResults,
-.shopMeta,
 .shopPanel header,
 .shopFilters,
 .shopSearch,
@@ -336,26 +334,179 @@
 .shopGrid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 42px 20px;
+  gap: 20px;
 }
-.shopGrid article,
-.shopTile {
+
+.shopGrid article {
+  container-type: inline-size;
   position: relative;
+  --inset: clamp(12px, 6.5cqi, 24px);
+  --header: clamp(40px, 18cqi, 66px);
+  --paper: #f5e8da;
+  --signal: #e9a876;
+}
+.shopGrid [data-category="Mesh Wi-Fi"] {
+  --paper: #e3eee6;
+  --signal: #83baa4;
+}
+.shopGrid [data-category="VoIP phones"] {
+  --paper: #e6ebf4;
+  --signal: #93abda;
+}
+.shopGrid [data-category="Modems & SIM"] {
+  --paper: #eee8f4;
+  --signal: #b89cd5;
+}
+.shopGrid [data-category="Access points"] {
+  --paper: #f4eed9;
+  --signal: #dfbc62;
+}
+.shopGrid [data-category="Extenders & kits"] {
+  --paper: #e0eef0;
+  --signal: #72b3c3;
 }
 .shopGrid article > a {
-  display: block;
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+  padding: var(--inset);
+  border-radius: 18px;
+  overflow: hidden;
+  background: linear-gradient(180deg, var(--paper), #fff 50%, var(--paper));
+  transition: box-shadow 0.2s;
+}
+.shopGrid article > a:is(:hover, :focus-visible) {
+  box-shadow: inset 0 0 0 2px var(--signal);
+}
+
+.shopBrand {
+  display: flex;
+  align-items: center;
+  height: var(--header);
+  margin: calc(-1 * var(--inset)) calc(-1 * var(--inset)) 0;
+  padding-inline: var(--inset);
+  font:
+    700 clamp(16px, 8cqi, 30px) / 1 Arial,
+    sans-serif;
+  letter-spacing: -0.055em;
+  color: color-mix(in srgb, var(--signal), #101511 70%);
+  background:
+    linear-gradient(
+      118deg,
+      #ffffffba,
+      #ffffff45 48%,
+      #ffffff98 49%,
+      #ffffff33 72%
+    ),
+    linear-gradient(
+      10deg,
+      transparent 45%,
+      color-mix(in srgb, var(--signal) 28%, transparent)
+    );
+  box-shadow:
+    inset 0 0 0 1px #ffffffce,
+    0 2px 8px #222a2510;
+  border-radius: 18px 18px 0 0;
 }
 .shopTile {
-  background: #eeeee9;
-  border-radius: 12px;
+  position: relative;
+  margin: 1cqi calc(-1 * var(--inset)) 0;
   overflow: hidden;
-  aspect-ratio: 1.08;
+  aspect-ratio: 1;
 }
 .shopTile img {
   object-fit: contain;
-  padding: 14% 12% 9%;
-  mix-blend-mode: multiply;
+  mix-blend-mode: darken;
+  scale: var(--zoom, 1.04);
   transition: transform 0.35s;
+}
+
+/* Compensate for white margins in the original supplier photos. */
+.shopTile:is(
+  [data-photo="archer-ax72"],
+  [data-photo="re815xe"],
+  [data-photo="cisco-7841"]
+) {
+  --zoom: 0.91;
+}
+.shopTile:is(
+  [data-photo="deco-x50"],
+  [data-photo="deco-be25"],
+  [data-photo="archer-ge550"],
+  [data-photo="archer-ax80"]
+) {
+  --zoom: 1.34;
+}
+.shopTile:is(
+  [data-photo="archer-nx200"],
+  [data-photo="archer-vr300"],
+  [data-photo="eap655-wall"],
+  [data-photo="deco-x10-2"]
+) {
+  --zoom: 1.2;
+}
+.shopTile[data-photo="eap610"] {
+  --zoom: 1.4;
+}
+.shopTile[data-photo="eap653"] {
+  --zoom: 1.28;
+}
+.shopTile[data-photo="deco-x50"] img {
+  translate: -4% 0;
+}
+.shopTile[data-photo="deco-be25"] img {
+  translate: 0 -7%;
+}
+.shopGrid h2 {
+  font:
+    600 clamp(17px, 8.3cqi, 36px) / 1.05 "Helvetica Neue",
+    Arial,
+    sans-serif;
+  letter-spacing: -0.055em;
+  overflow-wrap: anywhere;
+  margin-top: 2cqi;
+}
+.shopGrid p {
+  font-size: clamp(12px, 4.6cqi, 16px);
+  line-height: 1.35;
+  margin: 5px 0 12px;
+}
+.shopGrid .shopPrice {
+  margin-top: auto;
+}
+.shopGrid .shopDiscount {
+  position: absolute;
+  right: var(--inset);
+  top: calc(var(--header) / 2);
+  transform: translateY(-50%);
+  background: var(--ink);
+  color: white;
+  padding: 0 10px;
+  line-height: clamp(20px, 7.5cqi, 27px);
+}
+.shopGrid .shopPriceAmounts {
+  flex-direction: column;
+  gap: 2px;
+}
+.shopGrid .shopPriceAmounts strong {
+  font-size: clamp(18px, 9cqi, 34px);
+  line-height: 1.1;
+  letter-spacing: -0.055em;
+}
+.shopStock {
+  margin-top: 5px;
+  font-size: 12px;
+}
+.shopStock::before {
+  content: "";
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  margin: 0 5px 2px 0;
+  border-radius: 50%;
+  background: #376749;
 }
 .shopCondition {
   position: absolute;
@@ -376,53 +527,31 @@
 }
 .shopAdd {
   position: absolute;
-  top: 10px;
-  right: 10px;
+  bottom: var(--inset);
+  right: var(--inset);
   display: grid;
   place-items: center;
   width: 40px;
   height: 40px;
   border: 0;
   border-radius: 50%;
-  font-size: 24px;
-  font-weight: 400;
   background: #fff;
   color: var(--ink);
   transition:
     background 0.2s,
     color 0.2s;
 }
+.shopAdd[data-added] {
+  background: #dae9db;
+  color: #234f34;
+}
 .shopAdd:hover,
 .shopAdd:focus-visible {
   background: var(--ink);
   color: white;
 }
-.shopMeta {
-  color: #575f54;
-  margin: 17px 0 6px;
-}
-.shopMeta span + span {
-  font-family: "Helvetica Neue", Arial, sans-serif;
-  font-size: 13px;
-  text-transform: none;
-  letter-spacing: 0;
-  font-weight: 400;
-}
-.shopGrid h2 {
-  font:
-    500 clamp(19px, 1.6vw, 24px) / 1.2 "Helvetica Neue",
-    Arial,
-    sans-serif;
-  letter-spacing: -0.04em;
-  overflow-wrap: anywhere;
-}
-.shopGrid p {
-  font-size: 14px;
-  line-height: 1.45;
-  margin-top: 6px;
-}
 .shopGrid a:is(:hover, :focus-visible) img {
-  transform: scale(1.045);
+  transform: scale(1.02);
 }
 .shopEmpty {
   padding: 55px 0;
@@ -835,20 +964,10 @@ body:has(.shopDrawer[open]) {
       transparent 70%
     );
   }
-  .shopGrid .shopPrice {
-    margin-top: 9px;
-  }
-  .shopGrid .shopPriceAmounts strong {
-    font-size: 18px;
-  }
   .mobileStock {
     display: block;
     font-size: 12px;
     margin: -8px 0 16px;
-  }
-  .shopGrid .shopMeta {
-    gap: 4px;
-    flex-wrap: wrap;
   }
   .shopBrowse {
     padding: 20px 0 40px;
@@ -873,35 +992,7 @@ body:has(.shopDrawer[open]) {
     font-size: 14px;
   }
   .shopGrid {
-    gap: 28px 12px;
-  }
-  .shopGrid h2 {
-    font-size: 18px;
-  }
-  .shopGrid p,
-  .shopMeta span + span {
-    font-size: 12px;
-  }
-  .shopTile {
-    aspect-ratio: 0.85;
-  }
-  .shopTile img {
-    padding: 25% 8% 9%;
-  }
-  .shopAdd {
-    top: 6px;
-    right: 6px;
-    width: 40px;
-    height: 40px;
-  }
-  .shopCondition {
-    font-size: 11px;
-    left: 9px;
-    top: 14px;
-  }
-  .shopMeta {
-    font-size: 10px;
-    margin-top: 12px;
+    gap: 12px;
   }
   .shopKicker {
     font-size: 10px;
@@ -956,5 +1047,32 @@ body:has(.shopDrawer[open]) {
   .shopGrid article a img {
     transition: none;
     transform: none;
+  }
+}
+
+@container (max-width: 235px) {
+  .shopGrid .shopDiscount {
+    padding: 0 6px;
+    font-size: clamp(10px, 5.7cqi, 11px);
+  }
+  .shopGrid .shopReferencePrice,
+  .shopStock {
+    font-size: 11px;
+  }
+  .shopAdd {
+    width: 34px;
+    height: 34px;
+    right: 7px;
+    bottom: 7px;
+  }
+}
+
+@container (max-width: 150px) {
+  .shopGrid article > a,
+  .shopAdd {
+    --inset: 9px;
+  }
+  .shopGrid .shopReferencePrice {
+    letter-spacing: -0.035em;
   }
 }

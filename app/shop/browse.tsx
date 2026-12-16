@@ -146,15 +146,11 @@ export default function Browse() {
       ) : (
         <div className="shopGrid">
           {visible.map((item) => (
-            <article key={item.slug}>
+            <article key={item.slug} data-category={item.category}>
               <Link href={"/shop/" + item.slug} prefetch={false}>
-                <div className="shopTile">
+                <span className="shopBrand">{item.brand}</span>
+                <div className="shopTile" data-photo={item.image}>
                   <Image src={photo(item.image)} alt="" fill unoptimized />
-                  <span className="shopCondition">Brand new</span>
-                </div>
-                <div className="shopMeta">
-                  <span>{item.brand}</span>
-                  <span>{count(item)} left</span>
                 </div>
                 <h2>
                   {item.model}
@@ -163,7 +159,8 @@ export default function Browse() {
                 <p>
                   {item.kind} · {item.spec.split(" · ")[0]}
                 </p>
-                <ShopPrice item={item} />
+                <ShopPrice compact item={item} />
+                <span className="shopStock">{count(item)} left</span>
               </Link>
               <AddToQuote compact item={item} />
             </article>

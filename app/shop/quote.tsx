@@ -44,7 +44,7 @@ function readCart(listings: Listing[]): Cart {
   }
 }
 
-function Bag() {
+function Bag({ status }: { status?: "add" | "added" }) {
   return (
     <svg
       width="19"
@@ -52,11 +52,15 @@ function Bag() {
       viewBox="0 0 24 24"
       fill="none"
       stroke="currentColor"
-      strokeWidth="1.6"
+      strokeWidth="1.7"
+      strokeLinecap="round"
+      strokeLinejoin="round"
       aria-hidden="true"
     >
       <path d="M4 7h16l1 14H3L4 7Z" />
-      <path d="M8 9V6a4 4 0 0 1 8 0v3" />
+      <path d="M8 7V6a4 4 0 0 1 8 0v1" />
+      {status === "add" && <path d="M9 14h6m-3-3v6" />}
+      {status === "added" && <path d="m9 14 2 2 4-4" />}
     </svg>
   );
 }
@@ -74,17 +78,12 @@ export function AddToQuote({
     <button
       type="button"
       className={compact ? "shopAdd" : "shopButton"}
+      data-added={added ? "" : undefined}
       aria-label={`${added ? "View quote list for" : "Add to quote list:"} ${label(item)}`}
       onClick={() => open(item.slug)}
     >
-      {compact ? (
-        <span aria-hidden="true">{added ? "✓" : "+"}</span>
-      ) : (
-        <>
-          <Bag />
-          {added ? "View quote list" : "Add to quote list"}
-        </>
-      )}
+      <Bag status={added ? "added" : "add"} />
+      {!compact && (added ? "View quote list" : "Add to quote list")}
     </button>
   );
 }
