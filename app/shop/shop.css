@@ -228,8 +228,8 @@
   display: inline-block;
   border-radius: 50px;
   padding: 3px 9px;
-  background: #f7e8dc;
-  color: #713c24;
+  background: #f3ba92;
+  color: #512d20;
   font-size: 11px;
   font-weight: 600;
   white-space: nowrap;
@@ -481,8 +481,6 @@
   right: var(--inset);
   top: calc(var(--header) / 2);
   transform: translateY(-50%);
-  background: #f3ba92;
-  color: #512d20;
   padding: 0 10px;
   line-height: clamp(20px, 7.5cqi, 27px);
 }
