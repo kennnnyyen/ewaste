@@ -481,8 +481,8 @@
   right: var(--inset);
   top: calc(var(--header) / 2);
   transform: translateY(-50%);
-  background: var(--ink);
-  color: white;
+  background: #f3ba92;
+  color: #512d20;
   padding: 0 10px;
   line-height: clamp(20px, 7.5cqi, 27px);
 }
