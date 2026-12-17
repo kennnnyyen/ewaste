@@ -24,8 +24,8 @@ export const dataDestructionMethods = [
     description: "Suitable working drives can be sanitised for reuse. Overwriting can be appropriate for compatible hard drives. SSDs may need a device-specific method because ordinary overwriting can miss areas managed by the drive. Ask how the result will be verified.",
   },
   {
-    title: "Physical hard drive and SSD destruction",
-    description: "Ask about physical destruction for failed or damaged drives, or when your policy requires the media to be taken out of use. The method needs to suit the storage type, including the flash chips in SSDs.",
+    title: "Hard drive shredding and physical destruction",
+    description: "Shredding is one form of physical destruction for hard drives that will not be reused. SSDs store data on flash chips and need a method suitable for that media. Tell Recore how many HDDs and SSDs you have so the method and availability can be confirmed before handover.",
   },
   {
     title: "Degaussing for magnetic media",
@@ -34,6 +34,10 @@ export const dataDestructionMethods = [
 ];
 
 export const dataDestructionFaqs = [
+  {
+    question: "Can I arrange destruction if the drives are still inside computers or servers?",
+    answer: "Yes, you can enquire about whole devices. List loose HDDs, loose SSDs and intact equipment separately. Note any asset labels or serial numbers your team must reconcile, and agree on removal, custody and the records you need before collection or delivery.",
+  },
   {
     question: "Is deleting files or formatting a drive enough before recycling?",
     answer: "Deleting files, quick-formatting or doing a basic reset can leave data recoverable. Before handing over retired equipment, agree on a sanitisation method suited to the storage media and how the outcome will be checked.",

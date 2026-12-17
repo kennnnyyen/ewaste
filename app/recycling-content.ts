@@ -114,7 +114,7 @@ export const categories: RecyclingCategory[] = [
     icon: "board",
     photo: "/photography/guide-board.webp",
     summary:
-      "Looking to recycle computer scrap in Melbourne? Send Recore photos and an approximate count or weight of your circuit boards and motherboards for a quote.",
+      "Recycle circuit boards, motherboards and mixed PCB scrap in Melbourne. Send Recore photos, an estimated weight or count and your postcode for assessment.",
     examples: [
       "Desktop and laptop motherboards",
       "Server circuit boards",

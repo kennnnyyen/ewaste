@@ -11,9 +11,9 @@ import { organization, serviceArea, siteUrl } from "../site-config";
 import SiteFooter from "../site-footer";
 import SiteHeader from "../site-header";
 
-const title = "Secure Data Destruction & Drive Erasure Melbourne";
+const title = "Secure Data Destruction Melbourne";
 const description =
-  "Arrange hard drive destruction or verified erasure for suitable drives with Recore in Melbourne. Discuss HDDs, SSDs and job documentation.";
+  "Arrange secure data destruction for business IT in Melbourne. Ask Recore about hard drive shredding, SSD handling, collection and destruction records.";
 const url = `${siteUrl}${dataDestructionPath}`;
 const image = {
   url: `${siteUrl}/photography/data-intro.webp`,
@@ -95,11 +95,13 @@ export default function DataDestructionPage() {
           title="Secure data destruction in Melbourne"
           photo="/photography/data-intro.webp"
           action="Request a data destruction quote"
+          actionHref="/?service=destruction#contact"
         >
           Recore helps businesses across {serviceArea} arrange secure data destruction
           for loose drives and storage inside retired laptops, desktops and servers.
           From Oakleigh South, we help you plan what to erase for reuse, what to destroy
-          and which records to request before handover.
+          and which records to request before handover. Ask about physical hard drive
+          shredding and confirm the method and handling arrangements for your job.
         </ServiceIntro>
 
         <section className="section services-section" aria-labelledby="methods-heading">
@@ -127,7 +129,16 @@ export default function DataDestructionPage() {
                   <li key={title}><strong>{title}.</strong> {description}</li>
                 ))}
               </ol>
-              <p>For a quote, include your postcode, target date and any requirements for collection, on-site work or witnessed destruction so Recore can confirm availability.</p>
+              <h2>What affects a data destruction quote?</h2>
+              <p>
+                The scope depends on the number and type of drives, whether they are still
+                installed, the collection postcode and the records you need. For example,
+                a box of loose hard drives is a different job from equipment that needs
+                drive removal and serial-by-serial reconciliation. Include your deadline
+                and flag on-site or witnessed destruction if your organisation requires
+                it, so Recore can confirm what is available before booking.
+              </p>
+              <p>Approximate counts are enough to start. Don’t include serial numbers, passwords or customer data in the initial enquiry.</p>
             </div>
             <aside className="category-aside">
               <h2>Planning IT reuse or recycling?</h2>
@@ -137,6 +148,9 @@ export default function DataDestructionPage() {
               </Link>
               <Link className="text-link" href="/blogs/hard-drive-destruction-vs-software-erasure">
                 Read the hard drive erasure guide <span aria-hidden="true">↗</span>
+              </Link>
+              <Link className="text-link" href="/blogs/check-proof-of-data-destruction">
+                What to check on a destruction record <span aria-hidden="true">↗</span>
               </Link>
               <a className="text-link" href="https://csrc.nist.gov/pubs/sp/800/88/r2/final" target="_blank" rel="noopener noreferrer">
                 NIST media sanitisation guidance <span aria-hidden="true">↗</span>
@@ -148,7 +162,7 @@ export default function DataDestructionPage() {
           <div className="container faq-layout">
             <div>
               <h2>Data destruction FAQs</h2>
-              <Link className="text-link" href="/#contact">
+              <Link className="text-link" href="/?service=destruction#contact">
                 Discuss your job with Recore <span aria-hidden="true">↗</span>
               </Link>
             </div>

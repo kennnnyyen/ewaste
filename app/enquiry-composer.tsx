@@ -4,12 +4,14 @@ import {
   ChangeEvent,
   DragEvent,
   FormEvent,
+  Suspense,
   useEffect,
   useMemo,
   useRef,
   useState,
 } from "react";
 import Image from "next/image";
+import { useSearchParams } from "next/navigation";
 
 const MAX_IMAGES = 10;
 const MAX_IMAGE_BYTES = 2 * 1024 * 1024;
@@ -36,6 +38,22 @@ function formContactIsValid(form: HTMLFormElement) {
       ? "Enter a valid contact number."
       : "");
   return form.reportValidity();
+}
+
+function ServiceSelect({ initial = "recycling" }: { initial?: "recycling" | "destruction" | "quote" }) {
+  return (
+    <select id="service" name="service" defaultValue={initial} key={initial}>
+      <option value="recycling">Equipment recycling</option>
+      <option value="quote">Computer scrap quote</option>
+      <option value="destruction">Data destruction</option>
+      <option value="mixed">A mixed load / not sure</option>
+    </select>
+  );
+}
+
+function LinkedServiceSelect() {
+  const intent = useSearchParams().get("service");
+  return <ServiceSelect initial={intent === "destruction" || intent === "quote" ? intent : "recycling"} />;
 }
 
 export default function EnquiryComposer() {
@@ -226,12 +244,9 @@ export default function EnquiryComposer() {
       <div className="enquiry-field-grid enquiry-field-grid-lower">
         <div>
           <label htmlFor="service">What can we help with?</label>
-          <select id="service" name="service" defaultValue="recycling">
-            <option value="recycling">Equipment recycling</option>
-            <option value="quote">Computer scrap quote</option>
-            <option value="destruction">Data destruction</option>
-            <option value="mixed">A mixed load / not sure</option>
-          </select>
+          <Suspense fallback={<ServiceSelect />}>
+            <LinkedServiceSelect />
+          </Suspense>
         </div>
         <div>
           <label htmlFor="location">Suburb or postcode</label>

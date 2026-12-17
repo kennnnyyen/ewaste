@@ -6,7 +6,7 @@ import { notFound } from "next/navigation";
 import SiteHeader from "../../site-header";
 import SiteFooter from "../../site-footer";
 import { categories } from "../../recycling-content";
-import { organization, siteUrl } from "../../site-config";
+import { organization, serviceArea, siteUrl } from "../../site-config";
 
 export function generateStaticParams() {
   return categories.map(({ slug }) => ({ slug }));
@@ -44,6 +44,7 @@ export default async function CategoryPage({ params }: Props) {
   const { slug } = await params;
   const category = categories.find((item) => item.slug === slug);
   if (!category) notFound();
+  const isCircuitBoards = slug === "circuit-boards";
   const related = categories
     .filter((item) => item.slug !== slug)
     .sort(
@@ -59,7 +60,8 @@ export default async function CategoryPage({ params }: Props) {
         "@type": "Service",
         name: category.title,
         description: category.summary,
-        provider: organization,
+        provider: { "@id": organization["@id"] },
+        areaServed: serviceArea,
         ...(siteUrl ? { url: `${siteUrl}/recycling/${slug}` } : {}),
       },
       ...(siteUrl
@@ -105,7 +107,8 @@ export default async function CategoryPage({ params }: Props) {
           label={`${category.group} recycling`}
           title={category.title}
           photo={category.photo}
-          action={`Ask about ${category.shortTitle.toLowerCase()}`}
+          action={isCircuitBoards ? "Request a circuit board quote" : `Ask about ${category.shortTitle.toLowerCase()}`}
+          actionHref={isCircuitBoards ? "/?service=quote#contact" : undefined}
         >
           {category.summary}
         </ServiceIntro>
@@ -119,7 +122,7 @@ export default async function CategoryPage({ params }: Props) {
                   <li key={item}>{item}</li>
                 ))}
               </ul>
-              <h2>Before you arrange recycling</h2>
+              <h2>{isCircuitBoards ? "What to send for a circuit board quote" : "Before you arrange recycling"}</h2>
               <ol className="category-list">
                 {category.prepare.map((item) => (
                   <li key={item}>{item}</li>
@@ -134,12 +137,38 @@ export default async function CategoryPage({ params }: Props) {
             <aside className="category-aside">
               <h2>Good to know</h2>
               <p>{category.consideration}</p>
+              {isCircuitBoards && (
+                <Link className="text-link" href="/blogs/circuit-board-recycling-quote">
+                  How to prepare a circuit board quote <span aria-hidden="true">↗</span>
+                </Link>
+              )}
               <Link className="text-link" href={dataDestructionPath}>
                 Explore data handling <span aria-hidden="true">↗</span>
               </Link>
             </aside>
           </div>
         </section>
+        {isCircuitBoards && (
+          <section className="section services-section" aria-labelledby="pcb-questions">
+            <div className="container faq-layout">
+              <h2 id="pcb-questions">Circuit board recycling FAQs</h2>
+              <div className="faq-list">
+                <details>
+                  <summary>Can I get a quote for mixed circuit boards?<span aria-hidden="true">+</span></summary>
+                  <p>Send photos of representative boards, your approximate weight or count, and your postcode. If you know the source, such as laptops, servers or other electronics, include it. Recore will assess whether the lot is eligible for recovery value and confirm any charges.</p>
+                </details>
+                <details>
+                  <summary>Does Recore buy scrap circuit boards?<span aria-hidden="true">+</span></summary>
+                  <p>Selected computer scrap can have recovery value. A crate of server boards and a crate of mixed desktop boards can weigh the same but receive different assessments. Recore looks at board type, grade, quantity and condition, then confirms whether the load has value or any charge applies before handover.</p>
+                </details>
+                <details>
+                  <summary>Should I strip the boards out of old computers first?<span aria-hidden="true">+</span></summary>
+                  <p>Leave intact computers as they are unless Recore advises otherwise. List whole devices separately from loose boards and flag any attached batteries or data-bearing storage. Agree on how those items should be handled before transport.</p>
+                </details>
+              </div>
+            </div>
+          </section>
+        )}
         <section className="section services-section">
           <div className="container">
             <div className="section-heading">
