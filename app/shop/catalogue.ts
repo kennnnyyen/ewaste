@@ -7,6 +7,8 @@ export type Listing = Pick<
 >;
 
 export const stockDate = "16 December 2026";
+export const fulfilment =
+  "Pickup in Oakleigh South, VIC. Some orders qualify for free shipping based on order size. We’ll confirm this in your quote.";
 export const photo = (key: string) => `/images/shop/${key}.webp`;
 export const label = (item: Listing) =>
   `${item.brand} ${item.model}${item.pack ? ` (${item.pack}-pack)` : ""}`;
@@ -75,7 +77,7 @@ export function equipmentQuote(
         "",
         `Subtotal (incl. GST): ${total}`,
         `Total (incl. GST): ${total}`,
-        "Please confirm availability and any delivery charges.",
+        "Please confirm pickup arrangements or whether this order qualifies for free shipping.",
       ].join("\n")
     : "";
   return { lines, valid, total, message };

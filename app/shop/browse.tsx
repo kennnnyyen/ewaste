@@ -160,9 +160,11 @@ export default function Browse() {
                   {item.kind} · {item.spec.split(" · ")[0]}
                 </p>
                 <ShopPrice compact item={item} />
-                <span className="shopStock">{count(item)} left</span>
+                <span className="shopStock">
+                  {item.quantity > 0 ? count(item) + " left" : "Out of stock"}
+                </span>
               </Link>
-              <AddToQuote compact item={item} />
+              {item.quantity > 0 && <AddToQuote compact item={item} />}
             </article>
           ))}
         </div>

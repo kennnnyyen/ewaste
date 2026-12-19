@@ -1,12 +1,14 @@
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import products from "../products.json";
+import listings from "../listings.json";
 import details from "../details.json";
 import { metadataFor, ShopSchema } from "../seo";
 import {
   label,
   photo,
   count,
+  fulfilment,
   stockDate,
   salePriceCents,
   saleAmount,
@@ -40,7 +42,7 @@ export async function generateMetadata({ params }: Props) {
   const item = lookup((await params).slug);
   return metadataFor(
     `${label(item)} | ${item.kind}`,
-    `Buy a brand-new ${label(item)} ${item.kind} from Recore in Melbourne. ${item.spec}. Request pricing and confirm availability.`,
+    `Buy a brand-new ${label(item)} ${item.kind} from Recore in Melbourne. ${item.spec}. Pickup in Oakleigh South or free shipping on qualifying orders.`,
     item.image,
     "/shop/" + item.slug,
   );
@@ -62,6 +64,24 @@ function SpecList({ rows }: { rows: string[][] }) {
 export default async function ProductPage({ params }: Props) {
   const item = lookup((await params).slug);
   const title = label(item);
+  if (!Object.hasOwn(listings, item.slug))
+    throw new Error("Missing listing details for " + item.slug);
+  const listing: {
+    mpn?: string;
+    gtin13?: string;
+    reviewUrl: string;
+    reviewNote?: string;
+    review: {
+      source: string;
+      value: number;
+      scale: number;
+      count?: number;
+      ratingUrl?: string;
+      summary: string;
+    };
+  } = listings[item.slug as keyof typeof listings];
+  const { review } = listing;
+  const inStock = item.quantity > 0;
   const singleItem = equipmentQuote([item], { [item.slug]: 1 });
   const guide = guideFor(item);
   const options = products
@@ -89,6 +109,8 @@ export default async function ProductPage({ params }: Props) {
       ? [["Pack size", item.pack + (item.pack === 1 ? " unit" : " units")]]
       : []),
     ["Condition", "Brand new"],
+    ...(listing.mpn ? [["Manufacturer part number", listing.mpn]] : []),
+    ...(listing.gtin13 ? [["GTIN", listing.gtin13]] : []),
     ["Stock at " + stockDate, count(item)],
     ["Reference RRP", referenceAmount(item)],
     ["Recore price (incl. GST)", saleAmount(item)],
@@ -107,6 +129,8 @@ export default async function ProductPage({ params }: Props) {
               "@type": "Product",
               name: title,
               model: item.model,
+              mpn: listing.mpn,
+              gtin13: listing.gtin13,
               brand: { "@type": "Brand", name: item.brand },
               description: item.description + " " + guide.feature,
               category: item.category,
@@ -118,6 +142,9 @@ export default async function ProductPage({ params }: Props) {
                 url,
                 price: (salePriceCents(item) / 100).toFixed(2),
                 priceCurrency: "AUD",
+                availability: inStock
+                  ? "https://schema.org/InStock"
+                  : "https://schema.org/OutOfStock",
                 seller: { "@id": organization["@id"] },
                 itemCondition: "https://schema.org/NewCondition",
               },
@@ -143,6 +170,39 @@ export default async function ProductPage({ params }: Props) {
               {item.category}
             </div>
             <h1>{title}</h1>
+            <aside className="modelReview" aria-label="External product review">
+              <div className="reviewScore">
+                <strong>
+                  <span aria-hidden="true">★</span> {review.value}/{review.scale}
+                </strong>
+                <a
+                  href={review.ratingUrl ?? listing.reviewUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  {review.source} ↗
+                </a>
+                <span>
+                  {review.count
+                    ? `${review.count.toLocaleString("en-AU")} customer ${review.count === 1 ? "rating" : "ratings"}`
+                    : "Expert score"}
+                </span>
+              </div>
+              {listing.reviewNote && (
+                <div className="reviewScope">
+                  {listing.reviewNote === "Polish"
+                    ? "Original reviews in Polish"
+                    : `Reviewed version · ${listing.reviewNote}`}
+                </div>
+              )}
+              <p>{review.summary}</p>
+              <div className="reviewFoot">
+                <a href={listing.reviewUrl} target="_blank" rel="noopener noreferrer">
+                  {review.ratingUrl ? "Read RTINGS review" : review.count ? "Read product reviews" : "Read full review"} ↗
+                </a>
+                <span>Checked 19 Dec 2026</span>
+              </div>
+            </aside>
             <p className="shopSubtitle">
               {item.kind} · {item.spec}
             </p>
@@ -163,16 +223,18 @@ export default async function ProductPage({ params }: Props) {
             <div className="shopBuy">
               <div className="buyLine">
                 <ShopPrice item={item} />
-                <span className="buyStock">{count(item)} left</span>
+                <span className="buyStock">
+                  {inStock ? "In stock" : "Out of stock"}
+                </span>
               </div>
               <p>
                 Recore price per {item.pack ? "pack" : "unit"}, incl. GST. RRP
                 source:{" "}
                 {isPhone ? "Acquire Australia" : "TP-Link supplier list"}.<br />
-                Stock at {stockDate}. Enquire to confirm availability and
-                delivery.
+                {count(item)} as of {stockDate}.
               </p>
-              <AddToQuote item={item} />
+              <p>{fulfilment}</p>
+              {inStock && <AddToQuote item={item} />}
               <div className="shopDirect">
                 <a
                   href={`mailto:${contactDetails.email}?subject=${encodeURIComponent("Purchase enquiry — " + title)}&body=${encodeURIComponent(singleItem.message)}`}
@@ -241,7 +303,7 @@ export default async function ProductPage({ params }: Props) {
           </p>
         </div>
         <div>
-          <AddToQuote item={item} />
+          {inStock && <AddToQuote item={item} />}
           <Link href="/shop#catalogue">← Browse all equipment</Link>
         </div>
       </div>

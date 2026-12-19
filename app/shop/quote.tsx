@@ -12,6 +12,7 @@ import {
 import SiteHeader from "../site-header";
 import { contactDetails } from "../contact-details";
 import {
+  fulfilment,
   formatAudCents,
   label,
   photo,
@@ -192,7 +193,7 @@ export function QuoteProvider({
             <div role="status">
               <p>
                 {state === "sent"
-                  ? "Thanks, your request has been sent to Recore. We’ll contact you about availability and delivery."
+                  ? "Thanks, your request has been sent to Recore. We’ll confirm pickup or free shipping eligibility."
                   : "Your list is empty. Add equipment to enquire about one or more items."}
               </p>
               <button
@@ -279,10 +280,7 @@ export function QuoteProvider({
                       <dd>{total}</dd>
                     </div>
                   </dl>
-                  <p>
-                    Equipment total. We’ll confirm any delivery charges with
-                    your quote.
-                  </p>
+                  <p>{fulfilment}</p>
                 </div>
                 <input type="hidden" name="service" value="purchase" />
                 <input

@@ -2,7 +2,7 @@ import { ShopHero } from "./hero";
 import details from "./details.json";
 import { contactDetails } from "../contact-details";
 import { siteUrl, organization } from "../site-config";
-import { label, stockDate } from "./catalogue";
+import { fulfilment, label, stockDate } from "./catalogue";
 import products from "./products.json";
 import { ShopSchema, metadataFor } from "./seo";
 import Browse from "./browse";
@@ -25,7 +25,7 @@ const questions = [
   ],
   [
     "How do I buy equipment from Recore?",
-    "Add the items you want to your quote list. Enter your quantities and postcode, then send the list to Recore to confirm availability and delivery. You can also call or email us directly.",
+    "Add the items you want to your quote list. Enter your quantities and postcode, then send the list to Recore to confirm quantities and pickup or free shipping. You can also call or email us directly.",
   ],
   [
     "Can I request a bulk quote?",
@@ -36,8 +36,8 @@ const questions = [
     "Yes. All equipment in this collection is brand new. Ask us to confirm the exact hardware revision, box contents and warranty terms for your order.",
   ],
   [
-    "Can I collect my order in Melbourne?",
-    "Recore is based in Oakleigh South, Victoria. Ask about collection or delivery for your postcode and confirm arrangements before visiting.",
+    "Can I pick up my order or get free shipping?",
+    fulfilment,
   ],
 ];
 
@@ -84,7 +84,7 @@ export default function ShopPage() {
           <h2>Buying from Recore</h2>
           <p>
             Prices include GST. Stock listed on {stockDate}.<br />
-            We’ll confirm availability when we quote.
+            Pickup or free shipping on qualifying orders.
           </p>
           <a href={contactDetails.phoneHref}>{contactDetails.phone}</a> ·{" "}
           <a href={"mailto:" + contactDetails.email}>{contactDetails.email}</a>

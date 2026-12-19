@@ -19,6 +19,49 @@
   font-size: 16px;
   max-width: 62ch;
 }
+.modelReview {
+  margin: 18px 0;
+  padding: 14px 18px;
+  border-left: 3px solid #b86a32;
+  background: #faf4ec;
+  color: #463b32;
+  font-size: 14px;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+.reviewScore,
+.reviewFoot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 14px;
+}
+.reviewScore strong {
+  font-size: 19px;
+  color: #33251b;
+}
+.reviewScore strong span {
+  color: #a7570b;
+}
+.modelReview a {
+  color: #794122;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.reviewScope {
+  margin-top: 4px;
+  font-weight: 600;
+}
+.shop .modelReview p {
+  margin: 8px 0;
+  font-size: 15px;
+  line-height: 1.45;
+}
+.reviewFoot {
+  justify-content: space-between;
+  color: #66594d;
+  font-size: 13px;
+}
 .shopBuy .buyLine {
   display: flex;
   flex-wrap: wrap;

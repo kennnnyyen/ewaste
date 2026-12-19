@@ -1,0 +1,575 @@
+{
+  "archer-be550": {
+    "mpn": "Archer BE550",
+    "gtin13": "4895252500141",
+    "reviewUrl": "https://www.rtings.com/router/reviews/tp-link/archer-be550",
+    "review": {
+      "source": "PB Tech",
+      "value": 4.8,
+      "scale": 5,
+      "count": 11,
+      "ratingUrl": "https://www.pbtech.com/au/product/NETTPL5500/TP-Link-Archer-BE550-Tri-Band-92-Gbps-Wi-Fi-7-Rout",
+      "summary": "RTINGS found strong coverage across one floor, even with several people streaming in 4K."
+    }
+  },
+  "deco-x50-3-pack": {
+    "mpn": "Deco X50(3-pack)",
+    "gtin13": "4897098687086",
+    "reviewUrl": "https://www.expertreviews.co.uk/technology/wifi-home-networking/tp-link-deco-x50-mesh-router-review",
+    "review": {
+      "source": "Expert Reviews",
+      "value": 3,
+      "scale": 5,
+      "summary": "Each unit has three Ethernet ports, though the reviewer expected higher speeds for the price."
+    }
+  },
+  "cisco-7841": {
+    "reviewUrl": "https://www.layer23-switch.com/cp-7841-k9.html",
+    "reviewNote": "CP-7841-K9 variant",
+    "review": {
+      "source": "Layer23 Switch",
+      "value": 4.7,
+      "scale": 5,
+      "count": 6,
+      "summary": "Buyers praised call clarity and found the four lines useful for handling multiple calls."
+    }
+  },
+  "archer-ax73": {
+    "mpn": "Archer AX73",
+    "gtin13": "6935364010263",
+    "reviewUrl": "https://www.androidcentral.com/tp-link-archer-ax73-review",
+    "review": {
+      "source": "Android Central",
+      "value": 3.5,
+      "scale": 5,
+      "summary": "The reviewer liked the fast Wi-Fi 6 connection and compact, fanless design."
+    }
+  },
+  "deco-be65-3-pack": {
+    "mpn": "Deco BE65(3-pack)",
+    "gtin13": "4897098686966",
+    "reviewUrl": "https://www.blacktubi.com/review/deco-be65/",
+    "review": {
+      "source": "Blacktubi",
+      "value": 9.2,
+      "scale": 10,
+      "summary": "Tests showed strong speeds with both Wi-Fi 6 and Wi-Fi 7 devices."
+    }
+  },
+  "archer-vr400": {
+    "mpn": "Archer VR400",
+    "reviewUrl": "https://www.productreview.com.au/listings/tp-link-ac1200-vr4000",
+    "review": {
+      "source": "ProductReview.com.au",
+      "value": 4.6,
+      "scale": 5,
+      "count": 80,
+      "summary": "One owner highlighted the help they received getting the modem connected."
+    }
+  },
+  "eap610": {
+    "mpn": "EAP610",
+    "reviewUrl": "https://www.mbreviews.com/tp-link-eap610-ax1800-wifi-6-access-point-review/",
+    "review": {
+      "source": "MBReviews",
+      "value": 8.3,
+      "scale": 10,
+      "summary": "The reviewer found both bands performed well and liked the compact housing."
+    }
+  },
+  "archer-ge550": {
+    "mpn": "Archer GE550",
+    "gtin13": "8885020625530",
+    "reviewUrl": "https://www.gadgetguy.com.au/tp-link-archer-ge550-be9300-wi-fi-7-gaming-router-review/",
+    "review": {
+      "source": "GadgetGuy",
+      "value": 9,
+      "scale": 10,
+      "summary": "The reviewer liked the gaming tools and fast wired ports, though the styling divided opinion."
+    }
+  },
+  "archer-nx200": {
+    "mpn": "Archer NX200",
+    "gtin13": "8885020621075",
+    "reviewUrl": "https://www.argos.co.uk/product/7292141",
+    "review": {
+      "source": "Argos",
+      "value": 4.5,
+      "scale": 5,
+      "count": 34,
+      "summary": "One buyer reported quick setup and a stable signal while their fibre service was down."
+    }
+  },
+  "deco-xe75-pro-3-pack": {
+    "mpn": "Deco XE75 Pro(3-pack)",
+    "gtin13": "4897098684993",
+    "reviewUrl": "https://www.techradar.com/pro/forget-google-nest-the-tp-link-deco-xe75-pro-is-my-new-favorite-mesh-wi-fi-system",
+    "review": {
+      "source": "TechRadar",
+      "value": 4.5,
+      "scale": 5,
+      "summary": "The reviewer found the mesh fast and responsive across a large home."
+    }
+  },
+  "archer-ax10": {
+    "mpn": "Archer AX10",
+    "gtin13": "6935364089221",
+    "reviewUrl": "https://www.rtings.com/router/reviews/tp-link/archer-ax10",
+    "review": {
+      "source": "PB Tech",
+      "value": 4.8,
+      "scale": 5,
+      "count": 18,
+      "ratingUrl": "https://www.pbtech.co.nz/product/NETTPL1500/TP-Link-Archer-AX10-MU-MIMO-Gigabit-Wi-Fi-Router-D",
+      "summary": "RTINGS found it handled video calls and 4K streaming well across a single floor."
+    }
+  },
+  "re450": {
+    "mpn": "RE450",
+    "reviewUrl": "https://www.toptenreviews.com/wi-fi-boosters-tp-link-re450-review",
+    "review": {
+      "source": "Top Ten Reviews",
+      "value": 4.55,
+      "scale": 5,
+      "summary": "The reviewer highlighted straightforward setup and strong performance on both bands."
+    }
+  },
+  "archer-ax1500": {
+    "mpn": "Archer AX1500",
+    "reviewUrl": "https://www.productreview.com.au/listings/tp-link-ax1500-archer-ax1500",
+    "review": {
+      "source": "ProductReview.com.au",
+      "value": 5,
+      "scale": 5,
+      "count": 4,
+      "summary": "Owners rated reliability and range highly. One praised the help they got over the phone."
+    }
+  },
+  "archer-ax1800": {
+    "mpn": "Archer AX1800",
+    "gtin13": "4897098685396",
+    "reviewUrl": "https://www.pbtech.com/au/product/NETTPL6181/TP-Link-Archer-AX1800-Dual-Band-WiFi-6-Router-1GbE",
+    "review": {
+      "source": "PB Tech",
+      "value": 4.9,
+      "scale": 5,
+      "count": 39,
+      "summary": "Buyers highlighted the quick app setup and coverage in a three-bedroom home."
+    }
+  },
+  "archer-ax23": {
+    "mpn": "Archer AX23",
+    "gtin13": "4897098687048",
+    "reviewUrl": "https://www.digitalcitizen.life/tp-link-archer-ax23-review/",
+    "review": {
+      "source": "Digital Citizen",
+      "value": 4,
+      "scale": 5,
+      "summary": "Testing found solid download speeds, with less impressive uploads."
+    }
+  },
+  "archer-ax53": {
+    "mpn": "Archer AX53",
+    "gtin13": "4897098683088",
+    "reviewUrl": "https://www.expertreviews.co.uk/technology/wifi-home-networking/tp-link-archer-ax53-review",
+    "review": {
+      "source": "Expert Reviews",
+      "value": 3,
+      "scale": 5,
+      "summary": "The reviewer liked the price and included security tools but found speeds unremarkable."
+    }
+  },
+  "archer-ax55": {
+    "mpn": "Archer AX55",
+    "gtin13": "4897098683040",
+    "reviewUrl": "https://www.rtings.com/router/reviews/tp-link/archer-ax55",
+    "review": {
+      "source": "PB Tech",
+      "value": 4.6,
+      "scale": 5,
+      "count": 108,
+      "ratingUrl": "https://www.pbtech.co.nz/product/NETTPL6055/TP-Link-Archer-AX55-AX3000-Dual-Band-WiFi-6-Router",
+      "summary": "RTINGS found enough bandwidth for several people to stream in 4K on one floor."
+    }
+  },
+  "archer-ax55-pro": {
+    "mpn": "Archer AX55 Pro",
+    "gtin13": "4897098686805",
+    "reviewUrl": "https://www.techspot.com/products/routers/tp-link-archer-ax55-pro-ax3000.273784/",
+    "review": {
+      "source": "TechSpot",
+      "value": 86,
+      "scale": 100,
+      "summary": "The review roundup highlighted strong 5 GHz performance and slower uploads on 2.4 GHz."
+    }
+  },
+  "archer-ax72": {
+    "mpn": "Archer AX72",
+    "gtin13": "4897098687215",
+    "reviewUrl": "https://www.blacktubi.com/review/tp-link-archer-ax72/",
+    "review": {
+      "source": "Blacktubi",
+      "value": 9,
+      "scale": 10,
+      "summary": "The reviewer found coverage consistent and noted that HomeShield Pro costs extra."
+    }
+  },
+  "archer-ax72-pro": {
+    "mpn": "Archer AX72 Pro",
+    "gtin13": "4897098686775",
+    "reviewUrl": "https://www.moglix.com/product-reviews/tp-link-ax5400-5400mbps-dual-band-gigabit-wi-fi-6-router-archer-ax72-pro/mp/msn457m3j0wn9j",
+    "review": {
+      "source": "Moglix",
+      "value": 4.5,
+      "scale": 5,
+      "count": 20,
+      "summary": "A verified buyer highlighted reliability during everyday use."
+    }
+  },
+  "archer-ax80": {
+    "mpn": "Archer AX80",
+    "gtin13": "4897098687956",
+    "reviewUrl": "https://www.moglix.com/product-reviews/tp-link-archer-ax80-6000mbps-8-stream-wi-fi-6-black-wireless-router-ax6000/mp/msng9vnqvnodkp",
+    "review": {
+      "source": "Moglix",
+      "value": 4.37,
+      "scale": 5,
+      "count": 19,
+      "summary": "One buyer reported a month of stable use without needing to restart the router."
+    }
+  },
+  "archer-axe75": {
+    "mpn": "Archer AXE75",
+    "gtin13": "4897098687482",
+    "reviewUrl": "https://www.rtings.com/router/reviews/tp-link/archer-axe75",
+    "review": {
+      "source": "PB Tech",
+      "value": 4,
+      "scale": 5,
+      "count": 1,
+      "ratingUrl": "https://www.pbtech.co.nz/product/NETTPL7501/TP-Link-Archer-AXE75-AXE5400-Tri-Band-Gigabit-Wi-F",
+      "summary": "RTINGS found it handled several high-quality video streams well in a smaller home."
+    }
+  },
+  "archer-be230": {
+    "mpn": "Archer BE230",
+    "gtin13": "4895252503685",
+    "reviewUrl": "https://www.rtings.com/router/reviews/tp-link/archer-be230",
+    "review": {
+      "source": "PB Tech",
+      "value": 4.8,
+      "scale": 5,
+      "count": 13,
+      "ratingUrl": "https://www.pbtech.co.nz/product/NETTPL2301/TP-Link-Archer-BE230-BE3600-Dual-Band-Wi-Fi-7-Rout",
+      "summary": "RTINGS highlighted fast apartment Wi-Fi and the option of a multi-gigabit wired connection."
+    }
+  },
+  "archer-be800": {
+    "mpn": "Archer BE800",
+    "gtin13": "4895252502183",
+    "reviewUrl": "https://www.wired.com/review/tp-link-archer-be800/",
+    "review": {
+      "source": "WIRED",
+      "value": 8,
+      "scale": 10,
+      "summary": "The reviewer noted that some security and parental controls require a subscription."
+    }
+  },
+  "archer-be900": {
+    "mpn": "Archer BE900",
+    "gtin13": "4895252500561",
+    "reviewUrl": "https://www.rtings.com/router/reviews/tp-link/archer-be900",
+    "review": {
+      "source": "PB Tech",
+      "value": 4.5,
+      "scale": 5,
+      "count": 2,
+      "ratingUrl": "https://www.pbtech.co.nz/product/NETTPL7900/TP-Link-Archer-BE900-BE24000-Quad-Band-WiFi-7-Rout",
+      "summary": "RTINGS found particularly high speeds near the router with Wi-Fi 7 devices."
+    }
+  },
+  "archer-mr500": {
+    "mpn": "Archer MR500",
+    "gtin13": "4897098682845",
+    "reviewUrl": "https://www.ldlc.com/en/reviews/PB00557913.html",
+    "review": {
+      "source": "LDLC",
+      "value": 10,
+      "scale": 10,
+      "count": 2,
+      "summary": "One customer reported a stable wireless connection during initial use."
+    }
+  },
+  "archer-vr300": {
+    "mpn": "Archer VR300",
+    "gtin13": "6935364081942",
+    "reviewUrl": "https://openreviews.io/en/reviews/tplink/tp-link-archer-vr300-6935364081942",
+    "review": {
+      "source": "OpenReviews",
+      "value": 4.3,
+      "scale": 5,
+      "count": 2696,
+      "summary": "The review summary highlights simple setup and reliability as a replacement for an ISP modem."
+    }
+  },
+  "archer-vx1800v": {
+    "mpn": "Archer VX1800v",
+    "gtin13": "4895252503821",
+    "reviewUrl": "https://im.com.au/smart-home/tp-link-archer-vx1800v-wi-fi-6-the-cure-for-crappy-nbn-fttn-modem-routers-network-review/",
+    "review": {
+      "source": "I’mTech",
+      "value": 8.9,
+      "scale": 10,
+      "summary": "The reviewer liked the setup app and found a solid Wi-Fi 6 signal up to 10 metres away."
+    }
+  },
+  "deco-be25-2-pack": {
+    "mpn": "Deco BE25(2-pack)",
+    "gtin13": "8885020620689",
+    "reviewUrl": "https://www.thegoodguys.com.au/tp-link-deco-be5000-whole-home-mesh-wi-fi-7-system-2-pack-deco-be252-pack",
+    "review": {
+      "source": "The Good Guys",
+      "value": 5,
+      "scale": 5,
+      "count": 3,
+      "summary": "One household reported that adding the mesh system resolved buffering as more devices came online."
+    }
+  },
+  "deco-be25-3-pack": {
+    "mpn": "Deco BE25(3-pack)",
+    "gtin13": "8885020620665",
+    "reviewUrl": "https://www.thegoodguys.com.au/tp-link-deco-be5000-whole-home-mesh-wi-fi-7-system-3-pack-deco-be253-pack",
+    "review": {
+      "source": "The Good Guys",
+      "value": 5,
+      "scale": 5,
+      "count": 22,
+      "summary": "Customers highlighted easy setup and improved coverage throughout the house."
+    }
+  },
+  "deco-e4-2-pack": {
+    "mpn": "Deco E4(2-pack)",
+    "reviewUrl": "https://www.digitalcitizen.life/tp-link-deco-e4-review/",
+    "review": {
+      "source": "Digital Citizen",
+      "value": 4,
+      "scale": 5,
+      "summary": "The reviewer found the parental controls effective and easy to configure."
+    }
+  },
+  "deco-e4-3-pack": {
+    "mpn": "Deco E4(3-pack)",
+    "reviewUrl": "https://www.digitalcitizen.life/tp-link-deco-e4-review/",
+    "review": {
+      "source": "Digital Citizen",
+      "value": 4,
+      "scale": 5,
+      "summary": "The reviewer found the parental controls effective and easy to configure."
+    }
+  },
+  "deco-m4-3-pack": {
+    "mpn": "Deco M4(3-pack)",
+    "reviewUrl": "https://www.rtings.com/router/reviews/tp-link/deco-m4",
+    "review": {
+      "source": "PB Tech",
+      "value": 4.8,
+      "scale": 5,
+      "count": 68,
+      "ratingUrl": "https://www.pbtech.co.nz/product/NETTPL9403/TP-Link-Deco-M4-AC1200-Dual-Band-WiFi-5-Whole-Home",
+      "summary": "RTINGS found the units easy to place but noted limited range from a single unit."
+    }
+  },
+  "deco-x10-2-pack": {
+    "mpn": "Deco X10(2-pack)",
+    "gtin13": "4895252503173",
+    "reviewUrl": "https://www.pbtech.co.nz/product/NETTPL9612/TP-Link-Deco-X10-Dual-Band-AX1500-WiFi-6-Whole-Hom",
+    "review": {
+      "source": "PB Tech",
+      "value": 4.9,
+      "scale": 5,
+      "count": 53,
+      "summary": "A two-pack buyer highlighted how quickly they got the mesh running."
+    }
+  },
+  "deco-x10-3-pack": {
+    "mpn": "Deco X10(3-pack)",
+    "gtin13": "4895252502480",
+    "reviewUrl": "https://www.thegoodguys.com.au/tp-link-ax1500-whole-home-mesh-wi-fi-6-system-deco-x103-pack",
+    "review": {
+      "source": "The Good Guys",
+      "value": 4.7,
+      "scale": 5,
+      "count": 30,
+      "summary": "Ease of setup was a recurring theme in customer feedback."
+    }
+  },
+  "deco-x50-2-pack": {
+    "mpn": "Deco X50(2-pack)",
+    "gtin13": "4897098687079",
+    "reviewUrl": "https://www.expertreviews.co.uk/technology/wifi-home-networking/tp-link-deco-x50-mesh-router-review",
+    "review": {
+      "source": "Expert Reviews",
+      "value": 3,
+      "scale": 5,
+      "summary": "Each unit has three Ethernet ports, though the reviewer expected higher speeds for the price."
+    }
+  },
+  "deco-x50-dsl-1-pack": {
+    "mpn": "Deco X50-DSL(1-pack)",
+    "gtin13": "4897098687864",
+    "reviewUrl": "https://www.thegoodguys.com.au/tp-link-ax3000-vdsl-mesh-modem-router-deco-x50-dsl1-pack",
+    "review": {
+      "source": "The Good Guys",
+      "value": 4.6,
+      "scale": 5,
+      "count": 18,
+      "summary": "Customers highlighted how easy the modem was to install and use."
+    }
+  },
+  "deco-x50-dsl-3-pack": {
+    "mpn": "Deco X50-DSL(3-pack)",
+    "gtin13": "4895252503142",
+    "reviewUrl": "https://www.thegoodguys.com.au/tp-link-ax3000-vdsl-mesh-modem-router-deco-x50-dsl1-pack",
+    "reviewNote": "X50-DSL unit, 1-pack",
+    "review": {
+      "source": "The Good Guys",
+      "value": 4.6,
+      "scale": 5,
+      "count": 18,
+      "summary": "Single-unit buyers highlighted how easy the modem was to install and use."
+    }
+  },
+  "deco-x73-dsl-1-pack": {
+    "mpn": "Deco X73-DSL(1-pack)",
+    "reviewUrl": "https://im.com.au/smart-home/tp-link-deco-x73-dsl-ax5400-modem-router-every-nbn-fttn-user-should-have-this-review/",
+    "review": {
+      "source": "I’mTech",
+      "value": 9.5,
+      "scale": 10,
+      "summary": "The reviewer valued the option to connect mesh units over Ethernet or Wi-Fi."
+    }
+  },
+  "deco-x73-dsl-3-pack": {
+    "mpn": "Deco X73-DSL(3-pack)",
+    "gtin13": "4897098688182",
+    "reviewUrl": "https://im.com.au/smart-home/tp-link-deco-x73-dsl-ax5400-modem-router-every-nbn-fttn-user-should-have-this-review/",
+    "review": {
+      "source": "I’mTech",
+      "value": 9.5,
+      "scale": 10,
+      "summary": "The reviewer valued the option to connect mesh units over Ethernet or Wi-Fi."
+    }
+  },
+  "deco-xe75-3-pack": {
+    "mpn": "Deco XE75(3-pack)",
+    "gtin13": "4897098687147",
+    "reviewUrl": "https://www.tomsguide.com/reviews/tp-link-deco-xe75",
+    "review": {
+      "source": "Tom’s Guide",
+      "value": 4.5,
+      "scale": 5,
+      "summary": "The reviewer found it a cost-effective way to get strong mesh performance."
+    }
+  },
+  "eap225-outdoor": {
+    "mpn": "EAP225-Outdoor",
+    "reviewUrl": "https://www.techradar.com/reviews/tp-link-omada-ac1200-wireless-outdoor-access-point",
+    "review": {
+      "source": "TechRadar",
+      "value": 4,
+      "scale": 5,
+      "summary": "The reviewer found it an affordable way to set up outdoor Wi-Fi quickly."
+    }
+  },
+  "eap610-outdoor": {
+    "mpn": "EAP610-Outdoor",
+    "reviewUrl": "https://www.mbreviews.com/tp-link-eap610-outdoor-wifi-6-review/",
+    "review": {
+      "source": "MBReviews",
+      "value": 8.4,
+      "scale": 10,
+      "summary": "The reviewer highlighted long-range 5 GHz performance in outdoor testing."
+    }
+  },
+  "eap650-outdoor": {
+    "mpn": "EAP650-Outdoor",
+    "reviewUrl": "https://store.omadanetworks.com/products/omada-ax3000-indoor-outdoor-dual-band-wi-fi-6-access-point-ip67-weatherproof",
+    "review": {
+      "source": "Omada Store",
+      "value": 4.57,
+      "scale": 5,
+      "count": 14,
+      "summary": "A buyer praised the clear interface and straightforward setup."
+    }
+  },
+  "eap653": {
+    "mpn": "EAP653",
+    "reviewUrl": "https://store.omadanetworks.com/collections/ceiling-mount-access-points/products/omada-ax3000-ceiling-mount-dual-band-wi-fi-6-access-point",
+    "reviewNote": "V3",
+    "review": {
+      "source": "Omada Store",
+      "value": 4.5,
+      "scale": 5,
+      "count": 16,
+      "summary": "One buyer reported good results using the V3 access point to cover indoor dead spots."
+    }
+  },
+  "eap655-wall": {
+    "mpn": "EAP655-Wall",
+    "gtin13": "4897098683576",
+    "reviewUrl": "https://www.itpro.com/hardware/tp-link-omada-eap655-wall-review-a-reasonably-fast-wi-fi-6-ap-with-a-good-range",
+    "review": {
+      "source": "ITPro",
+      "value": 4,
+      "scale": 5,
+      "summary": "The reviewer liked the speed for the price but missed a 2.5 GbE port."
+    }
+  },
+  "eap673-extender": {
+    "mpn": "EAP673-Extender",
+    "gtin13": "8885020625400",
+    "reviewUrl": "https://allegro.pl/oferty-produktu/repeater-tp-link-eap673-extender-802-11ax-wi-fi-6-7d4dbf38-098f-4e94-8e3a-64db72ae8bf5/opinie",
+    "reviewNote": "Polish",
+    "review": {
+      "source": "Allegro",
+      "value": 5,
+      "scale": 5,
+      "count": 7,
+      "summary": "After six months, one owner reported stable service and wide coverage."
+    }
+  },
+  "re815xe": {
+    "mpn": "RE815XE",
+    "gtin13": "4897098686164",
+    "reviewUrl": "https://www.expertreviews.co.uk/technology/wifi-home-networking/tp-link-re815xe-review",
+    "review": {
+      "source": "Expert Reviews",
+      "value": 5,
+      "scale": 5,
+      "summary": "Testing showed a strong speed boost with a compatible Wi-Fi 6E router."
+    }
+  },
+  "tl-pa8033p-kit": {
+    "mpn": "TL-PA8033P KIT",
+    "reviewUrl": "https://www.coolblue.nl/en/product/823026/tp-link-tl-pa8033p-1200mbps-2-adapters-no-wifi.html",
+    "review": {
+      "source": "Coolblue",
+      "value": 8.4,
+      "scale": 10,
+      "count": 56,
+      "summary": "A buyer found installation easy but noted limits on connection speed."
+    }
+  },
+  "eap211-bridge-kit": {
+    "mpn": "EAP211-Bridge KIT",
+    "reviewUrl": "https://store.omadanetworks.com/collections/omada-wireless-access-point/products/omada-wireless-bridge-eap211-bridge-kit",
+    "reviewNote": "V2",
+    "review": {
+      "source": "Omada Store",
+      "value": 4.37,
+      "scale": 5,
+      "count": 19,
+      "summary": "One owner reported a successful wireless link over roughly 400 metres."
+    }
+  }
+}
